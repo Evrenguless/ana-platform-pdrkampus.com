@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-11-29T11:51:50+03:00",
+  "updatedAt": "2026-11-30T12:52:49+03:00",
   "records": [
     {
       "id": "23e7a18e-d4dc-4da0-b402-5048c419dd4f",
@@ -120,6 +120,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
+      "sourceCurrent": true
+    },
+    {
+      "id": "f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+      "title": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-02)",
+      "institution": "BANDIRMA ONYEDİ EYLÜL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f83522f4-7a74-43f2-99bc-376b12d89409.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-11-30",
       "sourceCurrent": true
     },
     {
