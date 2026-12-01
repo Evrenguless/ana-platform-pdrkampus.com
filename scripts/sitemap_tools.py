@@ -84,7 +84,15 @@ def eligible_outputs(root, tree, overrides=None):
     from seo_engine import Page
     root=Path(root); base='https://'+(root/'CNAME').read_text().strip(); overrides=overrides or {}
     pages={}; excluded={}
-    for url in {n.text for n in tree.iter(TAG+'loc') if n.text}:
+    urls={n.text for n in tree.iter(TAG+'loc') if n.text}
+    # Pages re-admitted through seo/index-allowlist.txt return to the inventory;
+    # the same canonical/noindex/content checks below still apply to them.
+    allow=root/'seo/index-allowlist.txt'
+    if allow.is_file():
+        for line in allow.read_text(encoding='utf-8').splitlines():
+            line=line.strip().strip('/')
+            if line and not line.startswith('#'): urls.add(base+'/'+line+('' if line.endswith('.html') else '/'))
+    for url in urls:
         try: file=local_file(root,base,url)
         except ValueError: excluded[url]='noncanonical_url'; continue
         key=file.relative_to(root).as_posix()
