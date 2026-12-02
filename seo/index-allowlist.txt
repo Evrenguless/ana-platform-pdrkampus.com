@@ -68,7 +68,6 @@ kutuphane/2026-2027-rehber-ogretmeni-olmayan-okullar-lise-ornek-yillik-plan
 kutuphane/2026-2027-rehber-ogretmeni-olmayan-okullar-okul-oncesi-ornek-yillik-plan
 kutuphane/2026-meb-ags-ags-ve-oabt-konu-dagilimlari
 kutuphane/2026-meb-ags-basvuru-kilavuzu
-kutuphane/2026-meb-ags-ve-oabt-temel-soru-kitapciklari-ve-cevap-anahtarlari
 kutuphane/2026-yks-bilgilendirme-brosuru
 kutuphane/2026-yks-kontenjan-kilavuzu-tablo-4
 kutuphane/2026-yks-yerlestirme-sonuclarina-iliskin-sayisal-bilgiler

@@ -16,7 +16,6 @@ Kaynak dosyalarının içeriği hazırlayan kurumlara aittir; PDR Kampüs dosyal
 ## AGS / ÖABT PDR adayları
 
 - [PDR AGS rehberi](https://pdrkampus.com/pdr-ags/): Konu-soru dağılımı, çalışma programı ve resmî kitapçıklar.
-- [Çıkmış sorular](https://cikmissorular.pdrkampus.com/): PDR ÖABT/AGS çıkmış soruları konu bazında.
 - [AGS/PDR puan ve sıralama analizi](https://analiz.pdrkampus.com/): Gerçek aday verisiyle kalibre edilmiş puan ve sıralama tahmini.
 
 ## Araçlar
