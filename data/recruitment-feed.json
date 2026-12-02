@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-01T19:06:20+03:00",
+  "updatedAt": "2026-12-02T16:53:43+03:00",
   "records": [
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
@@ -63,6 +63,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "a3e4111c-40ee-4316-a6a6-21435e3ac024",
+      "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
+      "institution": "DİCLE KALKINMA AJANSI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/717ea929-2e4d-43e5-b516-7c86351c183e.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-04",
+      "sourceCurrent": true
+    },
+    {
       "id": "fbe6dbe7-e178-4680-8509-e91d11d9e505",
       "title": "GELİR İDARESİ BAŞKANLIĞI - SÖZLEŞMELİ TEKNİKER GİRİŞ SINAVI",
       "institution": "GELİR İDARESİ BAŞKANLIĞI",
@@ -102,6 +117,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/52e6d9b1-c214-4ac5-9daf-9e50f76c699e.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-02",
+      "sourceCurrent": true
+    },
+    {
+      "id": "69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+      "title": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI - ALAN UZMANI ALIM İLANI 2026",
+      "institution": "YURTDIŞI TÜRKLER VE AKRABA TOPLULUKLAR BAŞKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/795868eb-c0c2-4e8f-86db-e0cb69884c31.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
@@ -735,7 +765,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "11272843-b0f1-470e-af31-cc176fa0e5d4",
