@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-02T16:53:43+03:00",
+  "updatedAt": "2026-12-03T19:35:33+03:00",
   "records": [
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
@@ -75,6 +75,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+      "title": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM - 14 ADET",
+      "institution": "KARAYOLLARI GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/fe7cc207-c14d-4dcd-899a-c1e634c0a43e.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-03",
       "sourceCurrent": true
     },
     {
