@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-03T19:35:33+03:00",
+  "updatedAt": "2026-12-04T12:10:25+03:00",
   "records": [
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
@@ -63,6 +63,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
+      "title": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ SÖZLEŞMELİ (4/B) PERSONEL ALIM İLANI",
+      "institution": "SELÇUK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/173d4f3f-b98f-4604-85e1-65338cd6252a.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-04",
+      "sourceCurrent": true
+    },
+    {
       "id": "a3e4111c-40ee-4316-a6a6-21435e3ac024",
       "title": "DİCLE KALKINMA AJANSI - 4 UZMAN PERSONEL ALIM İLANI",
       "institution": "DİCLE KALKINMA AJANSI",
@@ -72,6 +87,36 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=a3e4111c-40ee-4316-a6a6-21435e3ac024",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/717ea929-2e4d-43e5-b516-7c86351c183e.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+      "title": "TÜRKİYE BİLİMLER AKADEMİSİ BAŞKANLIĞI (TÜBA) - 2026 YILI TÜBA UZMANI ALIM İLANI",
+      "institution": "TÜRKİYE BİLİMLER AKADEMİSİ BAŞKANLIĞI (TÜBA)",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8dbcb0dd-73ab-4367-9f0c-52780d781b6d",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/486fe53f-f0b5-410e-804a-28a98360dd37.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "5f3773b0-4c3d-403d-9194-f5878d185959",
+      "title": "TARIM VE ORMAN BAKANLIĞI - DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ- SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+      "institution": "TARIM VE ORMAN BAKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=5f3773b0-4c3d-403d-9194-f5878d185959",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b9638ed1-17b7-4508-9f6e-34a7bda0bab2.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-04",
@@ -615,7 +660,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-09",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "06fcbe8a-50bf-4b51-9ba1-9cc4ad6501f3",
