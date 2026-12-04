@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f1">
+  <meta name="description" content="PDR Kampüs bağlantıları — tüm platformlarımıza tek yerden ulaşın.">
+  <title>PDR Kampüs | Bağlantılar</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #123b36;
+      --muted: #59736e;
+      --brand: #007c68;
+      --brand-dark: #005c50;
+      --teal-deep: #073d36;
+      --teal-bright: #00a98f;
+      --gold: #d9ae45;
+      --line: #dce9e4;
+      --paper: #fffefa;
+      --focus: #c58c16;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 32px 18px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 50% -10%, rgba(0,169,143,.12), transparent 52%),
+        #f5f7f1;
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main { width: min(100%, 460px); }
+    .profile { text-align: center; margin-bottom: 26px; }
+    .mark {
+      width: 108px; height: 108px; margin: 0 auto 15px;
+      display: block; object-fit: contain;
+      border-radius: 24px;
+      background: rgba(255,254,250,.82);
+      border: 1px solid rgba(7,61,54,.12);
+      box-shadow: 0 12px 28px rgba(7,61,54,.12);
+    }
+    h1 { margin: 0; font-size: 25px; letter-spacing: -.04em; }
+    .intro { margin: 8px 0 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .links { display: grid; gap: 12px; }
+    .link-card {
+      min-height: 82px; padding: 16px 18px;
+      display: flex; align-items: center; gap: 14px;
+      color: inherit; text-decoration: none;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      box-shadow: 0 4px 14px rgba(23,43,77,.045);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .link-card:hover { transform: translateY(-2px); border-color: rgba(0,124,104,.48); box-shadow: 0 9px 22px rgba(7,61,54,.10); }
+    .link-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .icon {
+      width: 46px; height: 46px; flex: 0 0 46px;
+      display: grid; place-items: center; border-radius: 14px;
+      background: #e7f3ee; padding: 6px;
+    }
+    .icon img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .copy { min-width: 0; flex: 1; }
+    .title { display: block; font-weight: 750; font-size: 16px; }
+    .url { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+    .arrow { color: #71819a; font-size: 21px; }
+    .coming-soon { background: #fbfaf4; border-color: #e9dfc4; border-style: dashed; box-shadow: none; }
+    .coming-soon .icon { background: #f3ecd8; color: #85661b; }
+    .badge { flex: 0 0 auto; padding: 6px 9px; border-radius: 999px; background: #f3ecd8; color: #715718; font-size: 10px; font-weight: 800; letter-spacing: .06em; }
+    footer { padding-top: 23px; text-align: center; color: var(--muted); font-size: 12px; }
+    footer a { color: var(--brand-dark); text-underline-offset: 3px; }
+    @media (max-width: 380px) {
+      body { padding: 24px 14px; }
+      h1 { font-size: 23px; }
+      .link-card { padding: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="profile">
+      <img class="mark" src="pk-klasik-logo.png" alt="PDR Kampüs PK logosu">
+      <h1>PDR Kampüs</h1>
+      <p class="intro">Bize ve projelerimize buradan ulaşabilirsiniz.</p>
+    </header>
+
+    <nav class="links" aria-label="PDR Kampüs bağlantıları">
+      <a class="link-card" href="https://pdrkampus.com" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><img src="pk-klasik-logo.png" alt=""></span>
+        <span class="copy"><span class="title">PDR Kampüs</span><span class="url">pdrkampus.com</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://analiz.pdrkampus.com" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><img src="pk-klasik-logo.png" alt=""></span>
+        <span class="copy"><span class="title">PDR Kampüs Analiz</span><span class="url">analiz.pdrkampus.com</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-card" href="https://norm.pdrkampus.com" target="_blank" rel="noopener noreferrer">
+        <span class="icon" aria-hidden="true"><img src="pk-klasik-logo.png" alt=""></span>
+        <span class="copy"><span class="title">Norm Bilgisi</span><span class="url">norm.pdrkampus.com</span></span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <div class="link-card coming-soon" aria-label="Çıkmış Sorular, yakında">
+        <span class="icon" aria-hidden="true"><img src="pk-klasik-logo.png" alt=""></span>
+        <span class="copy"><span class="title">Çıkmış Sorular</span><span class="url">Yakında</span></span>
+        <span class="badge">YAKINDA</span>
+      </div>
+    </nav>
+
+    <footer>© <span id="year"></span> PDR Kampüs · <a href="https://pdrkampus.com">Ana site</a></footer>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
