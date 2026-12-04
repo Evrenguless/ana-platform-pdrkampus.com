@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-04T12:10:25+03:00",
+  "updatedAt": "2026-12-04T20:59:44+03:00",
   "records": [
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
@@ -15,6 +15,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PİLOT (UÇAK) ALIM İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
       "sourceCurrent": true
     },
     {
