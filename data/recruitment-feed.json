@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-05T03:59:18+03:00",
+  "updatedAt": "2026-12-05T12:06:04+03:00",
   "records": [
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
@@ -75,6 +75,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-07",
+      "sourceCurrent": true
+    },
+    {
+      "id": "30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+      "title": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (5 ARALIK 2026)",
+      "institution": "İSTANBUL ÜNİVERSİTESİ-CERRAHPAŞA REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/a1d16d30-788e-4fef-92bf-7269d7b9160c.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-05",
       "sourceCurrent": true
     },
     {
