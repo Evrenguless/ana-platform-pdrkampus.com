@@ -1,7 +1,22 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-07T11:14:06+03:00",
+  "updatedAt": "2026-12-08T00:55:58+03:00",
   "records": [
+    {
+      "id": "7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "title": "ANKARA KALKINMA AJANSI - Personel Alımı",
+      "institution": "ANKARA KALKINMA AJANSI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/62ecfe4c-9b45-4ed2-9f6f-a6f1e773bc47.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-25",
+      "sourceCurrent": true
+    },
     {
       "id": "6e7b7a06-3751-4f66-9b99-23fc9c452aa6",
       "title": "SAĞLIK BAKANLIĞI - TEFTİŞ KURULU BAŞKANLIĞI MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
@@ -480,7 +495,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-23",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "a75fb51f-19e0-4d1e-95fe-1e52774310c2",
@@ -495,7 +510,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-23",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "8892720e-d38e-46f8-994e-138c6d4b7d81",
@@ -540,7 +555,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-23",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "35749108-46fb-4b62-bc89-3700f1525802",
