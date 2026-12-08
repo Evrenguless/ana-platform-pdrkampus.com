@@ -33,3 +33,15 @@ Search Console (27.11.2026 dışa aktarımı): 19–24 Ekim'de günde 6.000–7.
 Politika: `scripts/apply_index_policy.py`, `/kutuphane/*` ve `/konu/*` sayfalarından yalnızca `seo/index-allowlist.txt` (Search Console'da gösterim alan sayfalar + ilk 9 PDR rehberi), `seo/protected-files.json` içindeki elle hazırlanmış sayfalar ve katalog hub'larını dizinde bırakır; diğerleri `noindex,follow` olur. Sayfalar yayında ve bağlantılı kalır. Sitemap yaklaşık 4.600'den 978 adrese indi. Katalog üreticisi politikayı uygular, SEO Audit iş akışı `--check` ile sapmayı engeller.
 
 Bir sayfayı yeniden dizine almak için: sayfaya özgün içerik ekleyin, yolunu `seo/index-allowlist.txt` dosyasına yazın, `python scripts/apply_index_policy.py` ve `python scripts/build_sitemaps.py` çalıştırın. Toplu sayfa yayımı yerine az sayıda, gerçekten aranan ve özgün içerikli sayfa ekleyin.
+
+## Geçici noindex sitemap'i (8 Aralık 2026)
+
+`sitemaps/gecici-noindex.xml`, 27 Kasım'da `noindex,follow` yapılan 3.635 sayfayı
+listeler. Amaç Google'ın bu sayfaları hızlıca yeniden tarayıp noindex'i görmesi ve
+dizinden çıkarmasıdır (Search Console 4 Aralık: 3.790 sayfa dizinde, yalnızca 233'ü
+"noindex ile hariç tutuldu"). Dosya `sitemap.xml` dizinine **eklenmez**; Search
+Console'a doğrudan gönderilir. Search Console'daki "gönderilen URL noindex" uyarısı
+beklenen bir uyarıdır.
+
+**Kaldırma:** 29 Aralık 2026 civarında Search Console'daki sitemap kaydı silinir ve
+bu dosya depodan kaldırılır.
