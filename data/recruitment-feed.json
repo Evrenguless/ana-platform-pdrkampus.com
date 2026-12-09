@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-08T23:28:52+03:00",
+  "updatedAt": "2026-12-10T00:00:47+03:00",
   "records": [
     {
       "id": "7022fcd3-a485-44ee-ab68-bb56896925a1",
@@ -78,6 +78,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+      "title": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - 2 SÖZLEŞMELİ DESTEK PERSONELİ ALIMI",
+      "institution": "BURSA TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=821e19f7-68cb-4a86-ab43-808a1aa7ee69",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/1aa20c9b-d0d2-4aca-8409-ee7533c07cfe.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-10",
+      "sourceCurrent": true
+    },
+    {
       "id": "6d916fc5-05d8-4480-b0ba-fde8bce2c571",
       "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 20 KÜLTÜR VE TURİZM UZMAN YARDIMCILIĞI YARIŞMA SINAV DUYURUSU",
       "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
@@ -87,6 +102,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6d916fc5-05d8-4480-b0ba-fde8bce2c571",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b3648e8c-54c8-4622-a40d-66cc220f15c3.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+      "title": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ - 4-B SÖZLEŞMELİ PERSONEL ALIM İLANI",
+      "institution": "MUNZUR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=1ddda58f-e0b0-4fd3-b59c-9c988e0b7fe5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/88992718-de61-4b14-8831-ad8e1d9c0a15.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-09",
@@ -315,7 +345,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "d6665f54-0008-46c3-b9c5-a8eb809e7c42",
@@ -330,7 +360,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "a72d5bb6-a2c6-4ba9-b937-0057ef8fc0ea",
@@ -345,7 +375,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "69b5a525-b69a-4bc9-ae9e-a92c05fc3e9c",
@@ -375,7 +405,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "01a31fb6-9c44-4e45-9d17-f47f7ed2e8bd",
@@ -390,7 +420,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "501d5938-7861-4c13-85d7-08c4109e5ed3",
