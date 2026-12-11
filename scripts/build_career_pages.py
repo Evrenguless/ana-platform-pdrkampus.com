@@ -195,7 +195,7 @@ def generate():
     title = 'Personel Alım İlanları'
     desc = 'Kamu ve üniversite personel alım ilanları: kontenjan, mezuniyet ve KPSS koşulları, başvuru tarihleri ve resmî ilan bağlantıları.'
     body = breadcrumb('Personel alım ilanları') + hero('KARİYER · İLAN AKIŞI', title, desc, '<strong>Tercihten kariyere</strong><p>Üniversiteye giriş koşulları ve başarı sırası açıklamalarını inceleyin.</p><a href="/bolumler/">Bölüm rehberi →</a>')
-    body += '<div class="career-notice"><img src="https://kariyerkapisi.gov.tr/img/logo-kariyerkapisi.png" alt="Kariyer Kapısı" width="100" height="35" loading="lazy"> <strong>Kamu İşe Alım İlanları</strong> · Resmî veri akışı</div>'
+    body += '<div class="career-notice"><strong>Kamu İşe Alım İlanları</strong> · Resmî veri akışı</div>'
     body += toolbar('jobs', [('city', 'Şehir', [r['city'] for r in all_rows]), ('education', 'Öğrenim', [x for r in all_rows for x in r['education']])])
     # Stable status keys are independent of translated labels.
     body = body.replace('<button type="reset">Temizle</button></form>', '<label for="career-status">Başvuru durumu<select id="career-status" name="status"><option value="">Tümü</option><option value="open">Başvuru açık</option><option value="upcoming">Başvuru başlayacak</option><option value="closed">Başvuru sona erdi</option><option value="withdrawn">İlan geri çekildi</option><option value="unknown">Takvimi kontrol edin</option></select></label><button type="reset">Temizle</button></form>', 1)

@@ -275,8 +275,8 @@
     },
     "atama/pdr-akademi-kontenjan/index.html": {
       "baseline_sha256": "80d6460231702a113d3732bc40234b59ec6dc5177e272a23c683d75520e5367a",
-      "reviewed_sha256": "c42016fafe785f2fb7ac4e8149f8b2062a601e1637914285f7d46e62e39ad0f0",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "edda9a84d86e630e0c51ee6bf4cc0f5d6017ec7faa17b05cfcc8f04a69b66c52",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 2026-12-11: kapanan github.io analiz bağlantısı analiz.pdrkampus.com sayfasına yöneltildi.",
       "runtime_sha256": "968cd51597989e59f5a2ef85d0959db07b2d68defbf520d71d892824ba7e20ed"
     },
     "atama/pdr-akademi-yerlestirme/index.html": {
@@ -287,8 +287,8 @@
     },
     "atama/pdr-atama-verileri-nasil-okunur/index.html": {
       "baseline_sha256": "558d8596916c49ef15dda8bda031421d1b4877fb782c450fdd85a6d7f582b515",
-      "reviewed_sha256": "f5f8e9f38de4b793dee602361d811ba04de1133ca667df188aa8a3964fa665e1",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "228f88851e19d9bba0733a1d0eafa0917d3119799d4015c7d3b7e58dcd0a77b6",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 2026-12-11: kapanan github.io analiz bağlantısı analiz.pdrkampus.com sayfasına yöneltildi.",
       "runtime_sha256": "968cd51597989e59f5a2ef85d0959db07b2d68defbf520d71d892824ba7e20ed"
     },
     "bep/bep-toplantisi-nasil-yapilir/index.html": {
@@ -917,20 +917,20 @@
     },
     "pdr-ags/konu-soru-dagilimi/index.html": {
       "baseline_sha256": "182186b5b9f1c6865264407c1855af5a8dbd9ed21eba23e31e5262584f60b4a1",
-      "reviewed_sha256": "c3b2d8855b93ba93bd03eac36da395f4acf923eebc8ef2b485e00b94f4526b10",
-      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı.",
+      "reviewed_sha256": "41689aa91bd71c6e2356d8e0716d3b52597fc7c0fa1c005d9fa56e6c2b83f062",
+      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı. 2026-12-11: kapanan github.io analiz bağlantısı analiz.pdrkampus.com sayfasına yöneltildi.",
       "runtime_sha256": "fac8fd48de849ae9242714da669810e87178650f5b3d3a25d2256a68c851aed5"
     },
     "pdr-ags/puan-hesaplama/index.html": {
       "baseline_sha256": "7cce5784b5c611aaea3fe6f6056379674b825b9e078f8d30fdb7e087e891e6fe",
-      "reviewed_sha256": "9908c0631709d859ce7e1f46071518fe12efb3312c83335b7bb0ee048037da31",
-      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı.",
+      "reviewed_sha256": "12fb0f45297eef421f60286bfa3b50d07ebef739bdc62eff1d2d6273f1c036e9",
+      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı. 2026-12-11: kapanan github.io analiz bağlantısı analiz.pdrkampus.com sayfasına yöneltildi.",
       "runtime_sha256": "fac8fd48de849ae9242714da669810e87178650f5b3d3a25d2256a68c851aed5"
     },
     "pdr-oabt/konu-soru-dagilimi/index.html": {
       "baseline_sha256": "c3372073d26f5d372b3ae6b8da66d7a8b47ac30e1485d6741f242eb6800ad75f",
-      "reviewed_sha256": "1a8ef2320ee246c8fde73c9875fd81457fc3615820a483eb93afff5dc174bcdb",
-      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı.",
+      "reviewed_sha256": "21a7cd5318001b85554d6b73493704fb022f29f5487ae78e6639579456ad51d6",
+      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı. 2026-12-11: kapanan github.io analiz bağlantısı analiz.pdrkampus.com sayfasına yöneltildi.",
       "runtime_sha256": "fac8fd48de849ae9242714da669810e87178650f5b3d3a25d2256a68c851aed5"
     },
     "pdr-ogrencileri/bireyi-tanima-teknikleri/index.html": {
@@ -1299,8 +1299,8 @@
     },
     "scripts/build_career_pages.py": {
       "baseline_sha256": "32024e5e1f5ed661934b3d2ed3797442aa018aacb0b2f66eab3c33f36c78ee16",
-      "reviewed_sha256": "8105923b6359e2f0a762c505157f0acc068f462a77f19bd6f8cb31eb8f2bfc52",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved."
+      "reviewed_sha256": "da83dd51dbe21e20e7bb99a0cc2a2d0c733b5f6fd600e2b9eb4394088e256426",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 2026-12-11: kırık Kariyer Kapısı logo görseli kaldırıldı."
     },
     "scripts/check_seo.py": {
       "baseline_sha256": "28b42669d57d93d96a341827b59163acbcce418e7ca3915cd4160355edb011bf",
@@ -1321,8 +1321,8 @@
     },
     "personel-alim-ilanlari/index.html": {
       "baseline_sha256": "866b330b1f4bb3ed6e01a3dc78097e3cb0c237b1059d60d7668ed147dfabfb36",
-      "reviewed_sha256": "1c05d14b6701c994146846c220cafc107d893ec5e8afb118b672fb4198bf9f82",
-      "reason": "Generated official public recruitment snapshot; application and other datasets preserved",
+      "reviewed_sha256": "04b28051a0cc8b46b501668fe3aff287241e55a45ac93f40aed5ef2b10e5f71d",
+      "reason": "Generated official public recruitment snapshot; application and other datasets preserved 2026-12-11: kırık Kariyer Kapısı logo görseli kaldırıldı.",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
     "src/shell-refresh.css": {
