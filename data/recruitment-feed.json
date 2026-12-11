@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-10T00:00:47+03:00",
+  "updatedAt": "2026-12-11T06:29:34+03:00",
   "records": [
     {
       "id": "7022fcd3-a485-44ee-ab68-bb56896925a1",
@@ -42,6 +42,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=9e1c1ab0-0c95-417a-989a-6a18168c1f8a",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
+      "id": "976153f5-4389-4e48-bbc9-15e646572b48",
+      "title": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - SÖZLEŞMELİ ALAN UZMANI ALIM İLANI",
+      "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=976153f5-4389-4e48-bbc9-15e646572b48",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/afeaf78e-f10a-4e9f-ae0b-a1fa53dbbb6a.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-14",
@@ -90,6 +105,36 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-10",
+      "sourceCurrent": true
+    },
+    {
+      "id": "fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+      "title": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/5 DÖNEM) UZMAN ERBAŞ TEMİNİ",
+      "institution": "MİLLİ SAVUNMA BAKANLIĞI",
+      "unit": "",
+      "category": "Askeri Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=fd2c023e-494f-4d6f-a5f5-d1248ec0f650",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f9c37947-783d-4a09-8e96-02679218eab8.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "92135805-df9f-4c53-b2c8-4ef7f03e7595",
+      "title": "MİLLİ SAVUNMA BAKANLIĞI - KARA KUVVETLERİ KOMUTANLIĞI 2026 YILI (2026/3 DÖNEM) SÖZLEŞMELİ ER TEMİNİ",
+      "institution": "MİLLİ SAVUNMA BAKANLIĞI",
+      "unit": "",
+      "category": "Askeri Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=92135805-df9f-4c53-b2c8-4ef7f03e7595",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f9c37947-783d-4a09-8e96-02679218eab8.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-09",
       "sourceCurrent": true
     },
     {
@@ -540,7 +585,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-26",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "0e649e12-a1b8-4d2f-a855-540f983ac98e",
