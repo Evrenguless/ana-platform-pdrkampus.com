@@ -1321,8 +1321,8 @@
     },
     "personel-alim-ilanlari/index.html": {
       "baseline_sha256": "866b330b1f4bb3ed6e01a3dc78097e3cb0c237b1059d60d7668ed147dfabfb36",
-      "reviewed_sha256": "04b28051a0cc8b46b501668fe3aff287241e55a45ac93f40aed5ef2b10e5f71d",
-      "reason": "Generated official public recruitment snapshot; application and other datasets preserved 2026-12-11: kırık Kariyer Kapısı logo görseli kaldırıldı.",
+      "reviewed_sha256": "841d559a06d5fbe0c539d0f5e44934e816ac003554027d0dbcaf96b104954a07",
+      "reason": "Generated official public recruitment snapshot; application and other datasets preserved",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
     "src/shell-refresh.css": {
