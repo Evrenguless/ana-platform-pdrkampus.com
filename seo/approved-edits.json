@@ -1403,8 +1403,8 @@
     },
     ".github/workflows/seo-audit.yml": {
       "baseline_sha256": "7a297c1899cc4fe65fb1154dc45192d3323eb0aae397eb6741f95adcb23e7581",
-      "reviewed_sha256": "cc75cd769fe68368aada1780774eae817b8a83295fdbc63fd8554f887eb1ab87",
-      "reason": "SEO kalite kurtarma (27.11.2026): Search Console'da gösterim almamış toplu sayfalar seo/index-allowlist.txt politikasıyla noindex,follow; katalog üreticisi ve SEO denetimi bu politikaya uyarlandı."
+      "reviewed_sha256": "1d67ea65124fd26945af2d15bb33a1f12e339fc109a61865b591b3373bdc127c",
+      "reason": "SEO kalite kurtarma (27.11.2026): Search Console'da gösterim almamış toplu sayfalar seo/index-allowlist.txt politikasıyla noindex,follow; katalog üreticisi ve SEO denetimi bu politikaya uyarlandı. 11.12.2026: kütüphane özgün içerik denetimi (apply_resource_unique_content.py --check) eklendi."
     },
     ".github/workflows/link-audit.yml": {
       "baseline_sha256": "e992b68a700b455062f92d2be6284cfc33a8bcd996aec7021caffd0b4123965b",

@@ -19,6 +19,8 @@ jobs:
         run: python scripts/build_library_catalog.py --check
       - name: Verify index policy (seo/index-allowlist.txt)
         run: python scripts/apply_index_policy.py --check
+      - name: Verify unique library content (seo/resource-unique-content.json)
+        run: python scripts/apply_resource_unique_content.py --check
       - name: Verify material hubs
         run: python scripts/build_material_hubs.py --check
       - name: Verify career pages

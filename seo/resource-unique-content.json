@@ -1,0 +1,501 @@
+{
+ "_about": "Search Console verisine göre en çok gösterim alan kütüphane sayfaları için özgün metinler (11.12.2026). scripts/apply_resource_unique_content.py uygular; --check ile doğrulanır.",
+ "pages": {
+  "kutuphane/saglik-kurulusuna-yonlendirme-formu-bagcilar-rehberlik-ve-arastirm": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "Bu belge, Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün S.Y.4.c kodlu formudur. Okul rehberlik öğretmeni, bir öğrencinin tıbbi değerlendirmeye ihtiyacı olabileceğini düşündüğünde ve aile daha önce bir sağlık kuruluşuna başvurmamışsa bu formu kullanır. Yönergeye göre form, bir okula kayıtlı olmayan bireyler için de kullanılabilir."
+    },
+    {
+     "h3": "Formda neler var?"
+    },
+    {
+     "ul": [
+      "Bireyin bilgileri: T.C. kimlik numarası, ad soyad, doğum yeri ve tarihi, anne ve baba adı, okulu, sınıfı ve yönlendirme tarihi.",
+      "Rehberlik öğretmeninin görüşü: aileyle ve sınıf rehber öğretmeniyle görüşüldüğünü gösteren seçenekler, diğer çalışmalar için boş alan ve yönlendirme nedeninin yazıldığı açık alan.",
+      "Rehberlik öğretmeninin adı soyadı, unvanı ve imzası."
+     ]
+    },
+    {
+     "h3": "Doldururken dikkat edilecekler"
+    },
+    {
+     "ul": [
+      "Form kişiye özeldir ve kapalı zarf içinde iletilir.",
+      "Kimlik alanlarının hepsi eksiksiz doldurulur.",
+      "Öğrenci için Özel Öğrenme Güçlüğü Gözlem Formu ya da dikkat eksikliği ve hiperaktivite gözlem formu doldurulduysa bu forma eklenir.",
+      "Veliye yönlendirmenin nedeni anlatılır. Tanı konursa okulda alınabilecek önlemler hakkında bilgi verilir.",
+      "Yönlendirmeden sonra öğrencinin sağlık kuruluşundaki süreci izlenir ve formun bir örneği öğrenci dosyasında saklanır."
+     ]
+    },
+    {
+     "p": "Yönlendirme nedeni alanına tanı adı değil, okulda gözlenen davranışlar ve o güne kadar yapılan çalışmalar yazılır; tanı koymak sağlık kuruluşunun işidir. Aynı form Bağcılar, Ada ve Sinop RAM gibi birçok rehberlik ve araştırma merkezinin sitesinde yayımlanmaktadır."
+    }
+   ],
+   "description": "Rehberlik öğretmeninin öğrenciyi tıbbi değerlendirme için sağlık kuruluşuna yönlendirirken kullandığı MEB formu (S.Y.4.c): alanlar, kimin doldurduğu ve dikkat edilecekler."
+  },
+  "kutuphane/ortaokul-selamlasma-sunu-veli": {
+   "heading": "Bu sunum hakkında",
+   "blocks": [
+    {
+     "p": "\"Evde Başlayan Nezaket\" başlıklı bu 13 slaytlık sunum, 2026-2027 eğitim öğretim yılı rehberlik genel hedefi olan selamlaşmayı ortaokul velilerine anlatmak için hazırlanmıştır. Sunumun açılış cümlesi iki hedefi birlikte özetler: bir selam fark eder, bir \"hayır\" korur."
+    },
+    {
+     "p": "Sunum, okulun o yılki hedeflerini velilere dört başlıkta tanıtır:"
+    },
+    {
+     "ul": [
+      "Genel hedef: nezaket ve saygıya dayalı iletişim olarak selamlaşma.",
+      "Yerel hedef: kişinin kendini ve başkasını korumasını sağlayan sınır koyma.",
+      "Neden: çocuğun kendini güvende ve değerli hissetmesi.",
+      "Velinin katkısı: evde ve okulda aynı dili konuşmak."
+     ]
+    },
+    {
+     "p": "Sunum veli toplantısında okul rehberlik öğretmeni tarafından kullanılabilir. Selamlaşma ile sınır koyma aynı sunumda ele alındığı için velilere, çocuğun selam vermeye özendirilmesinin onun \"hayır\" deme hakkıyla çelişmediği vurgulanabilir."
+    }
+   ],
+   "description": "Bandırma RAM'ın ortaokul velileri için hazırladığı \"Evde Başlayan Nezaket\" sunumu: 2026-2027 genel hedefi selamlaşma ile yerel hedef sınır koymanın evde nasıl desteklenebileceği."
+  },
+  "kutuphane/selamlasma-anaokulu-ilkokul-veli-brosuru": {
+   "heading": "Bu broşür hakkında",
+   "blocks": [
+    {
+     "p": "Bu broşür, okul öncesi ve ilkokul çağındaki çocukların ailelerine selamlaşma alışkanlığının evde nasıl desteklenebileceğini anlatır. Broşürün ana fikri, çocukların selamlaşmayı en çok yetişkinleri izleyerek öğrenmesidir. Komşulara, öğretmenlere ve tanıdıklara içtenlikle selam vermek, aile içinde birbirini selamlamak bu yüzden önemlidir."
+    },
+    {
+     "h3": "Ailelere dört öneri"
+    },
+    {
+     "ul": [
+      "Model olun: çocuğun yanında herkesi güler yüzle selamlayın.",
+      "Zorlamayın: hazır olmayan çocuğa baskı yapmayın, zaman tanıyın.",
+      "Kişisel alana saygı gösterin: sarılmak ya da el sıkışmak yerine el sallamanın da yeterli olduğunu söyleyin.",
+      "Beden sınırlarını öğretin: çocuğa kendi bedeniyle ilgili karar verebileceğini anlatın."
+     ]
+    },
+    {
+     "p": "Broşür, düzenli selamlaşmanın göz teması kurma ve gülümseme gibi sosyal becerileri, özgüveni ve topluma ait olma duygusunu desteklediğini belirtir. Broşürü öne çıkaran nokta, selamlaşmayı bir zorunluluk olarak değil, çocuğun kendi bedenine ilişkin karar hakkıyla birlikte ele almasıdır. Broşürde hazırlayan kurum yazmaz; dosya Cizre RAM'ın selamlaşma materyalleri sayfasında yayımlanmıştır."
+    }
+   ],
+   "description": "\"Rol Model Olmanın Gücü\" başlıklı veli broşürü: çocuklara selamlaşmayı zorlamadan, örnek olarak ve beden sınırlarına saygı göstererek kazandırmanın yolları."
+  },
+  "kutuphane/rehberlik-servisine-ogrenci-yonlendirme-formu-belirtilmiyor": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "Bu form, Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün S.Y.3.a kodlu formudur. Sınıf ya da şube rehber öğretmeni, bir öğrenci için okul rehberlik öğretmeninin uzmanlığına ihtiyaç duyduğunda kullanılır. Formu branş öğretmenleri de doldurabilir."
+    },
+    {
+     "h3": "Formda neler var?"
+    },
+    {
+     "ul": [
+      "Öğrencinin adı soyadı, sınıfı, numarası ve tarih.",
+      "Öğrencinin rehberlik servisine yönlendirilme nedeni.",
+      "Öğrenciyle ilgili gözlem ve düşünceler.",
+      "Öğrenciyle ilgili edinilen diğer bilgiler.",
+      "Yönlendirmeye neden olan durumla ilgili yapılan çalışmalar.",
+      "Yönlendiren öğretmenin adı soyadı, unvanı ve imzası."
+     ]
+    },
+    {
+     "h3": "Yönergeden öne çıkanlar"
+    },
+    {
+     "ul": [
+      "Yönlendirmeden önce sınıf rehber öğretmeninin kendi mesleki formasyonu içindeki çalışmaları yapmış olması beklenir.",
+      "Yapılan çalışmaların ayrıntılı yazılması, rehberlik servisinin vereceği hizmetin niteliğini artırır.",
+      "Rehberlik öğretmeni formdaki bilgilere göre öğrenciyle önce bireysel görüşme yapar. İlk görüşmeyse Öğrenci Ön Görüşme Formu doldurulur.",
+      "Gerekirse öğretmen ve aileyle de görüşülür. Öğrenci, okulda açılan girişkenlik, çatışma çözme, yaşam becerileri ya da öfke yönetimi gibi psikoeğitsel gruplara dahil edilebilir.",
+      "Form öğrenci dosyasında saklanır."
+     ]
+    },
+    {
+     "p": "Bu form okul içi yönlendirme içindir. Öğrencinin tıbbi değerlendirme için bir sağlık kuruluşuna yönlendirilmesinde rehberlik öğretmeninin kullandığı ayrı bir form (S.Y.4.c) vardır."
+    }
+   ],
+   "description": "Sınıf rehber öğretmeni veya branş öğretmeninin öğrenciyi okul rehberlik servisine yönlendirirken kullandığı MEB formu (S.Y.3.a) ve yönergesi."
+  },
+  "kutuphane/selamlasma-anaokulu-ilkokul-ogretmen-brosuru": {
+   "heading": "Bu broşür hakkında",
+   "blocks": [
+    {
+     "p": "Cizre Rehberlik ve Araştırma Merkezinin hazırladığı bu broşür, okul öncesi ve ilkokul öğretmenlerine selamlaşmanın sınıftaki yerini anlatır. Broşürün çıkış noktası, selamlaşmanın saygı, nezaket ve empatinin somut bir ifadesi ve bir bağ kurmanın ilk adımı olmasıdır."
+    },
+    {
+     "p": "Broşür selamlaşmanın dört katkısını öne çıkarır:"
+    },
+    {
+     "ul": [
+      "Aidiyet ve kapsayıcılık: her öğrenci fark edildiğini ve değer gördüğünü hisseder.",
+      "Olumlu okul iklimi: broşüre göre selamlaşmanın yaygın olduğu okullarda güven ortamı güçlenir ve zorbalık azalır.",
+      "İletişim becerileri: empati ve sosyal beceriler gelişir.",
+      "Akran ilişkileri: öğrenciler arasındaki olumlu etkileşim ve sınıf dayanışması artar."
+     ]
+    },
+    {
+     "p": "Broşür, 2026-2027 genel hedefi olan selamlaşma için okul öncesi ve ilkokul öğretmenleriyle yapılacak bir bilgilendirme toplantısında ya da öğretmenler odası panosunda kullanılabilir. Aynı merkezin velilere yönelik broşürü ve öğrencilere yönelik sunumu da kütüphanede ayrı kayıtlar olarak yer alır."
+    }
+   ],
+   "description": "Cizre RAM'ın \"Bir Selam, Bir Bağ\" başlıklı öğretmen broşürü: selamlaşmanın aidiyet, okul iklimi, iletişim ve akran ilişkilerine katkıları."
+  },
+  "kutuphane/otokontrol-pano-afis-serisi-okul-oncesi-ilkokul-2026-2027": {
+   "heading": "Bu pano serisi hakkında",
+   "blocks": [
+    {
+     "p": "Bu pano serisi, İstanbul İl Millî Eğitim Müdürlüğünün 2026-2027 eğitim öğretim yılı yerel hedef içerikleri arasında yayımlanmıştır. Okul öncesi ve ilkokul çocuklarına otokontrol becerisini kısa, görsel mesajlarla anlatan beş afişten oluşur."
+    },
+    {
+     "table": [
+      [
+       "Afiş",
+       "Çocuğa verilen mesaj"
+      ],
+      [
+       "Dur, düşün, seç",
+       "Hemen tepki vermeden durmak, durumu anlamak, seçenekleri düşünmek ve en uygun olanı seçmek."
+      ],
+      [
+       "Duygumu fark ediyorum",
+       "Mutlu, üzgün, kızgın ya da endişeli olduğunu fark edip duygunun adını koymak."
+      ],
+      [
+       "Bedenimi sakinleştiriyorum",
+       "Durmak, yavaş nefes almak ve omuzları gevşetmek; sakin bir bedenin düşünmeyi kolaylaştırdığını görmek."
+      ],
+      [
+       "Sıramı bekleyebilirim",
+       "Sırayı sabırla beklemek, sıra gelince teşekkür edip sırayı başkasına bırakmak."
+      ],
+      [
+       "Dikkatimi toplayabilirim",
+       "Dikkat dağıldığında durmak, sakinleşmek, odağı yeniden seçip kaldığı yerden devam etmek."
+      ]
+     ]
+    },
+    {
+     "p": "Afişler sınıf panosuna ya da koridora asılabilir. Her afiş, sınıfta yaşanan gerçek bir anla eşleştirildiğinde daha anlamlı olur: örneğin oyunda sıra beklerken \"Sıramı bekleyebilirim\" afişine birlikte bakmak gibi. Ortaokul ve lise için hazırlanmış ayrı bir seri de vardır."
+    }
+   ],
+   "description": "İstanbul İl Millî Eğitim Müdürlüğünün 2026-2027 yerel hedefi otokontrol için hazırladığı beş afişlik pano serisi: dur-düşün-seç, duyguyu fark etme, sakinleşme, sıra bekleme ve dikkat."
+  },
+  "kutuphane/bos-bep-dosyasi": {
+   "heading": "Bu dosya hakkında",
+   "blocks": [
+    {
+     "p": "Bu dosya, özel eğitime ihtiyacı olan öğrenciler için hazırlanan Bireyselleştirilmiş Eğitim Programının (BEP) boş bir form setidir. Sorgun Rehberlik ve Araştırma Merkezinin özel eğitim dokümanları arasında 2022-2023 eğitim yılı için yayımlanmıştır."
+    },
+    {
+     "h3": "Dosyanın bölümleri"
+    },
+    {
+     "ul": [
+      "Kapak: il veya ilçe millî eğitim müdürlüğü, okul adı ve eğitim yılı.",
+      "Öğrenci bilgileri: yerleştirme kurulu kararı, eğitsel tanı, aldığı destek eğitim hizmetleri, kullandığı cihaz ve materyaller, önemli sağlık bilgileri, BEP başlangıç ve bitiş tarihi.",
+      "Aile bilgileri: anne, baba ya da vasinin iletişim bilgileri.",
+      "Gelişim öyküsü ve eğitsel performans: ders ya da gelişim alanına göre \"yeterli\" veya \"geliştirilmeli\" değerlendirmesi, varsa davranış probleminin tanımı.",
+      "Bireyselleştirilmiş eğitim planı: uzun ve kısa dönemli amaçlar, ölçüt (örneğin 4/5), yöntem, materyal, tarihler, hizmet türü ve sorumlu kişiler, ailenin bilgilendirilme yolu.",
+      "Yıl sonu değerlendirmesi ve bir sonraki BEP için öneriler.",
+      "BEP geliştirme biriminin kararları ve imza sayfası: okul müdürü veya yardımcısı, veli, sınıf ve branş öğretmenleri, rehberlik öğretmeni."
+     ]
+    },
+    {
+     "p": "Dosyadaki dipnotlar, ölçütün nasıl yazılacağını ve eğitim ortamı düzenlemelerine örnekleri açıklar. Kapaktaki eğitim yılı 2022-2023 olarak basılıdır; kullanmadan önce yılı güncelleyin ve okulunuzun ya da RAM'ın güncel BEP formunu kullanıp kullanmadığını kontrol edin."
+    }
+   ],
+   "description": "Sorgun RAM'ın yayımladığı boş Bireyselleştirilmiş Eğitim Programı (BEP) dosyası: kapak, öğrenci ve aile bilgileri, eğitsel performans, uzun ve kısa dönemli amaçlar ve BEP geliştirme birimi kararları."
+  },
+  "kutuphane/selamlasma-anaokulu-ilkokul-sunumu-2026-2027": {
+   "heading": "Bu sunum hakkında",
+   "blocks": [
+    {
+     "p": "\"Merhaba Çocuklar! Selamlaşmayı Öğreniyoruz\" başlıklı bu sunum, Cizre Rehberlik ve Araştırma Merkezinin 2026-2027 genel hedefi selamlaşma için hazırladığı materyallerden biridir. 17 sayfadan oluşur ve doğrudan çocuklara yöneliktir; kapağından anlaşıldığı kadarıyla görsel ağırlıklı, çizgi karakterlerle hazırlanmıştır."
+    },
+    {
+     "p": "Sunum, sınıf rehberlik saatinde okul öncesi ya da ilkokul öğrencileriyle birlikte izlenebilir. Aynı merkezin öğretmen ve veli broşürleriyle birlikte kullanıldığında, çocuklar okulda öğrendiklerini evde de görür."
+    }
+   ],
+   "description": "Cizre RAM'ın okul öncesi ve ilkokul öğrencileri için hazırladığı \"Merhaba Çocuklar! Selamlaşmayı Öğreniyoruz\" sunumu."
+  },
+  "kutuphane/pdf-ortaokul-sinif-rehberlik-etkinlikleri-1-cilt-meb-btio-meb-k12-tr-59dd4d25e7": {
+   "heading": "Bu kitap hakkında",
+   "blocks": [
+    {
+     "p": "Bu belge, Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün ortaokul sınıf rehberlik etkinlikleri kitabının giriş ve genel açıklama bölümüdür. Kitap Prof. Dr. Galip Yüksel ve Kürşat Dulkadir'in editörlüğünde hazırlanmıştır. Etkinlikler, Talim ve Terbiye Kurulunun 09/07/2020 tarihli kararıyla kabul edilen Sınıf Rehberlik Programının kazanımlarına dayanır."
+    },
+    {
+     "h3": "Kitabın yapısı"
+    },
+    {
+     "ul": [
+      "5, 6, 7 ve 8. sınıfları kapsar. Her sınıf için 36 kazanım ve her kazanım için bir haftalık etkinlik vardır.",
+      "Etkinlikler akademik, kariyer ve sosyal duygusal gelişim alanlarına göre düzenlenmiştir.",
+      "Her etkinlik yaklaşık bir ders saati (40 dakika) sürer ve şu bölümlerden oluşur: ön hazırlık, araç gereçler, uygulama basamakları, kazanımın değerlendirilmesi, uygulayıcıya not.",
+      "Uygulama basamakları giriş, yaşantının geliştirilmesi, tepkilerin ifadesi, tepkilerin işlenmesi ve vargı olarak sıralanır."
+     ]
+    },
+    {
+     "h3": "Uygulayıcıya öneriler"
+    },
+    {
+     "p": "Etkinliğin bir hafta önceden okunması, materyallerin hazırlanması ve basamakların atlanmaması önerilir. Kitapta öğrencileri gruplara ayırmak için 17 farklı yöntem ile özel gereksinimli öğrenciler için ortam, materyal, içerik ve ürün uyarlamalarına örnekler yer alır. Beden imgesi gibi bazı konuların bazı öğrenciler için hassas olabileceği belirtilir."
+    },
+    {
+     "p": "Etkinliklerin \"örnek\" olduğu vurgulanır; uygulayıcı okulunun koşullarına göre kendi etkinliğini geliştirebilir. ÖABT PDR'ye hazırlananlar için de Sınıf Rehberlik Programının gelişim alanlarını ve bir grup rehberliği etkinliğinin akışını görmek açısından yararlı bir kaynaktır."
+    }
+   ],
+   "description": "MEB'in Sınıf Rehberlik Programına dayanan ortaokul etkinlik kitabının genel açıklama bölümü: 5-8. sınıflar, haftalık 36 etkinlik, etkinlik basamakları ve uygulama önerileri."
+  },
+  "kutuphane/selamlasma-ortaokul-lise-etkinlik-kitapcigi-2026-2027": {
+   "heading": "Bu kitapçık hakkında",
+   "blocks": [
+    {
+     "p": "Bu kitapçık, Cizre Rehberlik ve Araştırma Merkezinin 2026-2027 genel hedefi selamlaşma için ortaokul ve ortaöğretim öğrencilerine yönelik hazırladığı sınıf içi rehberlik etkinliklerini içerir. Etkinliklerin çoğu rehberlik öğretmeni tarafından yürütülür ve her biri yaklaşık 40 dakika sürer."
+    },
+    {
+     "table": [
+      [
+       "Etkinlik",
+       "Odak"
+      ],
+      [
+       "Gizli Merhaba Kahramanı",
+       "Bir hafta boyunca gizlice seçilen bir sınıf arkadaşını selamlamak ve desteklemek."
+      ],
+      [
+       "Duygu Treni",
+       "Müzikle eşleşen öğrencilerin selamlaşıp o anki duygusunu bir renkle paylaşması."
+      ],
+      [
+       "Geçmişin Selam Köprüsü",
+       "Aile büyükleriyle yapılan görüşmelerden selamlaşma geleneklerini karşılaştırmak."
+      ],
+      [
+       "Duygu Termometresi",
+       "Duygu düzeyini işaretleyip eşine destekleyici bir selam vermek."
+      ],
+      [
+       "\"Sen\" Dili mi, \"Ben\" Dili mi?",
+       "Suçlayıcı cümleleri duygu ve ihtiyacı anlatan ben dili cümlelerine çevirmek."
+      ],
+      [
+       "Ben de Aynı Şeyi Hissetmiştim",
+       "Adsız duygu kartlarıyla ortak yaşantıları fark etmek."
+      ],
+      [
+       "Aidiyet Atölyesi",
+       "Her öğrencinin adının yazılı olduğu kâğıda arkadaşlarının olumlu notlar eklemesi."
+      ],
+      [
+       "Selam Trafiği",
+       "Trafik ışığı modeliyle kişisel sınırlara saygılı selamlaşmayı konuşmak."
+      ],
+      [
+       "Okulun Gizli Haritası",
+       "Okulda selamın az olduğu yerleri bulup bir \"Selam Noktası\" tasarlamak."
+      ],
+      [
+       "Gelenekten Günlük Yaşama",
+       "Geleneksel hal hatır sorma biçimlerini okul yaşamına uyarlamak."
+      ],
+      [
+       "Okulun Sesleri",
+       "Farklı öğrenci profilleri için kimseyi zorlamayan bir selamlaşma tarzı geliştirmek."
+      ],
+      [
+       "Bakış, Duruş, Temas",
+       "Beden dilinin ulaşılabilirlik ya da mesafe mesajlarını fark etmek."
+      ]
+     ]
+    },
+    {
+     "p": "Etkinliklerin bazıları ek materyal (EK.1-EK.4 senaryo ve profil kartları) kullanır; bu ekler kitapçığın sonundadır. Etkinlikler yıl boyunca sınıf rehberlik saatlerine dağıtılarak kullanılabilir."
+    }
+   ],
+   "description": "Cizre RAM'ın ortaokul ve lise sınıf rehberlik saatleri için hazırladığı 12 selamlaşma etkinliği: amaçlar, süreler ve uygulama adımları."
+  },
+  "kutuphane/sinif-rehberlik-dosyasi-kapagi-duzenlenebilir-word": {
+   "heading": "Bu şablon hakkında",
+   "blocks": [
+    {
+     "p": "Bu belge, Esenyurt Anadolu Lisesinin sınıf rehber öğretmenleri için yayımladığı tek sayfalık, düzenlenebilir bir Word kapağıdır. Kapakta sınıf ve şube, \"Sınıf Rehberlik Dosyası\" başlığı ve eğitim yılı için boş bırakılmış alanlar bulunur."
+    },
+    {
+     "p": "Şablon o okul için hazırlandığından üst bilgide okulun adı ve logosu, alt bilgide adresi ve iletişim bilgileri yer alır. Kendi okulunuzda kullanmadan önce bu alanları kendi okulunuzun bilgileriyle değiştirin."
+    },
+    {
+     "p": "Sınıf rehberlik dosyası, sınıf rehber öğretmeninin yıl boyunca yaptığı çalışmaları bir arada tuttuğu dosyadır. İçine konacak form ve belgeler okulun rehberlik servisinin yönlendirmesine göre değişir; kapak yalnızca dosyanın dış yüzüdür."
+    }
+   ],
+   "description": "Sınıf rehber öğretmenlerinin dosyalarına koyabileceği düzenlenebilir Word kapak şablonu: sınıf, şube ve eğitim yılı alanları."
+  },
+  "kutuphane/bana-kendini-anlat": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "\"Bana Kendini Anlat\", Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün otobiyografi tekniğiyle hazırladığı B.K.O.1.c kodlu formudur. Öğrencinin kendisi ve yaşamı hakkındaki yorumlarını yazılı olarak almak için kullanılır."
+    },
+    {
+     "h3": "Öğrenciye sorulanlar"
+    },
+    {
+     "p": "Form, yazılanların öğrenciyle öğretmen arasında kalacağını belirten kısa bir girişle başlar. Ardından altı açık uçlu soru gelir: öğrencinin kendini nasıl tanımladığı, ailesi, onu en çok etkileyen olaylar, arkadaşları, gelecekle ilgili planları ve paylaşmak istediği başka konular."
+    },
+    {
+     "h3": "Yönergeye göre uygulama"
+    },
+    {
+     "ul": [
+      "Uygulayıcı: sınıf rehber öğretmeni ya da rehberlik öğretmeni.",
+      "Hedef kitle: yazılı olarak kendini ifade edebilen tüm öğrenciler.",
+      "Bireysel ya da grup olarak uygulanabilir. Uygulamadan önce öğrencilere yazdıklarının gizli tutulacağı söylenir.",
+      "Sınıf rehber öğretmeni uzmanlık gerektiren bir durumla karşılaşırsa öğrenciyi rehberlik öğretmenine yönlendirir."
+     ]
+    },
+    {
+     "h3": "Nasıl yorumlanır?"
+    },
+    {
+     "p": "Formun nesnel bir puanlaması yoktur. Yorumlarken metnin bıraktığı genel izlenim, yer verilen ya da hiç söz edilmeyen olay ve kişiler, metnin uzunluğu ve kısalığı, yazımdaki özen ve tutarsızlıklar dikkate alınır. Sonuçlar diğer bireyi tanıma teknikleriyle birlikte değerlendirilir; tek başına bir sonuca varmak için kullanılmaz."
+    }
+   ],
+   "description": "Otobiyografi tekniğiyle hazırlanmış MEB formu (B.K.O.1.c): öğrenciye sorulan altı soru, uygulama süreci ve yorumlama ilkeleri."
+  },
+  "kutuphane/egitsel-degerlendirme-istek-formu-yeniden-inceleme-meb-ozel-egitim-ve-rehberlik-h": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "Bu form, Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün eğitsel değerlendirme istek formunun yeniden inceleme sürümüdür. Daha önce özel eğitim kapsamında yerleştirme kararı alınmış bir öğrencinin yeniden değerlendirilmesi istendiğinde okul tarafından doldurulur."
+    },
+    {
+     "h3": "Formun bölümleri"
+    },
+    {
+     "ul": [
+      "A. Genel bilgiler: öğrencinin kimlik, okul, sınıf ve devamsızlık bilgileri ile velinin iletişim bilgileri.",
+      "B. Özel eğitim tedbiri: önceki yerleştirme kararı (kaynaştırma, özel eğitim sınıfı, evde eğitim ya da özel eğitim okulu) ve eğitsel tanı.",
+      "C. Öğrenciyle yapılan çalışmalar: veliyle yapılan çalışmalar, materyal, ortam ve yöntem düzenlemeleri, rehberlik servisiyle iş birliği.",
+      "D. BEP: BEP karar tarihi; BEP'teki, kazandırılan ve önerilen uzun dönemli amaçlar.",
+      "E. Okuldaki destek eğitim: destek eğitim odası olup olmadığı, öğrencinin yararlanıp yararlanmadığı, dersler ve haftalık saatler, öğretmen görüşleri.",
+      "F. Özel eğitim ve rehabilitasyon merkezinde destek eğitim ihtiyacı: sınıf öğretmeni, rehberlik öğretmeni ve veli, okuldaki tedbirin yeterli olup olmadığını ayrı ayrı gerekçesiyle belirtir."
+     ]
+    },
+    {
+     "p": "Form sınıf öğretmeni, rehberlik öğretmeni, veli ve okul müdürü tarafından imzalanır. D bölümünün dolu olabilmesi için öğrencinin güncel BEP'inin elinizde olması gerekir; formu doldurmadan önce BEP dosyasını ve önceki kurul kararını hazırlayın."
+    }
+   ],
+   "description": "Özel eğitim tedbiri alınmış bir öğrencinin yeniden değerlendirilmesi için okulun doldurduğu MEB formu: bölümler, BEP bilgileri, destek eğitim ve imza alanları."
+  },
+  "kutuphane/sinir-koyma-ortaokul-ogrenci-sunumu-2026-2027": {
+   "heading": "Bu sunum hakkında",
+   "blocks": [
+    {
+     "p": "Bu 16 slaytlık sunum, Uşak Rehberlik ve Araştırma Merkezinin ortaokul öğrencileri için hazırladığı sınır koyma materyalidir. Sunum \"Kişisel alanınız size özeldir ve saygıyı hak eder\" mesajıyla açılır."
+    },
+    {
+     "p": "İkinci slayt, konuya bir soruyla girer: öğrencilere bir futbol sahası, dikenli tel, trafik lambası ve tuğla duvar gösterilir ve bu dört resmin ortak özelliğinin ne olduğu, hayatımızda ne işe yaradığı sorulur. Bu giriş, sınırların hem korumak hem de düzen sağlamak için var olduğunu öğrencilerin kendi cümleleriyle bulmasına alan açar."
+    },
+    {
+     "p": "Sunum sınıf rehberlik saatinde rehberlik öğretmeni ya da sınıf rehber öğretmeni tarafından kullanılabilir. Aynı merkezin lise öğrencileri için hazırladığı sınır koyma sunumu kütüphanede ayrı bir kayıt olarak yer alır."
+    }
+   ],
+   "description": "Uşak RAM'ın 2026-2027 yerel hedefi için ortaokul öğrencilerine hazırladığı sınır koyma sunumu."
+  },
+  "kutuphane/otokontrol-ilkokul-ogretmen-sunumu": {
+   "heading": "Bu sunum hakkında",
+   "blocks": [
+    {
+     "p": "Bu sunum, Hakkari Rehberlik ve Araştırma Merkezinin 2023-2024 yerel hedef içerikleri arasında yayımladığı, ilkokul öğretmenlerine yönelik bir otokontrol sunumudur. Otokontrolü, kişinin seçtiği bir hedefe ulaşmak için gerekenleri belirlemesi, çaba göstermesi ve engellere çözüm üretmesi olarak tanımlar; temelinde davranışı kontrol etme ve isteği bir süre erteleyebilme vardır."
+    },
+    {
+     "h3": "Sunumda neler var?"
+    },
+    {
+     "ul": [
+      "Otokontrolün üç öğesi: odaklanma, engelleyici kontrol ve bilişsel esneklik.",
+      "Hazzı erteleme becerisini konu alan marshmallow deneyi ve otokontrolün ilerideki yaşamla ilişkisine dair araştırma bulguları.",
+      "Otokontrolü yüksek çocukların ve otokontrolde zorlanan çocukların özellikleri.",
+      "Öğretmenlere sekiz öneri: koşulsuz sevgi, tutarlılık, açık iletişim, problem davranışı gözlemle anlamak, olumlu davranışı pekiştirmek, sınır koymak, problem çözme becerisi kazandırmak ve gerektiğinde uzman desteği almak.",
+      "Oyunun önemi: Deve-Cüce, Kırmızı Işık-Yeşil Işık ve Kulaktan Kulağa gibi kurallı oyunlar.",
+      "Sınıf içi uygulamalar: konuşmaların sonuna seçilen bir kelimeyi ekleme oyunu, beş dakikada bir el çırpma sinyali, \"Heyecanı Ertele\" ve bir öykü üzerinden sonuç tahmin etme."
+     ]
+    },
+    {
+     "p": "Sunumda hazırlayan kurum ve yıl yazmaz; bilgiler merkezin yayın sayfasından alınmıştır. Sunumun kaynakçasında Dinçer (2000), Kochanska ve arkadaşları (2003) ve Şimşir (2020) yer alır."
+    }
+   ],
+   "description": "Hakkari RAM'ın ilkokul öğretmenleri için hazırladığı otokontrol sunumu: tanım, üç öğe, öğretmenlere sekiz öneri ve sınıfta oynanabilecek dört etkinlik."
+  },
+  "kutuphane/rehberlik-servisi-ogrenci-cagri-fisi": {
+   "heading": "Bu fiş hakkında",
+   "blocks": [
+    {
+     "p": "Bu fiş, Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün S.D.3.a kodlu belgesidir. Rehberlik öğretmeni, bir öğrenciyle görüşmek için onu dersten rehberlik servisine çağırırken kullanır. Bir sayfada dört fiş bulunur; sayfa basılıp kesilerek kullanılır."
+    },
+    {
+     "h3": "Fişte neler var?"
+    },
+    {
+     "ul": [
+      "Okulun adı ve tarih.",
+      "Öğrencinin adı soyadı, sınıfı ve numarası.",
+      "Öğrencinin rehberlik servisine geliş ve servisten ayrılış saati.",
+      "Rehberlik öğretmeni ve ders öğretmeni için ad soyad ve imza alanları."
+     ]
+    },
+    {
+     "p": "Fişe göre öğrenci, fişi ders öğretmenine imzalatarak teslim eder. Böylece öğrencinin dersten ayrıldığı süre kayıt altına alınır. Fişte görüşmenin nedenine ait bir alan yoktur; bu, öğrencinin mahremiyetinin korunmasına yardım eder."
+    }
+   ],
+   "description": "Öğrenciyi dersten rehberlik servisine çağırmak için kullanılan MEB fişi (S.D.3.a): alanlar, imzalar ve kullanım."
+  },
+  "kutuphane/selamlasma-ortaokul-lise-brosuru": {
+   "heading": "Bu broşür hakkında",
+   "blocks": [
+    {
+     "p": "Cizre Rehberlik ve Araştırma Merkezinin bu broşürü, selamlaşmayı bütüncül sosyal duygusal gelişimin bir parçası olarak ele alır ve ortaokul ile lise öğretmenlerine sınıfta kullanabilecekleri kısa uygulamalar önerir."
+    },
+    {
+     "p": "empati ve duygu düzenleme, akran nezaketi, toplumsal uyum ve kültürel miras, etkili iletişim.",
+     "lead": "Selamlaşmanın kapsadığı beceriler:"
+    },
+    {
+     "h3": "Öğretmenler için altı öneri"
+    },
+    {
+     "ul": [
+      "Dakikalık hatır çemberi: derse başlamadan önce öğrenciler ikili olarak birbirine nasıl hissettiğini sorar.",
+      "Akran teşekkür kartları kutusu: öğrenciler nazik davranan arkadaşlarına not yazar, öğretmen notları haftada bir okur.",
+      "Göz teması ve beden dili hatırlatıcısı: sunum ve grup çalışmalarından önce karşıdakine bakıp gülümseyerek selam verilir.",
+      "Duygu düzenleme molası: teneffüs dönüşünde 30 saniyelik sessizlik ve derin nefes.",
+      "Farklı gruplarla eşleşme: grup çalışmalarında kurayla karışık gruplar kurulur.",
+      "Günün iletişim elçisi: her gün bir öğrenci sınıfa gelenleri ve yeni öğrencileri karşılar."
+     ]
+    },
+    {
+     "p": "Öneriler ek hazırlık gerektirmez ve herhangi bir dersin başında birkaç dakikada uygulanabilir. Aynı merkezin 12 etkinlik içeren ortaokul-lise etkinlik kitapçığı, daha uzun sınıf rehberlik saatleri için tamamlayıcıdır."
+    }
+   ],
+   "description": "Cizre RAM'ın ortaokul ve lise öğretmenleri için hazırladığı selamlaşma broşürü: selamlaşmanın kapsadığı dört beceri ve sınıfta uygulanabilecek altı pratik öneri."
+  }
+ },
+ "duplicates": {
+  "kutuphane/saglik-kurulusuna-yonlendirme-formu": {
+   "main": "kutuphane/saglik-kurulusuna-yonlendirme-formu-bagcilar-rehberlik-ve-arastirm"
+  },
+  "kutuphane/egitsel-degerlendirme-istegi-formu-yeniden-inceleme": {
+   "main": "kutuphane/egitsel-degerlendirme-istek-formu-yeniden-inceleme-meb-ozel-egitim-ve-rehberlik-h"
+  },
+  "kutuphane/rehberlik-servisine-ogrenci-yonlendirme-formu": {
+   "main": "kutuphane/rehberlik-servisine-ogrenci-yonlendirme-formu-belirtilmiyor"
+  }
+ },
+ "noindex": [
+  "kutuphane/saglikli-hayat-merkezleri-icin-basarili-emzirmenin-8-adimi",
+  "kutuphane/saglik-kurulusuna-yonlendirme-formu",
+  "kutuphane/egitsel-degerlendirme-istegi-formu-yeniden-inceleme",
+  "kutuphane/rehberlik-servisine-ogrenci-yonlendirme-formu"
+ ]
+}
