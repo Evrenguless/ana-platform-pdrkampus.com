@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-11T23:55:10+03:00",
+  "updatedAt": "2026-12-14T10:55:48+03:00",
   "records": [
     {
       "id": "28d3c018-8533-4786-914c-4566328ad160",
@@ -93,6 +93,51 @@
       "sourceCurrent": true
     },
     {
+      "id": "6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+      "title": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+      "institution": "ATATÜRK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6c29ceff-ac22-42b4-8f81-d71c4cea21d4",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/640108f4-7ebd-44a9-af1f-c3e437d5da8d.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
+      "id": "54ca1398-d1f3-4153-b224-432afdb2fbfc",
+      "title": "SİBER GÜVENLİK BAŞKANLIĞI - 2026 YILI SÖZLEŞMELİ PERSONEL ALIM İLANI",
+      "institution": "SİBER GÜVENLİK BAŞKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=54ca1398-d1f3-4153-b224-432afdb2fbfc",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/d87648fc-4de2-4b88-9b81-e829d7b95d40.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
+      "id": "445bafe2-59af-4147-8dc8-0c895c85c746",
+      "title": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - 20 ADET SÖZLEŞMELİ PERSONEL ALIM İLANI (14.12.2026)",
+      "institution": "GAZİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/8ea71248-4cc8-425c-bba9-469ec449a2e7.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
       "id": "43ffacf3-c573-4469-8108-08b63a69ae6d",
       "title": "TARIM VE ORMAN BAKANLIĞI - 128 SÖZLEŞMELİ PERSONEL ALIM İLANI",
       "institution": "TARIM VE ORMAN BAKANLIĞI",
@@ -102,6 +147,36 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=43ffacf3-c573-4469-8108-08b63a69ae6d",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b9638ed1-17b7-4508-9f6e-34a7bda0bab2.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
+      "id": "324b137e-63a5-49ac-a384-3205bdc9ce21",
+      "title": "ORMAN GENEL MÜDÜRLÜĞÜ - 2026 YILI 76 ADET SÖZLEŞMELİ KORUMA VE GÜVENLİK GÖREVLİSİ (SİLAHLI)  ALIM İLANI",
+      "institution": "ORMAN GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=324b137e-63a5-49ac-a384-3205bdc9ce21",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/6d7bcc74-b4dc-42b6-9156-9ca2989fdfec.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
+      "sourceCurrent": true
+    },
+    {
+      "id": "2835566c-81a9-4ce7-9e92-6a16438e075e",
+      "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 47 ENGELLİ - 20 ESKİ HÜKÜMLÜ/TMY ALIMI",
+      "institution": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Engelli İşçi,Eski Hükümlü İşçi",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2835566c-81a9-4ce7-9e92-6a16438e075e",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/e89f94d0-a649-43a6-86dd-68453e214ee7.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-14",
@@ -435,7 +510,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-04",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "8b27a0d4-9c23-4999-92f2-90964dfa52f2",
