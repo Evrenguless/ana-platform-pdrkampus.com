@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-14T10:55:48+03:00",
+  "updatedAt": "2026-12-15T08:10:00+03:00",
   "records": [
     {
       "id": "28d3c018-8533-4786-914c-4566328ad160",
@@ -60,6 +60,81 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+      "title": "KÜLTÜR VE TURİZM BAKANLIĞI - 6 SÖZLEŞMELİ RESTORATÖR ALIMI DUYURUSU",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=45383e1b-0989-4dd0-9af9-f32cec0b63b5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b3648e8c-54c8-4622-a40d-66cc220f15c3.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-16",
+      "sourceCurrent": true
+    },
+    {
+      "id": "55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+      "title": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ - Hacettepe Üniversitesi - Sözleşmeli Bilişim Personeli Alım İlanı",
+      "institution": "HACETTEPE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/214881cb-730a-4f36-89a5-7c9b33081566.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-15",
+      "sourceCurrent": true
+    },
+    {
+      "id": "53df86f7-69bf-484f-819f-3ae498355b41",
+      "title": "ADALET BAKANLIĞI - 18 SÖZLEŞMELİ MÜHENDİS ALIMI İLANI",
+      "institution": "ADALET BAKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/0f1cf613-3639-4673-b85b-4ae336c3db08.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-15",
+      "sourceCurrent": true
+    },
+    {
+      "id": "362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+      "title": "ADALET BAKANLIĞI - 22 SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI İLANI",
+      "institution": "ADALET BAKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/0f1cf613-3639-4673-b85b-4ae336c3db08.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-15",
+      "sourceCurrent": true
+    },
+    {
+      "id": "e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+      "title": "MİLLİ SAVUNMA BAKANLIĞI - HAVA KUVVETLERİ KOMUTANLIĞINA EN AZ DÖRT YIL SÜRELİ FAKÜLTE VEYA YÜKSEKOKUL MEZUNLARINDAN 2026 YILI PİLOT SINIFI MUVAZZAF SUBAY ADAYI TEMİNİ",
+      "institution": "MİLLİ SAVUNMA BAKANLIĞI",
+      "unit": "",
+      "category": "Askeri Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e6e1b388-fcb5-4bfc-9adf-412e0da757d3",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f9c37947-783d-4a09-8e96-02679218eab8.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-14",
       "sourceCurrent": true
     },
     {
@@ -495,7 +570,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-04",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "5f3773b0-4c3d-403d-9194-f5878d185959",
@@ -630,7 +705,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-01",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "f9668f3d-e5d7-4287-a9af-9bb1df4ed5f6",
@@ -690,7 +765,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-30",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "add4bb83-a310-4b00-9f8b-6771300863f5",
@@ -705,7 +780,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-27",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "20b04c08-a1a3-4c86-93e3-f6876db3a74f",
@@ -720,7 +795,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-27",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "6119f52b-afb3-478d-aeb0-23fda9009aa5",
@@ -765,7 +840,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-25",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "f82ad1a8-39b9-4732-acb4-be6cbe8f772e",
