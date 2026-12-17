@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-17T12:52:21+03:00",
+  "updatedAt": "2026-12-17T19:36:43+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -93,6 +93,36 @@
       "sourceCurrent": true
     },
     {
+      "id": "e90603ef-c6ca-40df-b139-392a9868c134",
+      "title": "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+      "institution": "SAĞLIK BAKANLIĞI",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/711e0ea5-9aa2-4857-a072-5a859060d3df.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
+      "id": "dd1fa202-73fb-44d1-a821-be81544f05a9",
+      "title": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+      "institution": "KIRŞEHİR AHİ EVRAN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=dd1fa202-73fb-44d1-a821-be81544f05a9",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b2f3b84d-1273-46ea-9e6c-d15425989046.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
       "id": "cf61ced7-43f8-45d4-ba72-ba73e2a2327e",
       "title": "SAĞLIK BAKANLIĞI - SAĞLIK BİLGİ SİSTEMLERİ GENEL MÜDÜRLÜĞÜ SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIM İLANI 2026/2027",
       "institution": "SAĞLIK BAKANLIĞI",
@@ -153,6 +183,51 @@
       "sourceCurrent": true
     },
     {
+      "id": "850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+      "title": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (2026-02)",
+      "institution": "İNÖNÜ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=850b21c2-6881-4ecb-bb15-eac61d3e1c15",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/2796fa9c-cdc5-49b0-9f91-16a98341dc31.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
+      "id": "792f9c98-5650-4999-aa3d-b6505ed2e8b5",
+      "title": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+      "institution": "ET VE SÜT KURUMU GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=792f9c98-5650-4999-aa3d-b6505ed2e8b5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/e22540c2-7b42-45b7-bff4-a26e31e3ca4f.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
+      "id": "78c6412a-1faa-4e44-bfe7-d767ae715f85",
+      "title": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
+      "institution": "BİNGÖL ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=78c6412a-1faa-4e44-bfe7-d767ae715f85",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/a56ac679-2df8-43cd-a4f2-7787a809146d.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
       "id": "6fd982a6-5939-4288-890d-804a87695cba",
       "title": "TÜRKİYE İSTATİSTİK KURUMU (TÜİK) - TÜRKİYE İSTATİSTİK KURUMU BAŞKANLIĞI – ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
       "institution": "TÜRKİYE İSTATİSTİK KURUMU (TÜİK)",
@@ -162,6 +237,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd982a6-5939-4288-890d-804a87695cba",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/15c71ba4-c184-4a5f-bdc6-70c002559f47.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-17",
+      "sourceCurrent": true
+    },
+    {
+      "id": "05df4018-1e84-446c-a0b1-df574f8647f1",
+      "title": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI",
+      "institution": "ELEKTRİK ÜRETİM ANONİM ŞİRKETİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=05df4018-1e84-446c-a0b1-df574f8647f1",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/6ecbf1b9-d371-49f7-87d8-504ec201eb49.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-17",
