@@ -1315,13 +1315,13 @@
     },
     "personel-alim-ilanlari/duzce-universitesi-2026-2-sozlesmeli-personel/index.html": {
       "baseline_sha256": "f69f61f3cd9e83d3494a842fd35c63004510d9a021544c0881eba5ac5fe8f56b",
-      "reviewed_sha256": "d2022ec0f7f630adc9043be7651eac927ca21cd6d26151ffe855f7e92be5cf58",
+      "reviewed_sha256": "ef8d8c960646fdda3b4a6aebe2818f310218c930703bc7dd9198967e1f4d3e84",
       "reason": "Generated official public recruitment snapshot; application and other datasets preserved",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
     "personel-alim-ilanlari/index.html": {
       "baseline_sha256": "866b330b1f4bb3ed6e01a3dc78097e3cb0c237b1059d60d7668ed147dfabfb36",
-      "reviewed_sha256": "e1e3053f4cd6c4b460eab572d96f1798aa38ed9c66cac3f1966f481c4bef7561",
+      "reviewed_sha256": "8420c2a407459fd7db6d8a7110c49f8334309cb573ab63fe0940dedd49c7ab2c",
       "reason": "Generated official public recruitment snapshot; application and other datasets preserved",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
