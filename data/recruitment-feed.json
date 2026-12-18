@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-18T09:37:40+03:00",
+  "updatedAt": "2026-12-18T16:54:27+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -15,6 +15,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-03-01",
+      "sourceCurrent": true
+    },
+    {
+      "id": "6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+      "title": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
+      "institution": "İPEKYOLU KALKINMA AJANSI (İKA)",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6feffd44-bc2b-44ce-99d3-a71e39292cb4",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/74b3a99c-d72b-4c1d-912e-09a02ab93e70.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-06",
       "sourceCurrent": true
     },
     {
@@ -105,6 +120,36 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "f47c1f01-069e-42b9-b3f6-d656c9633777",
+      "title": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+      "institution": "EGE ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f47c1f01-069e-42b9-b3f6-d656c9633777",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f62bd0ee-6aa6-4141-ae6c-da6e0de2476e.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-18",
+      "sourceCurrent": true
+    },
+    {
+      "id": "68b4a31f-65fc-48cc-bd15-eef8ff700446",
+      "title": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU (SÖZLEŞMELİ PERSONEL ALIMI )",
+      "institution": "NEVŞEHİR HACI BEKTAŞ VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=68b4a31f-65fc-48cc-bd15-eef8ff700446",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/ab82469c-d13e-4985-bf20-aaf87419cbcc.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-18",
       "sourceCurrent": true
     },
     {
@@ -1155,7 +1200,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-23",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "3d77e559-3036-4ce5-8131-0d7adae39f48",
