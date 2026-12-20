@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-19T01:49:00+03:00",
+  "updatedAt": "2026-12-21T01:25:08+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -45,6 +45,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "3b413041-ee84-4df1-994e-a41d7838ac79",
+      "title": "KÜLTÜR VE TURİZM BAKANLIĞI - KAPADOKYA ALAN BAŞKANLIĞI 15 SÜREKLİ İŞÇİ PERSONEL ALIM İLANI",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "unit": "",
+      "category": "İşçi İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=3b413041-ee84-4df1-994e-a41d7838ac79",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b3648e8c-54c8-4622-a40d-66cc220f15c3.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-28",
       "sourceCurrent": true
     },
     {
@@ -102,6 +117,36 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=94601122-d801-4b92-903d-5af34ac94338",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b9638ed1-17b7-4508-9f6e-34a7bda0bab2.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "915adc42-fec7-44d3-8d32-e06ee2a1b327",
+      "title": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ - DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ 4/B SÖZLEŞMELİ PERSONEL ALIMI İLANI",
+      "institution": "DEVLET TİYATROLARI GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=915adc42-fec7-44d3-8d32-e06ee2a1b327",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/c549128e-91aa-4d30-b1b4-d680d6f06336.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "8ca8433e-0245-4e67-b8e2-391d25512311",
+      "title": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - 77 SÜREKLİ İŞÇİ ALIMI",
+      "institution": "TÜRKİYE CUMHURİYETİ DEVLET DEMİRYOLLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "İşçi İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/e89f94d0-a649-43a6-86dd-68453e214ee7.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
@@ -525,7 +570,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-14",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "324b137e-63a5-49ac-a384-3205bdc9ce21",
