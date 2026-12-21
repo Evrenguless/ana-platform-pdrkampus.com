@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-21T01:25:08+03:00",
+  "updatedAt": "2026-12-21T11:56:09+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -108,6 +108,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+      "title": "DEVLET ARŞİVLERİ BAŞKANLIĞI - 4/B SÖZLEŞMELİ PERSONEL ALIM İLANI-2",
+      "institution": "DEVLET ARŞİVLERİ BAŞKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/958a7fac-94a6-4660-a081-35af80a34e23.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
       "id": "94601122-d801-4b92-903d-5af34ac94338",
       "title": "TARIM VE ORMAN BAKANLIĞI - TARIM VE ORMAN BAKANLIĞI - 4/B SÖZLEŞMELİ GEMİ ADAMI ALIM İLANI",
       "institution": "TARIM VE ORMAN BAKANLIĞI",
@@ -147,6 +162,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ca8433e-0245-4e67-b8e2-391d25512311",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/e89f94d0-a649-43a6-86dd-68453e214ee7.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "8b68c185-3965-4745-8d95-c855af9ef0ca",
+      "title": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026/2)",
+      "institution": "TRABZON ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b68c185-3965-4745-8d95-c855af9ef0ca",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/608b37d0-4304-47d4-8cfd-679ee1f10d71.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
@@ -213,11 +243,26 @@
       "sourceCurrent": true
     },
     {
+      "id": "0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+      "title": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ) - ÖSYM Merkezi Yerleştirme",
+      "institution": "TÜRKİYE ELEKTRİK İLETİM A.Ş. GENEL MÜDÜRLÜĞÜ (TEİAŞ)",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=0ae7c3a2-7bb6-4593-a1e0-63f967f8b7f5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/d83bc441-f5c1-4353-914b-b05d9b2f1067.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-18",
+      "sourceCurrent": true
+    },
+    {
       "id": "e90603ef-c6ca-40df-b139-392a9868c134",
       "title": "SAĞLIK BAKANLIĞI - SAĞLIK BAKANLIĞI - TÜRKİYE HUDUT VE SAHİLLER SAĞLIK GENEL MÜDÜRLÜĞÜ 2026/2 ÖSYM MERKEZİ YERLEŞTİRME DUYURUSU",
       "institution": "SAĞLIK BAKANLIĞI",
       "unit": "",
-      "category": "B Grubu Memur",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
       "startsAt": null,
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e90603ef-c6ca-40df-b139-392a9868c134",
