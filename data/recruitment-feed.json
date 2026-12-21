@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-21T11:56:09+03:00",
+  "updatedAt": "2026-12-21T21:59:16+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -117,6 +117,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e9394a26-0d25-46ec-8d9f-7ac072c1e6e0",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/958a7fac-94a6-4660-a081-35af80a34e23.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-21",
+      "sourceCurrent": true
+    },
+    {
+      "id": "bb122087-4ebe-45f8-81b7-81511740466f",
+      "title": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ - PERSONEL ALIM İLANI (12 KİŞİLİK)",
+      "institution": "KIYI EMNİYETİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sürekli İşçi",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=bb122087-4ebe-45f8-81b7-81511740466f",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/57942f57-5004-4956-ad48-d5c30ed6d453.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
@@ -930,7 +945,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-04",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "a3e4111c-40ee-4316-a6a6-21435e3ac024",
