@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-22T19:48:02+03:00",
+  "updatedAt": "2026-12-23T13:01:56+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -105,6 +105,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-24",
+      "sourceCurrent": true
+    },
+    {
+      "id": "77de54d9-3a42-4d02-95f7-5d843fba5a11",
+      "title": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI",
+      "institution": "BALIKESİR ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=77de54d9-3a42-4d02-95f7-5d843fba5a11",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f9c80804-e754-43b2-99ed-443133760be9.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-23",
       "sourceCurrent": true
     },
     {
@@ -825,7 +840,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-09",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "c77b691f-b201-4bca-885b-a8fc19ce6b6e",
