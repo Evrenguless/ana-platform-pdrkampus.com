@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-24T01:57:35+03:00",
+  "updatedAt": "2026-12-24T13:36:28+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -93,6 +93,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "88db3d6e-8827-4688-aa8d-332879fe9549",
+      "title": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI - Çevre ve Şehircilik Uzman Yardımcılığı  Alım İlanı",
+      "institution": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI",
+      "unit": "",
+      "category": "A Grubu Memur (Kariyer Meslek)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=88db3d6e-8827-4688-aa8d-332879fe9549",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/8f96fa41-1d12-432e-82f3-dec94652e406.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-24",
+      "sourceCurrent": true
+    },
+    {
       "id": "4090b0da-b407-421a-945e-53d9400f3571",
       "title": "KUZEY ANADOLU KALKINMA AJANSI - KUZEY ANADOLU KALKINMA AJANSI - 4 UZMAN PERSONEL ALIMI",
       "institution": "KUZEY ANADOLU KALKINMA AJANSI",
@@ -102,6 +117,36 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=4090b0da-b407-421a-945e-53d9400f3571",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/59998809-d9a6-4b14-a473-1493147303c2.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-24",
+      "sourceCurrent": true
+    },
+    {
+      "id": "2f71ddf4-5d58-4620-8349-564d96047364",
+      "title": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ - ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜNDEN SÖZLEŞMELİ PERSONEL (4/B) ALIM İLANI-24.12.2026",
+      "institution": "ANKARA HACI BAYRAM VELİ ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f71ddf4-5d58-4620-8349-564d96047364",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/d866df9c-6b83-4cda-a871-081138501f5b.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-24",
+      "sourceCurrent": true
+    },
+    {
+      "id": "00fb26ce-7d8c-49e6-8e0a-27d8e524066d",
+      "title": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (2026-2) / Sözleşmeli Personel İlanlar",
+      "institution": "SAMSUN ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=00fb26ce-7d8c-49e6-8e0a-27d8e524066d",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/1b659935-09c5-45ea-877a-de9a21352c3b.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-24",
