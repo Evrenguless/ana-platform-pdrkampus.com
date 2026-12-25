@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-25T13:35:00+03:00",
+  "updatedAt": "2026-12-26T01:56:58+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -60,6 +60,36 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "e2d24671-a4dc-414a-9e13-b3d048d1c770",
+      "title": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - ARFF MEMURU ALIM İLANI (2026)",
+      "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e2d24671-a4dc-414a-9e13-b3d048d1c770",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/4b2f037d-6c49-4884-a384-989122add90d.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-30",
+      "sourceCurrent": true
+    },
+    {
+      "id": "e158058d-46df-47ab-9964-82895bb858f9",
+      "title": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ - DHMİ - STAJYER HAVA TRAFİK KONTROLÖRÜ VE ASİSTAN HAVA TRAFİK KONTROLÖRÜ ALIM İLANI (ARALIK 2026)",
+      "institution": "DEVLET HAVA MEYDANLARI İŞLETMESİ GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=e158058d-46df-47ab-9964-82895bb858f9",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/4b2f037d-6c49-4884-a384-989122add90d.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-30",
       "sourceCurrent": true
     },
     {
@@ -270,7 +300,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "94601122-d801-4b92-903d-5af34ac94338",
@@ -315,7 +345,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "8b68c185-3965-4745-8d95-c855af9ef0ca",
@@ -720,7 +750,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-14",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "5136b022-b233-438f-bba7-6bcfa2c22b13",
@@ -1200,7 +1230,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-02",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "26bdd65d-ebb3-4070-b9d4-2b8e46fa4fa4",
@@ -1365,7 +1395,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-11-26",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0",
