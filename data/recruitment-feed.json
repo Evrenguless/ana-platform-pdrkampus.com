@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-25T01:56:50+03:00",
+  "updatedAt": "2026-12-25T13:35:00+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -15,6 +15,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-03-01",
+      "sourceCurrent": true
+    },
+    {
+      "id": "222e49ae-d762-4b37-85ee-3c06c9487059",
+      "title": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI - İLK DEFA ATANMAK ÜZERE MEMUR ALIM İLANI",
+      "institution": "TEKİRDAĞ BÜYÜKŞEHİR BELEDİYE BAŞKANLIĞI",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=222e49ae-d762-4b37-85ee-3c06c9487059",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/d4c65294-29d3-4092-97b8-33998f4f4076.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-02-01",
       "sourceCurrent": true
     },
     {
@@ -87,6 +102,36 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7022fcd3-a485-44ee-ab68-bb56896925a1",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/62ecfe4c-9b45-4ed2-9f6f-a6f1e773bc47.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-25",
+      "sourceCurrent": true
+    },
+    {
+      "id": "2f53c74a-2c45-4002-9d62-4c7a08b8bfff",
+      "title": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ (657 S.K. 4/B) PERSONEL ALIM İLANI",
+      "institution": "ŞIRNAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=2f53c74a-2c45-4002-9d62-4c7a08b8bfff",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/57390aa0-68ce-44b9-a178-c604771c6d04.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-25",
+      "sourceCurrent": true
+    },
+    {
+      "id": "1606f1a2-d08b-4b51-8414-052dd4924818",
+      "title": "KÜLTÜR VE TURİZM BAKANLIĞI - KÜLTÜR VE TURİZM BAKANLIĞI DÖNER SERMAYE İŞLETMESİ MERKEZ MÜDÜRLÜĞÜ 7 SÖZLEŞMELİ PERSONEL ALIMI HAKKINDA DUYURU",
+      "institution": "KÜLTÜR VE TURİZM BAKANLIĞI",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=1606f1a2-d08b-4b51-8414-052dd4924818",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/b3648e8c-54c8-4622-a40d-66cc220f15c3.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-25",
@@ -795,7 +840,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-11",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "01f35120-635f-49f9-9d46-3dc18e983087",
@@ -810,7 +855,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-11",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "821e19f7-68cb-4a86-ab43-808a1aa7ee69",
