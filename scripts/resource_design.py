@@ -112,6 +112,16 @@ def repair_source_links(root, source):
   return '<a'+match.group(1)+'href="'+E(entry['replacement_url'],quote=True)+'"'+match.group(3)+' title="Özgün yayın sayfasına erişilemiyor; bağlantı kurumun ana sayfasına gider.">'+E(entry['label'])+' ↗</a>'
  return re.sub(r'<a([^>]*?)href="([^"]+)"([^>]*)>.*?</a>',replace,source,flags=re.S)
 
+def library_route(source):
+ match=re.search(r'<link rel="canonical" href="https://pdrkampus\.com(/kutuphane/(?!katalog/)[^"/]+/)">',source)
+ return match.group(1) if match else None
+
+def clean_library_page(source):
+ # Kütüphane sayfalarında ortak kalıp metin yayımlanmaz (scripts/library_page_cleanup.py).
+ from library_page_cleanup import clean
+ route=library_route(source)
+ return clean(source,route) if route else source
+
 def decorate(root,source,row=None):
  if row:
   override=load(root,'seo/resource-title-overrides.json',{}).get('entries',{}).get(row['id'])
@@ -135,9 +145,10 @@ def decorate(root,source,row=None):
    context=specific_context(row)
    topic=row.get('topic') or row.get('category') or row.get('group') or 'Rehberlik'
    lead=f"{row['title']}. {row.get('level') or 'Belirtilmiyor'} kademesi için {(row.get('type') or 'Form').lower()}; dosya önizlemesi, konu bilgileri ve kullanım önerileri."
-   source=re.sub(r'<p class="resource-lead">.*?</p>','<p class="resource-lead">'+E(lead)+'</p>',source,count=1,flags=re.S)
+   if not library_route(source):source=re.sub(r'<p class="resource-lead">.*?</p>','<p class="resource-lead">'+E(lead)+'</p>',source,count=1,flags=re.S)
    source=re.sub(r'<section class="resource-editorial" data-resource-use-context>.*?</section>','',source,flags=re.S)
    if context:source=source.replace('<details class="resource-original">','<section class="resource-editorial" data-resource-use-context><h2>Bu sürümle çalışırken</h2><p>'+E(context)+'</p></section><details class="resource-original">',1)
+   source=clean_library_page(source)
   return source
  source=source.replace('<body','<body data-resource-design="1"',1)
  source=source.replace('</head>','<link rel="stylesheet" href="/src/resource-design.css?v=20261008-2"></head>',1)
@@ -164,7 +175,7 @@ def decorate(root,source,row=None):
  if context:body=body.replace('<details class="resource-original">','<section class="resource-editorial" data-resource-use-context><h2>Bu sürümle çalışırken</h2><p>'+E(context)+'</p></section><details class="resource-original">',1)
  source=source[:match.start()]+body+source[match.end():]
  source=source.replace('</body>','<script type="application/json" id="resourcePreviewData">'+json.dumps(config,ensure_ascii=False).replace('<','\\u003c')+'</script><script type="module" src="/src/resource-preview.js?v=20261008-2"></script></body>',1)
- return repair_source_links(root,source)
+ return clean_library_page(repair_source_links(root,source))
 
 def apply(root):
  rows=load(root,'data/forms.json',[])+load(root,'data/library.json',[])+load(root,'data/collected-resources.json',[])

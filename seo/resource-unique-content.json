@@ -1,5 +1,5 @@
 {
- "_about": "Search Console verisine göre en çok gösterim alan kütüphane sayfaları için özgün metinler (11.12.2026). scripts/apply_resource_unique_content.py uygular; --check ile doğrulanır.",
+ "_about": "Search Console verisine göre en çok gösterim alan kütüphane sayfaları için özgün metinler (11.12.2026, ikinci grup 27.12.2026). scripts/apply_resource_unique_content.py uygular; --check ile doğrulanır.",
  "pages": {
   "kutuphane/saglik-kurulusuna-yonlendirme-formu-bagcilar-rehberlik-ve-arastirm": {
    "heading": "Bu form hakkında",
@@ -479,6 +479,1797 @@
     }
    ],
    "description": "Cizre RAM'ın ortaokul ve lise öğretmenleri için hazırladığı selamlaşma broşürü: selamlaşmanın kapsadığı dört beceri ve sınıfta uygulanabilecek altı pratik öneri."
+  },
+  "kutuphane/ek-1-psikososyal-koruma-onleme-ve-krize-mudahale-hizmetleri-gozlem-formu": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "EK-1, okulda travmatik bir olay yaşandığında durumu ilk kez yazıya döken formdur. Psikososyal Koruma, Önleme ve Krize Müdahale Hizmetleri Yönergesi'nin 13. maddesine göre okul ekibi bu formu olayın hemen ardından, ayrıntılı bilgi edinmek için doldurur. Aynı form il ve ilçe ekipleri tarafından da kullanılır."
+    },
+    {
+     "h3": "Formdaki bölümler"
+    },
+    {
+     "ul": [
+      "Okulun yönetici, öğretmen ve öğrenci sayısı; eğitim saatleri; toplantı salonu ile bireysel ve grup görüşmesine uygun oda sayısı.",
+      "Olayın türü: kaza, intihar, şiddet, istismar, ihmal, doğal afet, ölüm, göç, terör ya da diğer. Altında olayın ayrıntılarıyla anlatıldığı alan bulunur.",
+      "Olay anından itibaren yapılan çalışmalar.",
+      "Etkilenen kişiler ve gruplar. Her iki tablo da öncelik sırasına göre doldurulur.",
+      "Bilgi alınan kişiler, okul ekibinin yaptığı çalışmalar, öncelikli işler ve ekip üyelerinin iletişim bilgileri."
+     ]
+    },
+    {
+     "h3": "Diğer eklerden farkı"
+    },
+    {
+     "ul": [
+      "EK-1: Olayın hemen ardından doldurulan gözlem formu.",
+      "EK-2: Okul ekibi yetersiz kaldığında il veya ilçe ekibinden destek istemek için kullanılan talep formu.",
+      "EK-3: Yapılan çalışmaların raporu.",
+      "EK-4: Çalışmalar bittikten sonra doldurulan izleme formu."
+     ]
+    },
+    {
+     "p": "Formda kişilerin adı, etkilenme durumu ve telefonu birlikte yer alır. Yönerge bu kayıtların gizlilik ilkesine uygun tutulmasını ister; doldurulmuş form yalnızca ekip ve yetkili birimlerle paylaşılmalıdır."
+    }
+   ],
+   "description": "Okulda bir kriz yaşandıktan hemen sonra okul ekibinin doldurduğu EK-1 gözlem formu: bölümler, kimin doldurduğu ve EK-2, EK-3, EK-4 formlarından farkı."
+  },
+  "kutuphane/lise-selamlasmasunu-veli": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Dosyanın adında selamlaşma geçse de içerik daha geniştir: Bandırma RAM'ın lise velileri için hazırladığı bu 13 slayt, ergenle evde nezaketi ve sınırları konuşmak için bir veli toplantısı akışı sunar."
+    },
+    {
+     "h3": "Slaytların sırası"
+    },
+    {
+     "ul": [
+      "Lise çağı: kendi kararını verme isteği, arkadaşlıklar ve dijital hayat.",
+      "Evde nezaket: eve girip çıkarken selamlaşma, öğütten önce dinleme, teşekkür ve özürde örnek olma, haftada bir ortak zaman.",
+      "Özerklik ile sınır dengesi: giyim, oda ve zaman konusunda söz hakkı; güvenlik ve saatler konusunda net kurallar.",
+      "Dijital dünya: yazılı ekran kuralları, izinsiz paylaşım yapmama, siber zorbalıkta kaydedip yanıt vermeme.",
+      "Akran baskısı ve ilk ilişkiler: şifre isteme, sürekli takip ve yalnız bırakmama gibi kontrol işaretleri.",
+      "İyi dinlemenin dört adımı: bırak, bak, dinle, yanıtla.",
+      "Dikkat edilecek işaretler ve okulda kime başvurulacağı."
+     ]
+    },
+    {
+     "h3": "Toplantıda kullanırken"
+    },
+    {
+     "p": "Sunum kısa cümlelerden oluşur, bu yüzden slaytları okumak yerine her başlıkta velilerden bir örnek istemek daha verimli olur. “Yapın / Yapmayın” slaytı çıktı alınıp velilere verilebilir."
+    },
+    {
+     "p": "Kendine zarar verme ifadesi geçen slayt atlanmamalıdır. Sunum böyle bir durumda beklemeden uzmana ve okulun rehberlik servisine başvurulmasını söyler."
+    }
+   ],
+   "description": "Lise velileri için 13 slaytlık sunum: ergenle nezaket, özerklik ve sınır dengesi, dijital kurallar, dinlemenin dört adımı ve dikkat edilecek işaretler."
+  },
+  "kutuphane/ozel-ogrenme-guclugu-gozlem-formu-bagcilar-ram": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "B.G.G.8.a kodlu bu form, yaşıtlarına göre belirgin akademik güçlük yaşayan bir öğrenci sağlık kuruluşuna yönlendirilirken uzmana okuldaki gözlemleri aktarmak için kullanılır. Formun üzerinde açıkça yazdığı gibi tanılama aracı değildir: maddelerin toplamından bir puan ya da tanı çıkmaz."
+    },
+    {
+     "h3": "Kim, nasıl doldurur?"
+    },
+    {
+     "p": "Sınıf öğretmeni, veli ve rehberlik öğretmeni formu birlikte doldurur. Her madde için “Evet”, “Bazen” veya “Hayır” işaretlenir ve boş madde bırakılmaz."
+    },
+    {
+     "h3": "Gözlem başlıkları"
+    },
+    {
+     "ul": [
+      "Genel gözlem: sözel ifade ile yazılı anlatım arasındaki fark, inişli çıkışlı okul başarısı, özgüven.",
+      "Okuma: ses, hece, sözcük veya satır atlama, tersten okuma, yavaş okuma, okuduğunu anlatamama.",
+      "Yazma: b-d, m-n gibi harfleri ters yazma, okunaksız yazı, tahtadakini deftere geçirememe.",
+      "Matematik: işlemler, çarpım tablosu, para üstü, saat, gün ve ay kavramları.",
+      "Motor beceriler: top yakalama, düğme ilikleme, makas ve kalem kullanma.",
+      "Dikkat, bellek ve kavrama; işitsel, görsel ve dokunsal algılama; dil becerileri."
+     ]
+    },
+    {
+     "h3": "Yönlendirmeden önce"
+    },
+    {
+     "p": "Formun yönergesi, öğrencide başka bir değerlendirme ihtiyacı da düşünülüyorsa sağlık kuruluşundan önce bağlı olunan RAM'a yönlendirmenin uygun olabileceğini belirtir. Sağlık Kuruluşuna Yönlendirme Formu doldurulacaksa bu gözlem formu ona eklenir."
+    }
+   ],
+   "description": "Özel öğrenme güçlüğü şüphesinde sağlık uzmanına bilgi vermek için doldurulan MEB formu (B.G.G.8.a): bölümler, kimler doldurur, tanı için kullanılır mı?"
+  },
+  "kutuphane/sinir-koyma-lise-ogrenci-sunumu-2026-2027": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Uşak RAM'ın bu 12 slaytlık sunumu sınır koymayı “ilişkiyi uzaklaştırmak değil, sağlıklı hâle getirmek” olarak anlatır. Sınırı evin duvarına benzeterek başlar, sonra sınır türlerini tek tek ele alır."
+    },
+    {
+     "h3": "Yedi sınır türü"
+    },
+    {
+     "ul": [
+      "Fiziksel: mesafe ve dokunma. Örnek cümle: “Şu an sarılmak istemiyorum.”",
+      "Kişisel: özel hayatın ne kadarının kiminle paylaşılacağı.",
+      "Duygusal: kendi duygusunu yönetmek, başkasının duygusunun tüm yükünü almamak.",
+      "Zamansal: ders saati, randevu, teslim tarihi ve kendine ayrılan zaman.",
+      "Biyolojik: uyku, beslenme, sağlık ve riskli maddelerden uzak durma.",
+      "Manevi ve maddi: inançlar, para ve eşyalar.",
+      "Sanal: şifreler, fotoğraflar, sahte siteler ve siber zorbalık."
+     ]
+    },
+    {
+     "h3": "Öğrenciye verilen beş öneri"
+    },
+    {
+     "p": "Sınırını fark et, net konuş, duygunu “ben” diliyle ifade et, karşındakinin sınırına saygı duy, kaybetme korkusuna teslim olma."
+    },
+    {
+     "h3": "Derste kullanım fikri"
+    },
+    {
+     "p": "Slaytlarda soru ya da etkinlik sayfası yoktur. Bir ders saatini doldurmak için öğrencilerden her sınır türüne okuldan bir örnek yazmaları ve buna sakin, tek cümlelik bir yanıt bulmaları istenebilir."
+    }
+   ],
+   "description": "Lise öğrencileri için 12 slaytlık sınır koyma sunumu: yedi sınır türü, örnek cümleler ve sınır belirlemeye yardımcı beş öneri. Uşak RAM, 2026-2027."
+  },
+  "kutuphane/sinif-rehberlik-dosyasi-kapak-ve-icerik": {
+   "heading": "Dosyanın içinde neler var?",
+   "blocks": [
+    {
+     "p": "Bu 20 sayfalık Word dosyası yalnızca bir kapak değildir. Tuşba RAM, sınıf rehber öğretmeninin yıl boyunca kullanacağı formları kapakla birlikte tek belgede toplamıştır."
+    },
+    {
+     "h3": "Hazır gelen sayfalar"
+    },
+    {
+     "ul": [
+      "Kapak ve dosyada bulunması gereken belgelerin listesi.",
+      "Rehberlik ve Psikolojik Danışma Hizmetleri Yönetmeliği'nin 23. maddesindeki sınıf rehber öğretmeni görevleri.",
+      "Öğrenci gözlem formu (B.G.G.7.c) ve doldurma yönergesi.",
+      "Ev ziyareti formu (B.G.G.4.c): evin koşulları, ebeveyn tutumları, genel değerlendirme.",
+      "Rehberlik servisine öğrenci yönlendirme formu (S.Y.3.a).",
+      "Sınıf oturma planı şablonu."
+     ]
+    },
+    {
+     "h3": "Dosyaya sizin ekleyeceğiniz belgeler"
+    },
+    {
+     "p": "Listeye göre yıllık çalışma planı, risk haritası, sınıf listesi, ders programı, başkanlık seçim tutanağı, öğrenci bilgi formları, veli görüşme notları ve etkinlik çıktıları da dosyada bulunur. BEP dosyalarının rehberlik servisinde durduğu ayrıca not edilmiştir."
+    },
+    {
+     "h3": "Kullanmadan önce düzeltin"
+    },
+    {
+     "p": "Kapakta ve sayfa üstlerinde 2021-2022 yazar; bunları içinde bulunduğunuz yıla göre değiştirin. Sınıf rehberlik planının en geç ekim ayının ikinci haftasında müdüre onaylatılması gerektiği de bu dosyadaki yönetmelik maddesinde geçer."
+    }
+   ],
+   "description": "Sınıf rehber öğretmenleri için Word dosyası: kapak, bulunması gereken belgeler listesi, görevler, gözlem, ev ziyareti ve yönlendirme formları, oturma planı."
+  },
+  "kutuphane/bep-dosyasi-hazirlama-kilavuzu-afsin-ram": {
+   "heading": "Kılavuzda neler var?",
+   "blocks": [
+    {
+     "p": "Afşin RAM'ın sitesindeki bu dosya, MEB Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün “Bireyselleştirilmiş Eğitim Programı: Tüm Öğretmenler İçin Yol Haritası” adlı yayınıdır. İlk bölümü soru-cevap şeklinde ilerler, geri kalanı doldurulmuş örneklerden oluşur."
+    },
+    {
+     "h3": "Soru-cevap bölümü"
+    },
+    {
+     "p": "BEP'i kimin hazırladığı, birimin kimlerden oluştuğu, performansın ve amaçların nasıl belirlendiği, ailenin, okul yönetiminin ve rehber öğretmenin sorumlulukları bu bölümdedir. 18. sayfada bir BEP kontrol listesi bulunur."
+    },
+    {
+     "h3": "Ekler"
+    },
+    {
+     "ul": [
+      "EK-1: Boş BEP dosyası formatı.",
+      "EK-2 ve EK-3: Okul öncesi örnekleri (dil ve konuşma bozukluğu ile otizm; otizm).",
+      "EK-4, EK-5 ve EK-6: İlkokul örnekleri (bedensel yetersizlik; işitme yetersizliği; öğrenme güçlüğü ve DEHB).",
+      "EK-7 ve EK-8: Ortaokul örnekleri (hafif düzey; orta-ağır düzey zihinsel yetersizlik).",
+      "EK-9: Lise örneği (öğrenme güçlüğü).",
+      "EK-10, EK-11 ve EK-12: Kaba değerlendirme, ölçüt bağımlı ölçü aracı ve davranış değiştirme programı örnekleri."
+     ]
+    },
+    {
+     "h3": "Ölçüt nasıl yazılır?"
+    },
+    {
+     "p": "Örnek dosyalarda ölçüt, deneme sayısıyla birlikte verilir: 5 denemenin 4'ü başarılı sayılacaksa 4/5 (%80), 3'ü yeterliyse 3/5 (%60) yazılır. Örneklerdeki amaçları olduğu gibi kopyalamak yerine öğrencinizin kaba değerlendirme sonucundan yola çıkın; aynı tanıyı alan iki öğrencinin amaçları aynı olmayabilir."
+    }
+   ],
+   "description": "MEB'in 102 sayfalık BEP yol haritası: birim üyeleri, hazırlama aşamaları, boş BEP formatı ve okul öncesinden liseye doldurulmuş sekiz örnek dosya."
+  },
+  "kutuphane/psikososyal-koruma-onleme-ve-krize-mudahale-hizmetleri-yonergesi-2026": {
+   "heading": "Yönergede neler var?",
+   "blocks": [
+    {
+     "p": "Bu yönerge Nisan 2019 tarihli, 2739 sayılı Tebliğler Dergisi'nde yayımlanmıştır. Başlıktaki 2026, Kapaklı RAM'ın paylaşım yılıdır. Metin afet, kaza, ihmal, istismar, intihar, şiddet, terör ve göç gibi olaylardan önce, olay anında ve sonrasında verilecek psikososyal desteği düzenler."
+    },
+    {
+     "h3": "Okul ekibi kimlerden oluşur?"
+    },
+    {
+     "p": "13. maddeye göre ekibe okul müdürü ya da görevlendirdiği müdür yardımcısı başkanlık eder. Varsa rehberlik öğretmenleri ve her sınıf düzeyinden en az bir sınıf rehber öğretmeni ekipte yer alır."
+    },
+    {
+     "h3": "Okul ekibi ne yapar?"
+    },
+    {
+     "ul": [
+      "Birinci dönemin başında, ikinci dönemin başında ve sonunda olmak üzere yılda üç kez, ayrıca ihtiyaç oldukça toplanır.",
+      "Olayın hemen ardından Gözlem Formu'nu (EK-1) doldurur.",
+      "Kapasitesi yetmezse Destek Talep Formu (EK-2) ile il veya ilçe ekibinden yardım ister.",
+      "Çalışma Raporu'nu (EK-3) ve izleme bittiğinde İzleme Formu'nu (EK-4) okul müdürlüğü aracılığıyla millî eğitim müdürlüğüne gönderir.",
+      "Etkilenen kişilerin kayıtlarını gizlilik ilkesine uygun saklar, gerekirse ilgili kurumlara yönlendirir."
+     ]
+    },
+    {
+     "h3": "Hangi maddeye bakmalı?"
+    },
+    {
+     "p": "Tanımlar 3., okul müdürlüğünün görevleri 8., rehberlik öğretmeninin görevleri 9., il ekibi 11., ilçe ekibi 12. maddededir. Yönerge, 1999 tarihli Afetlerde Uygulanacak Rehberlik ve Psikolojik Danışma Hizmetleri Yönergesi'ni yürürlükten kaldırmıştır."
+    }
+   ],
+   "description": "Okul kriz ekibi kimlerden oluşur, yılda kaç kez toplanır, EK-1–EK-4 formları ne zaman doldurulur? 16 maddelik yönergenin okullar için özeti."
+  },
+  "kutuphane/otokontrol-pano-afis-serisi-ortaokul-lise-2026-2027": {
+   "heading": "Seride hangi afişler var?",
+   "blocks": [
+    {
+     "p": "İstanbul İl Millî Eğitim Müdürlüğünün bu serisi beş ayrı afişten oluşur. Hepsinin düzeni aynıdır: “Beynimde ne oluyor?” açıklaması, günlük hayattan örnekler, beceriyi geliştirme adımları, “Kendine sor” ve “Unutma” kutuları."
+    },
+    {
+     "h3": "Afişlerden öne çıkanlar"
+    },
+    {
+     "ul": [
+      "İlk Tepkim, Tek Seçeneğim Değil: dur, nefes al, duygunun adını koy, seçenekleri düşün, uygun tepkiyi seç.",
+      "Dürtü ve Davranış Arasındaki Durak: sınıf grubunda üzücü bir mesaj almak gibi örneklerle altı adım; son adım “yeniden dene”.",
+      "Dikkatimi Ben Yönetiyorum: bildirimler ve koridor sesi gibi dikkat dağıtıcılardan sonra işe geri dönmek.",
+      "Kısa vadeli istek ile uzun vadeli hedef: fark et, dur, sonucu düşün, hedefi hatırla, küçük adım seç, sürdür."
+     ]
+    },
+    {
+     "h3": "Panoda nasıl kullanılır?"
+    },
+    {
+     "p": "Afişler yazı ağırlıklıdır, bu yüzden beşini aynı anda asmak yerine iki haftada bir değiştirmek okunma ihtimalini artırır. Rehberlik dersinde “Kendine sor” kutusundaki sorular kısa bir yazma etkinliğine dönüştürülebilir. Yazıların koridordan okunabilmesi için A3 baskı A4'ten daha uygundur."
+    }
+   ],
+   "description": "Ortaokul ve lise panosu için beş otokontrol afişi: ilk tepki, dürtü ve davranış, dikkat, hedefler. Her afişte günlük örnekler ve adımlar bulunur."
+  },
+  "kutuphane/siddetin-onlenmesi-lise-ogrenci-sunumu-2026-2027": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Cizre RAM'ın lise öğrencileri için hazırladığı bu sunum tanımla yetinmez. Slaytların önemli bir bölümü “Sen olsaydın ne yapardın?” diye soran durumlardan oluşur, bu yüzden tartışmalı bir derse uygundur."
+    },
+    {
+     "h3": "Öne çıkan bölümler"
+    },
+    {
+     "ul": [
+      "Altı şiddet türü: fiziksel, sözel, psikolojik, sosyal dışlama, dijital ve ekonomik.",
+      "Şaka mı, sınır ihlali mi? Karşı tarafın rızası var mı, davranış tekrar ediyor mu, niyet ne?",
+      "Öfke kontrolü: dur, düşün, davran. Dört sayarak nefes alma, tutma ve verme.",
+      "Aynı olaya üç tepki: eşyası izinsiz alınan öğrencinin pasif, agresif ve atılgan yanıtı.",
+      "Akran baskısına karşı beş yol: mazeret üretme, konuyu değiştirme, destekçi bulma, uzaklaşma, yardım isteme.",
+      "Dijital şiddet: sahte hesap, izinsiz fotoğraf paylaşma ve gruptan dışlama."
+     ]
+    },
+    {
+     "h3": "Uygularken"
+    },
+    {
+     "p": "Kavgaya tanık olma ve sosyal medyada hedef alınma durumları küçük gruplara dağıtılabilir. Sınıfta gerçekten yaşanmış bir olay varsa isim vermeden, sunumdaki örnekler üzerinden konuşmak daha güvenlidir. Ortaokul için ayrı bir sürüm vardır; o sürümün örnekleri daha basittir."
+    }
+   ],
+   "description": "Cizre RAM'ın lise sunumu: şiddet türleri, “şaka mı, sınır ihlali mi?” soruları, öfke kontrolü, atılgan tepki ve akran baskısına hayır deme yolları."
+  },
+  "kutuphane/otokontrol-ilkokul-ogretmen-brosuru-2026": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Afşin RAM'ın iki sayfalık broşürü otokontrolün doğuştan gelmediğini, zamanla öğrenildiğini anlatır ve öz yönetimi altı bileşene ayırır. Her bileşen küçük bir çocuk örneğiyle açıklanmıştır."
+    },
+    {
+     "h3": "Altı bileşen"
+    },
+    {
+     "ul": [
+      "Dürtü kontrolü: canı çikolata isteyen çocuğun yemek sonrasını beklemesi.",
+      "Öz disiplin: kimse hatırlatmadan başladığı işi bitirmesi.",
+      "Stres yönetimi: okula yeni başlayan çocuğun, ailesinin onu alacağını düşünerek kendini yatıştırması.",
+      "Öz motivasyon: ödevini dışarıdan ödül beklemeden yapması.",
+      "Hedef belirleme ve organizasyon becerileri: ne istediğini seçmesi, işlerini sıraya koyması."
+     ]
+    },
+    {
+     "h3": "Sınıfta denenebilecekler"
+    },
+    {
+     "p": "Broşürdeki etkinlikler sınıfa kolay uyarlanır: olaylara göre duygu kartı seçmek, sinirlenince “dur, düşün, yap” kuralını uygulamak, zamanlama oyunları ve Uno, Jenga gibi sıra beklemeyi gerektiren oyunlar."
+    },
+    {
+     "h3": "Öğretmen ve veli sürümü aynı mı?"
+    },
+    {
+     "p": "Büyük ölçüde evet. Afşin RAM iki kapak hazırlamış, iç metni aynı tutmuştur; bu dosyada da etkinlik başlığı “evde uygulanabilecek” diye geçer. Velilere dağıtacaksanız veli kapaklı sürümü kullanın."
+    }
+   ],
+   "description": "Afşin RAM'ın ilkokul öğretmen broşürü: öz yönetimin altı bileşeni, örnekleri ve sınıfta uygulanabilecek duygu kartı, “dur-düşün-yap” ve sıra oyunları."
+  },
+  "kutuphane/mahremiyet-egitimi-veli-bilgilendirme-brosuru": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Latif Büyükdağ İlkokulunun bu iki sayfalık broşürü mahremiyet eğitimini aşamalara ayırır. Metin sık satırlıdır; velilere dağıtmadan önce toplantıda birkaç maddeyi örnekle açıklamak yararlı olur."
+    },
+    {
+     "h3": "Velilere önerilenler"
+    },
+    {
+     "ul": [
+      "Çocuğun özel bölgelerine dokunarak ya da vurarak sevgi göstermemek ve buna yönelik şaka yapmamak.",
+      "Kıyafetlerini başkalarının yanında değiştirmemek.",
+      "Yatağını, imkân ölçüsünde de odasını ayırmak.",
+      "Odasına girerken, eşyasını alırken ve onu öperken izin istemek.",
+      "Tuvalet ve banyoda özel alanına özen göstermek.",
+      "Üstünü değiştirirken de onayını almak, öfkeyle davranmamak."
+     ]
+    },
+    {
+     "h3": "Çocuk cinsellikle ilgili soru sorarsa"
+    },
+    {
+     "p": "Broşür utanıp geçiştirmek yerine iyi dinlemeyi, yaşına uygun ve doğru yanıt vermeyi önerir. Çocuk cezalandırılmayacağını bildiğinde soruyu yeniden size getirir."
+    },
+    {
+     "h3": "Okulda kullanırken"
+    },
+    {
+     "p": "Metinde istismarın türleri de anlatılır. Broşürü dağıtırken velilere bir şüphe olduğunda çocuğu sorgulamadan rehberlik servisine başvurabileceklerini, acil durumda 112'yi, sosyal destek için Alo 183'ü arayabileceklerini de söyleyin."
+    }
+   ],
+   "description": "Okul öncesi ve ilkokul velileri için mahremiyet broşürü: bedenine saygı, oda ve yatak ayırma, izin isteme, tuvalet eğitimi ve çocuğun sorularını yanıtlama."
+  },
+  "kutuphane/disiplin-kurulu-icin-ogrenci-gorusme-formu": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "B.K.G.2.a kodlu form, ortaöğretim kurumlarında Öğrenci Ödül ve Disiplin Kuruluna sevk edilen öğrenci için rehberlik öğretmeninin hazırladığı görüşme raporudur. Öğrencinin olay sırasındaki psikolojik durumunu anlatır; suçlu olup olmadığına karar vermez."
+    },
+    {
+     "h3": "Formdaki alanlar"
+    },
+    {
+     "ul": [
+      "Olay tarihi, rehberlik servisine sevk tarihi ve dilekçe bilgisi.",
+      "Olayda adı geçen öğrenciler ve görüşülen kişiler.",
+      "Görüşmenin özeti.",
+      "Öğrencinin psikososyal incelenmesi.",
+      "Rehberlik öğretmeninin görüş ve önerileri."
+     ]
+    },
+    {
+     "h3": "Doldururken dikkat edilecekler"
+    },
+    {
+     "ul": [
+      "Olay tarihi ile sevk tarihi farklı olabilir; ikisini de, sonuna da rapor tarihini yazın.",
+      "Gerekirse tanık öğrenciler, sınıf rehber öğretmeni ve veliyle görüşüp adlarını görüşülen kişiler alanına ekleyin.",
+      "Öğrencinin olay anındaki ve görüşme anındaki durumunu ayrı ayrı anlatın.",
+      "Psikososyal inceleme için Ortaöğretim Kurumları Yönetmeliği'nin 168. maddesindeki ölçütlere bakın: yaş, aile ve çevre, davranışın koşulları, ders durumu, önceki cezalar.",
+      "“Ceza almalı” ya da “almamalı” gibi kesin ifadeler yerine davranışın tekrarını önleyecek öneriler yazın."
+     ]
+    },
+    {
+     "p": "Form okul yönetimine verilirken bir örneği öğrencinin dosyasında saklanır."
+    }
+   ],
+   "description": "Okul rehberlik öğretmeninin disiplin kuruluna sunduğu MEB formu (B.K.G.2.a): alanlar, 168. madde, neler yazılır ve hangi ifadelerden kaçınılır?"
+  },
+  "kutuphane/ogrenci-davranislarini-degerlendirme-kurulu-ifade-tutanagi": {
+   "heading": "Bu tutanak hakkında",
+   "blocks": [
+    {
+     "p": "Bu Word dosyası, ortaokulda Öğrenci Davranışlarını Değerlendirme Kurulunun bir olayla ilgili öğrenciden yazılı ifade istemesi için hazırlanmış tek sayfalık bir şablondur. Resmî bir MEB formu değil, Cengiz Topel Ortaokulunun kendi hazırladığı belgedir."
+    },
+    {
+     "h3": "Tutanaktaki alanlar"
+    },
+    {
+     "ul": [
+      "İddia edilen olayın tarihi ve kısa konusu.",
+      "Öğrencinin adı, sınıfı ve numarası.",
+      "Öğrencinin ifadesini yazacağı boş satırlar.",
+      "Tarih, imza ve ad soyad."
+     ]
+    },
+    {
+     "h3": "Kendi okulunuza uyarlayın"
+    },
+    {
+     "p": "Dosyada kurul başkanı olarak bir kişinin adı yazılı gelir. Çıktı almadan önce bu adı silip kendi okulunuzdaki kurul başkanının adını yazın."
+    },
+    {
+     "h3": "İfade alınırken"
+    },
+    {
+     "p": "Konu alanına kesinleşmiş bir suçlama değil, tarih ve yer içeren tarafsız bir cümle yazın. Öğrenciye ne yazacağı söylenmemeli, sakinleşmesi için zaman tanınmalıdır. İfadede ihmal, istismar ya da kendine zarar verme bilgisi geçerse bu artık yalnızca bir davranış konusu değildir; rehberlik servisine ve okul yönetimine hemen haber verin."
+    }
+   ],
+   "description": "Ortaokullar için tek sayfalık ifade tutanağı: hangi alanlar var, dosyadaki hangi bilgiler değiştirilmeli ve ifade alırken nelere dikkat edilir?"
+  },
+  "kutuphane/2026-2027-genel-rehberlik-hedefi-selamlasma-uygulama-cercevesi": {
+   "heading": "Sayfada neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Atakum RAM'ın bu yazısı, 2026-2027 eğitim öğretim yılının genel rehberlik hedefi olan selamlaşmanın neden seçildiğini anlatır. İndirilecek bir dosya değil, kısa bir web sayfasıdır; etkinlik planı içermez."
+    },
+    {
+     "h3": "Selamlaşma neden önemli?"
+    },
+    {
+     "ul": [
+      "Her iletişimin ilk adımıdır.",
+      "Karşıdakine saygı duyduğunuzu ve değer verdiğinizi göstermenin en basit yoludur.",
+      "Öğrencinin okulda güvende ve ait hissetmesine yardım eder.",
+      "Daha sıcak bir okul ortamı oluşturur.",
+      "Sosyal becerileri ve özgüveni destekler."
+     ]
+    },
+    {
+     "p": "RAM bu hedef için öğretmen, veli ve öğrencilerden günlük hayatta örnek olmalarını ister ve “Gülümse ve selam ver!” çağrısıyla bitirir."
+    },
+    {
+     "h3": "Okul planına nasıl yazılır?"
+    },
+    {
+     "p": "Bu metin, yıllık çerçeve planda hedefin gerekçesi olarak kullanılabilir. Uygulama için kapıda karşılama, günün selamlaşma elçisi, pano çalışması ve veli broşürü gibi işler ayrı ayrı planlanmalıdır. Selam vermek istemeyen ya da zorlanan bir öğrenci için gülümseme veya el sallama gibi seçenekler sunmak, zorlamaktan daha doğrudur."
+    }
+   ],
+   "description": "2026-2027 genel rehberlik hedefi selamlaşma: Atakum RAM'ın açıklaması, beş gerekçe ve okulda yıl boyunca uygulamak için öneriler."
+  },
+  "kutuphane/iletisim-becerileri-sunum": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Kaynarca Atatürk Ortaokulunun bu 23 slaytlık sunumu iletişimi “beş gücümüz” etrafında toplar: etkin dinleme, ben dili, empati, beden dili ve nezaket. Son slayt doğrudan ortaokul öğrencilerine seslenir."
+    },
+    {
+     "h3": "Öne çıkan slaytlar"
+    },
+    {
+     "ul": [
+      "İyi dinleyici ile kötü dinleyicinin yan yana karşılaştırması.",
+      "Sen dilinden ben diline üç örnek. “Çok bencilsin, beni hiç oyuna almıyorsun” yerine “Beni oyuna almadığında kendimi yalnız hissediyorum.”",
+      "Ben dilinin karşı tarafı savunmaya itmeden sorunu anlatmaya yaraması.",
+      "Sağlıklı iletişim için sekiz kural: bağırmak yerine sakin konuşmak, lakap takmak yerine isimle seslenmek gibi."
+     ]
+    },
+    {
+     "h3": "Kullanmadan önce bir düzeltme"
+    },
+    {
+     "p": "17. slaytın başlığı “Nezaket” olsa da altındaki metin bir önceki beden dili slaytının aynısıdır. Sunumdan önce bu slayta sınıfınıza uygun birkaç nezaket örneği yazın: söz isterken “lütfen”, hata yapınca “özür dilerim” demek gibi. Yazılar resim olarak eklendiği için eski metnin üzerine bir kutu koymanız gerekir."
+    },
+    {
+     "h3": "Etkinliğe dönüştürmek için"
+    },
+    {
+     "p": "Sen dili slaytındaki sağ sütunu kapatıp öğrencilerden ben diliyle yeniden yazmalarını isteyebilirsiniz."
+    }
+   ],
+   "description": "Ortaokul için 23 slaytlık iletişim becerileri sunumu: etkin dinleme, ben dili, empati, beden dili, nezaket ve sağlıklı iletişim için sekiz kural."
+  },
+  "kutuphane/coklu-yabanci-dil-egitim-modeli-ortaokul-haftalik-ders-cizelgesi-meb-tegm-meb-gov-tr-4c414a3c0d": {
+   "heading": "Çizelgede neler var?",
+   "blocks": [
+    {
+     "p": "Bu belge, Çoklu Yabancı Dil Eğitim Modeli uygulayan ortaokulların haftalık ders çizelgesidir. Talim ve Terbiye Kurulunun 9 Mayıs 2025 tarihli kararıdır ve modelin 2025-2026'dan itibaren yeni katılan okullarda 5. sınıftan başlayarak kademeli uygulanmasını öngörür."
+    },
+    {
+     "h3": "Yabancı dil saatleri"
+    },
+    {
+     "ul": [
+      "Birinci yabancı dil: 5. sınıfta 14, 6. sınıfta 8, 7. sınıfta 7, 8. sınıfta 5 saat.",
+      "İkinci yabancı dil: her sınıf düzeyinde 2 saat."
+     ]
+    },
+    {
+     "h3": "Toplam saatler"
+    },
+    {
+     "p": "Haftalık toplam bütün sınıflarda 40 saattir. Zorunlu dersler 5. sınıfta 36, 6 ve 7. sınıflarda 35, 8. sınıfta 34 saat tutar; kalan 4, 5 ve 6 saat seçmeli derslere ayrılır."
+    },
+    {
+     "h3": "Seçmeli ders kuralları"
+    },
+    {
+     "ul": [
+      "5. sınıfta “Din, Ahlak ve Değer” ile “Kültür, Sanat ve Spor” gruplarının her birinden en az bir ders seçilir.",
+      "6, 7 ve 8. sınıfta bunlara “İnsan, Toplum ve Bilim” grubu da eklenir.",
+      "Ders adının yanındaki parantez, dersin kaç kez alınabileceğini gösterir.",
+      "Veli talebiyle okul, 10 ders saatine kadar ek eğitici faaliyet uygulayabilir."
+     ]
+    },
+    {
+     "p": "Çizelge yalnızca bu modele dâhil okullar içindir; diğer ortaokullar kendi haftalık ders çizelgesini kullanır."
+    }
+   ],
+   "description": "Çoklu Yabancı Dil Eğitim Modeli ortaokul ders saatleri: 5. sınıfta 14 saat birinci yabancı dil, ikinci dil saatleri, seçmeli dersler ve uygulama kuralları."
+  },
+  "kutuphane/danismanlik-egitim-tedbiri-3-aylik-ara-rapor": {
+   "heading": "Bu rapor hakkında",
+   "blocks": [
+    {
+     "p": "Eti RAM'ın paylaştığı bu Word şablonu, hakkında danışmanlık ya da eğitim tedbiri kararı bulunan çocukla üç ay boyunca yapılan çalışmayı rapora dökmek içindir. Planlanan ile gerçekleşen görüşmeleri yan yana göstermesi en kullanışlı yanıdır."
+    },
+    {
+     "h3": "Rapordaki bölümler"
+    },
+    {
+     "ul": [
+      "Kararı veren mahkeme, karar tarihi ve dosya numarası.",
+      "Çocuğun kimlik ve eğitim bilgileri; tedbirin konusu (suça sürüklenen, tanık, mağdur, risk grubu).",
+      "Raporun kapsadığı dönem ve uygulama planının amaçları.",
+      "Öğrenciyle sekiz, veliyle dört görüşme için tablo: planlanan görüşme, amaç, gerçekleşen tarih, açıklama.",
+      "Hedeflere ulaşılıp ulaşılmadığı ve nedeni.",
+      "Çocuğun gelişimi, gayreti ve önerilen yeni çalışmalar."
+     ]
+    },
+    {
+     "h3": "Yazarken"
+    },
+    {
+     "p": "Gerçekleşmeyen görüşmeyi silmeyin; açıklama sütununa nedenini yazın. “Olumlu gelişme var” gibi genel bir cümle yerine devamsızlık günü ya da görüşmeye gelme sayısı gibi gözlenebilir bir bilgi verin. Görüşmede paylaşılan özel ayrıntıların hepsi rapora girmez, yalnızca tedbirin amacıyla ilgili olanlar yazılır."
+    },
+    {
+     "p": "Belge çocuğun kimlik ve dava bilgilerini taşır, bu yüzden boş şablon dışında ortak klasöre konmamalıdır."
+    }
+   ],
+   "description": "Danışmanlık ve eğitim tedbiri için üç aylık ara rapor şablonu: mahkeme bilgileri, sekiz öğrenci ve dört veli görüşmesi, hedef değerlendirmesi."
+  },
+  "kutuphane/evde-egitim-hizmetleri-plani-aylik-uygulama-cizelgesi": {
+   "heading": "Bu çizelge hakkında",
+   "blocks": [
+    {
+     "p": "Bu çizelge, evde eğitim alan öğrencinin hangi gün hangi dersi yaptığını gösteren aylık imza kaydıdır. Esenyurt RAM düzenlenebilir Word dosyası olarak paylaşmıştır. MEB'in 2025 kılavuzundaki güncel EK-2'de dört ders bloğu ve “Kazanım” alanı bulunur, bu sürümde ise üç blok vardır ve kazanım yazılmaz. Okulunuz kılavuzdaki biçimi istiyorsa bu iki farkı ekleyin."
+    },
+    {
+     "h3": "Nasıl doldurulur?"
+    },
+    {
+     "ul": [
+      "Ay adı üste yazılır. Satırlarda 1'den 31'e kadar günler bulunur.",
+      "Yan yana üç ders bloğu vardır; her blokta dersin adı, veli ya da refakatçinin adı soyadı ve imzası yer alır.",
+      "Ders bitince öğretmen çizelgeyi veliye veya refakatçiye imzalatır."
+     ]
+    },
+    {
+     "p": "Belgedeki açıklama imzanın ders sonunda alınmasını ister. Ay sonunda toplu imza almak bu kurala uymaz ve yapılmayan dersin yapılmış görünmesine yol açabilir."
+    },
+    {
+     "h3": "Pratik notlar"
+    },
+    {
+     "p": "Aynı gün üçten fazla farklı ders varsa ikinci bir sayfa kullanın. Öğrenci hastaneye gittiği ya da ders yapılamadığı için boş kalan günü boş bırakıp nedenini okul idaresine ayrıca bildirin. Haftalık planı göstermek için bu çizelge değil, Evde Eğitim Haftalık Ders Programı kullanılır."
+    }
+   ],
+   "description": "Evde eğitimde verilen derslerin günlük imza çizelgesi: kim doldurur, kim imzalar ve ay sonunda ne yapılır?"
+  },
+  "kutuphane/2026-2027-11-sinif-rehberlik-plani": {
+   "heading": "Planda neler var?",
+   "blocks": [
+    {
+     "p": "Kızıltepe RAM'ın bu Excel dosyası, 11. sınıf rehberlik etkinliklerini eylülden hazirana kadar aylara ve haftalara dağıtır. Her kazanımın yanında etkinliğin adı yazılıdır, bu sayede etkinliği MEB kitabında aramak kolaylaşır."
+    },
+    {
+     "h3": "Yılın ana konuları"
+    },
+    {
+     "ul": [
+      "Kendini tanıma: Güçlü Yönlerim, Kişilik Yapbozum, Değer Tüneli.",
+      "Ders çalışma ve sınav: Erteleme Bingosu, Başarısızlık mı Veri mi?, Bugün Çok İyi Çalışacağım.",
+      "Aile ve arkadaşlık: Aile Halkası, Yeni Yollar, Benim İçin Arkadaşlık.",
+      "Topluma katkı: Sensiz Bir Eksiğiz, Benim de Katkım Olsun.",
+      "Sağlık: Alışkanlıklarım Sağlığım, Bedeninle Barış Sağlıkla Yaşa.",
+      "Meslek seçimi: Güvenilir mi?, Kariyerimi Planlıyorum, Amaçlarım ve Seçeneklerim."
+     ]
+    },
+    {
+     "h3": "Kullanmadan önce düzeltin"
+    },
+    {
+     "ul": [
+      "Okul adı satırında “ortaokulu” yazar; lisenizin adıyla değiştirin.",
+      "Birkaç etkinlik adında yazım hatası vardır (“Kişilk Yapbozum”, “Bemim Kararım”).",
+      "Sınıf şubesi, rehber öğretmen ve müdür adı boş gelir."
+     ]
+    },
+    {
+     "p": "12. sınıfta sınav ve tercih konuları ağırlık kazanacağı için meslek araştırma etkinliklerini bu yıl atlamamak iyi olur."
+    }
+   ],
+   "description": "11. sınıf rehberlik planı, Excel: aylara göre kazanımlar ve etkinlik adları, tatil haftaları, imza alanı ve kullanmadan önce düzeltilecek yerler."
+  },
+  "kutuphane/zaman-yonetimi-moduler-pano": {
+   "heading": "Panoda neler var?",
+   "blocks": [
+    {
+     "p": "Suşehri RAM'ın bu panosu, 12 yatay A4 sayfanın birleşmesiyle tek bir büyük pano oluşturur. Dosyanın ilk sayfasında yapım talimatı ve bitmiş hâlinin resmi vardır."
+    },
+    {
+     "h3": "Panodaki içerik"
+    },
+    {
+     "ul": [
+      "Eisenhower matrisi: önemli ve acilse hemen yap, önemli ama acil değilse planla, acil ama önemli değilse destek al veya devret, ikisi de değilse gözden geçir ya da iptal et.",
+      "Beş öneri: hedefini belirle, takvim oluştur, işleri önem sırasına koy, kısa molalarla aralıklı çalış, planını takip edip gerekirse yenile.",
+      "Alt yazı: “Zaman durmaz, sen de durma.”"
+     ]
+    },
+    {
+     "h3": "Nasıl yapılır?"
+    },
+    {
+     "ul": [
+      "Sayfaları renkli yazdırın ve yazıcı ayarında “Sığdır” seçeneğini işaretleyin.",
+      "Beyaz kenarları makasla kesin.",
+      "Dört sütun ve üç satır olacak şekilde birleştirip sabitleyin."
+     ]
+    },
+    {
+     "p": "İlk sayfa yalnızca talimattır, panoya konmaz."
+    },
+    {
+     "h3": "Etkinlik fikri"
+    },
+    {
+     "p": "Panonun yanına boş bir Eisenhower tablosu asıp öğrencilerden o haftanın işlerini yapışkan notlarla dört kutuya yerleştirmelerini isteyin. Sınav haftasından önce yapıldığında tablo daha gerçekçi dolar."
+    }
+   ],
+   "description": "12 A4 sayfadan oluşan zaman yönetimi panosu: Eisenhower matrisi, beş öneri ve adım adım baskı, kesme ve birleştirme bilgisi."
+  },
+  "kutuphane/evde-egitim-hizmetleri-kilavuzu-2025": {
+   "heading": "Kılavuzdan önemli noktalar",
+   "blocks": [
+    {
+     "p": "Kılavuz, sağlık sorunu nedeniyle okula gidemeyen öğrencinin evde nasıl eğitim alacağını soru-cevap biçiminde anlatır. Körfez RAM'ın sitesinde yayımlanan 2025 sürümünde 21 başlık ve Veli Sözleşmesi (EK-1) ile Aylık Uygulama Çizelgesi (EK-2) bulunur."
+    },
+    {
+     "h3": "Başvuru için neler gerekir?"
+    },
+    {
+     "p": "Başvuru öğrencinin okuluna ya da RAM'a yapılır. Velinin yazılı başvurusu, Durum Bildirir Sağlık Kurulu Raporu ve okula kayıtlı öğrenciler için Eğitsel Değerlendirme İstek Formu istenir. Koruyucu aile yanında ya da kurum bakımında olan çocuklar için ek belge gerekir."
+    },
+    {
+     "h3": "Kim karar verir?"
+    },
+    {
+     "p": "RAM'daki kurul değerlendirme yapıp rapor düzenler, kararı il veya ilçe özel eğitim hizmetleri kurulu verir. Hizmetin planlanması için süre, evde eğitim kararından sonra en geç on iş günüdür. Karar o eğitim öğretim yılı boyunca geçerlidir."
+    },
+    {
+     "h3": "Haftada kaç saat ders verilir?"
+    },
+    {
+     "ul": [
+      "İlköğretimde ve özel eğitim programı uygulanan ortaöğretim okullarında en az 10 saat.",
+      "Diğer liselerde en az 16 saat.",
+      "Üst sınır, öğrencinin okulundaki haftalık ders saatidir."
+     ]
+    },
+    {
+     "h3": "Okulun ve öğretmenin işleri"
+    },
+    {
+     "p": "Okul, e-Okul'da “Evde Eğitim Alıyor” seçeneğini işaretler, ders programını hazırlar ve BEP birimini toplar. Öğretmen BEP'i uygular, EK-2 çizelgesini doldurur, notları okula teslim eder. Yüz yüze ders esastır; sağlık riski varsa ya da öğretmen görevlendirilemiyorsa kurul kararıyla uzaktan canlı ders verilebilir."
+    }
+   ],
+   "description": "Evde eğitim başvurusu, gerekli belgeler, haftalık en az ders saati, kararın süresi, okulun, öğretmenin ve ailenin görevleri: 2025 kılavuzunun özeti."
+  },
+  "kutuphane/bilincli-teknoloji-kullanimi-veli-sunumu-2026": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Bandırma RAM'ın 13 slaytlık sunumu ortaokul velilerine yöneliktir. Teknolojiyi düşman göstermez; son slaydındaki mesaj “bilinçsiz kullanım zararlıdır” cümlesidir."
+    },
+    {
+     "h3": "Slaytların akışı"
+    },
+    {
+     "ul": [
+      "Ortaokul dönemi neden hassas? Kimlik gelişimi, akran etkisi ve risk alma eğilimi.",
+      "Medyanın yararları: eğitim içeriği, araştırma ve üretim.",
+      "Olası riskler: bağımlılık, siber zorbalık, uygunsuz içerik, mahremiyet ihlali, uyku sorunu.",
+      "Bağımlılık belirtileri: sürekli ekrana bakma, süreye uyamama, derslerde düşüş, öfke.",
+      "Dijital ayak izi: paylaşılan içerik kalıcıdır, konum bilgisi yeri belli eder."
+     ]
+    },
+    {
+     "h3": "Evde uygulanabilecek üç kural"
+    },
+    {
+     "p": "Aile medya sözleşmesi yapmak, yatmadan bir saat önce ekranı kapatmak ve yemek masasına telefon getirmemek."
+    },
+    {
+     "h3": "Veli toplantısında"
+    },
+    {
+     "p": "Slaytlar madde başlıklarından oluşur, sunumu yapan kişinin örneklerle tamamlaması gerekir. Toplantının sonunda velilerle boş bir aile medya sözleşmesi doldurmak, önerileri evde denenebilir hâle getirir. Kuralların veliler için de geçerli olması, sunumdaki “ebeveyn rol modeldir” slaytının özüdür."
+    }
+   ],
+   "description": "Ortaokul velileri için 13 slaytlık medya kullanımı sunumu: bağımlılık belirtileri, siber zorbalık, aile medya sözleşmesi ve evde uygulanacak kurallar."
+  },
+  "kutuphane/verimli-ders-calisma-ortaokul-sunum": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Seyhan RAM'ın bu sunumu 54 slaytla oldukça kapsamlıdır. Tek ders saatine sığmaz; konu başlıkları iki ya da üç derse bölünebilir."
+    },
+    {
+     "h3": "Bölümler"
+    },
+    {
+     "ul": [
+      "Amaç belirleme: “Nasıl bir gelecek istiyorum?” gibi sorular.",
+      "Planlama: dönemlik, haftalık ve günlük plan. Haftalık çizelgeye önce zorunlu işler, sonra ders saatleri yazılır.",
+      "Çalışma düzeni: 45 dakika ders, 5 dakika tekrar, 10 dakika dinlenme.",
+      "Verimi düşürenler: yatarak çalışmak, hayal kurmak, uzun telefon konuşmaları, arkadaşa hayır diyememek.",
+      "Çalışma ortamı ve aynı anda tek işle ilgilenme.",
+      "Not tutma, farklı kaynaklardan yararlanma, etkili okuma ve tekrar."
+     ]
+    },
+    {
+     "h3": "En işe yarar bölüm"
+    },
+    {
+     "p": "Not tutma kısmında altı sorun ve çözümü eşleştirilir. “Zihnim dağılıyor” diyene önde oturması ve soru hazırlaması, “Öğretmen çok hızlı konuşuyor” diyene kısaltma kullanıp akşam temize çekmesi önerilir."
+    },
+    {
+     "h3": "Dikkat"
+    },
+    {
+     "p": "Sunumda geçen unutma yüzdeleri kaynak gösterilmeden verilmiştir ve slaytlar arasında tam tutmaz. Bu sayıları kesin veri gibi aktarmak yerine “tekrar edilmeyen bilgi hızla unutulur” fikrini vurgulayın."
+    }
+   ],
+   "description": "Seyhan RAM'ın 54 slaytlık verimli ders çalışma sunumu: amaç belirleme, planlama, not tutma sorunları ve çözümleri, etkili okuma, tekrar."
+  },
+  "kutuphane/siddetin-onlenmesi-ortaokul-ogrenci-sunumu-2026-2027": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Cizre RAM'ın “Birlikte Güçlüyüz!” başlıklı sunumu şiddeti ortaokul diline indirir ve kısa kutucuklarla ilerler. Tek ders saatinde bitirilebilecek uzunluktadır."
+    },
+    {
+     "h3": "Derste konuşulacak başlıklar"
+    },
+    {
+     "ul": [
+      "Fiziksel, sözel, duygusal ve siber şiddet.",
+      "Şaka mı, şiddet mi? İki taraf da gülüyorsa şaka, biri üzülüyorsa şiddettir.",
+      "Öfkelenince: ona kadar say, derin nefes al, uzaklaş, biriyle konuş.",
+      "Çatışma çözme: dinle, sakin kal, anla, birlikte çözüm bul.",
+      "Akran baskısına hayır demek ve gerçek dostu tanımak.",
+      "Yardım isteyebileceği kişiler: öğretmen, aile, rehber öğretmen."
+     ]
+    },
+    {
+     "h3": "Senaryo slaytı"
+    },
+    {
+     "p": "Sınıfta bir öğrencinin çantası saklanıyor, diğerleri gülüyor. Öğrenciler dört seçenekten birini seçiyor: sessiz kalmak, birlikte gülmek, arkadaşına söylemek ya da öğretmene haber vermek. Önce gizli oylama yapıp sonra her seçeneğin çantası saklanan öğrenciye ne hissettireceğini konuşmak, doğrudan “doğru cevabı” söylemekten daha etkilidir."
+    },
+    {
+     "p": "Yaşananları not almak ve kanıt saklamak önerisi siber zorbalık için de geçerlidir."
+    }
+   ],
+   "description": "Cizre RAM'ın ortaokul sunumu: dört şiddet türü, şaka ile şiddetin farkı, öfke yönetimi, çatışma çözme adımları ve seçenekli bir sınıf senaryosu."
+  },
+  "kutuphane/danismanlik-tedbiri-calismalarini-ve-etkilerini-degerlendirme-surec-raporu": {
+   "heading": "Bu rapor hakkında",
+   "blocks": [
+    {
+     "p": "Afşin RAM'ın bu Word şablonu, mahkemenin danışmanlık tedbiri verdiği çocukla yürütülen çalışmaların etkisini anlatmak için kullanılır. Rapor tarihi ve numarasıyla başlar, iki sayfadır."
+    },
+    {
+     "h3": "İstenen bilgiler"
+    },
+    {
+     "ul": [
+      "Mahkeme, karar tarihi ve dosya numarası.",
+      "Çocuğun kimlik, eğitim ve adres bilgileri.",
+      "Tedbirin konusu: suça sürüklenen, mağdur, tanık ya da risk grubu.",
+      "Dönemin amaçları ile öğrenci ve aile görüşmeleri tablosu.",
+      "Hedeflere ulaşılıp ulaşılmadığı ve çocuğun gösterdiği gelişme.",
+      "Danışmanlık tedbirini uygulayan kişinin bilgileri."
+     ]
+    },
+    {
+     "h3": "Göndermeden önce mutlaka bakın"
+    },
+    {
+     "p": "Şablonun sonunda görüşmelerin yeterli geldiği için sonlandırıldığını söyleyen hazır bir cümle vardır. Çalışma sürüyorsa bu cümleyi silin; aksi hâlde rapor, tedbirin bittiği izlenimini verir."
+    },
+    {
+     "h3": "Ara rapordan farkı"
+    },
+    {
+     "p": "Eti RAM'ın üç aylık ara raporunda görüşme satırları önceden numaralıdır ve devam eden sürece göre düzenlenmiştir. Bu belge, hazır kapanış cümlesi nedeniyle sürecin sonundaki değerlendirmeye daha yakındır. Hangi biçimin isteneceğini ilgili kuruma sorun."
+    }
+   ],
+   "description": "Danışmanlık tedbiri süreç raporu şablonu: hangi bilgiler istenir, hazır gelen sonlandırma cümlesi ne zaman silinmeli, üç aylık ara rapordan farkı ne?"
+  },
+  "kutuphane/siddetin-onlenmesi-veli-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Kocaeli İl Millî Eğitim Müdürlüğünün hazırladığı, Gölcük RAM'ın paylaştığı bu sunum velilere evden örneklerle başlar: yemeği döken çocuğa bağırmak, düşük not alanla alay etmek, kardeşiyle kıyaslamak."
+    },
+    {
+     "h3": "Bölümler"
+    },
+    {
+     "ul": [
+      "Çocuğa yönelik beş şiddet türü: fiziksel, psikolojik, cinsel, ekonomik ve siber zorbalık.",
+      "İpuçları: iletişimin azalması, içe kapanma, kontrol edilemeyen öfke, sürekli disiplin sorunu.",
+      "Bu işaretler yorumlanırken dikkat edilecekler ve şiddetin etkileri.",
+      "Şiddet gören çocuğa yardım: anlatmasına fırsat vermek, duygusunu konuşmak.",
+      "Şiddet uygulayan çocuğa yardım: spor ve sanat etkinliğine yöneltmek, evde örnek olmak, izlediği içeriği takip etmek."
+     ]
+    },
+    {
+     "h3": "Destek hatları"
+    },
+    {
+     "p": "Sunum 112 Acil, Alo 183 Sosyal Destek, KADES uygulaması, polis, jandarma ve ŞÖNİM'i listeler."
+    },
+    {
+     "h3": "Toplantıda kullanırken"
+    },
+    {
+     "p": "Evdeki örneklerin yer aldığı slayt bazı velilere suçlama gibi gelebilir. “Hepimizin yorgun günde söylediği sözler” gibi bir girişle başlamak konuşmayı kolaylaştırır. İpuçları tek başına şiddetin kanıtı değildir; velinin işareti fark edince rehberlik servisiyle görüşmesi istenmelidir."
+    }
+   ],
+   "description": "Velilere şiddeti anlatan 29 sayfalık sunum: beş şiddet türü, çocuğun şiddet gördüğünü gösterebilecek ipuçları, evde yapılacaklar ve destek hatları."
+  },
+  "kutuphane/egitim-tedbiri-kararlari-uygulama-raporu": {
+   "heading": "Bu rapor hakkında",
+   "blocks": [
+    {
+     "p": "Eğitim tedbiri kararı verilen bir öğrencinin okuldaki durumunu bildirmek için kullanılan bu Word şablonunu Afşin RAM paylaşmıştır. Danışmanlık raporundan farklı olarak okul müdürünün imzasıyla biter ve merkezinde devam durumu vardır."
+    },
+    {
+     "h3": "Rapordaki başlıklar"
+    },
+    {
+     "ul": [
+      "Öğrencinin kimlik, sınıf ve tedbir tarihi bilgileri.",
+      "Devam-devamsızlık durumu.",
+      "Okula gelmiyorsa nedenleri ve aileyle yapılan görüşme.",
+      "Derslerdeki başarısı, arkadaş ilişkileri ve disiplin.",
+      "Sosyal etkinliklere katılımı.",
+      "Okul, veli ve öğrenci ilişkileri.",
+      "Rehberlik servisinin çalışmaları, öğrencinin ilgi ve yetenekleri."
+     ]
+    },
+    {
+     "h3": "Doldururken"
+    },
+    {
+     "p": "Devamsızlığı e-Okul'daki gün sayısıyla yazın. Aileyle görüşme satırına tarihi, görüşme biçimini (telefon, ev ziyareti, okulda görüşme) ve sonucu ekleyin. Ders başarısı için yalnız not ortalaması değil, önceki dönemle farkı da bilgi verir."
+    },
+    {
+     "h3": "Kendi ilçenize uyarlayın"
+    },
+    {
+     "p": "Belgenin başlığında Afşin Kaymakamlığı yazar ve kelimede bir yazım hatası vardır. İlçe ve müdürlük adını değiştirmeden göndermeyin."
+    }
+   ],
+   "description": "Eğitim tedbiri uygulanan öğrenci için okul raporu şablonu: devam durumu, dersler, arkadaşlık, veli ilişkisi ve rehberlik çalışmaları nasıl yazılır?"
+  },
+  "kutuphane/otokontrol-veli-brosuru-meb-yukarigoklual-meb-k12-5d2426aa58": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Yukarı Göklü'deki bir MEB okulunun yayımladığı bu iki sayfalık broşür, çocuklarda otokontrolü sınır koymayla birlikte anlatır. Belirli bir sınıf düzeyi yazmaz; metin ilkokul ve ortaokul velilerine uygundur."
+    },
+    {
+     "h3": "Otokontrolü geliştirme yolları"
+    },
+    {
+     "ul": [
+      "Model olma: kendi öfkenizi ve stresinizi nasıl yönettiğinizi çocuğa göstermek.",
+      "Duyguyu adlandırma: “Kızgınsın, bununla başa çıkmak için ne yapabilirsin?” diye sormak.",
+      "Küçük hedefler koyup başarınca bunu fark ettiğinizi söylemek."
+     ]
+    },
+    {
+     "h3": "Sınır koyarken dört ilke"
+    },
+    {
+     "ul": [
+      "Tutarlılık: kural bugün geçerliyse yarın da geçerlidir.",
+      "Açıklık: kuralın nedenini anlatmak.",
+      "Empati: çocuğun açısından bakmak.",
+      "Alternatif sunmak: yalnızca yasaklamak yerine yapabileceği şeyi söylemek."
+     ]
+    },
+    {
+     "h3": "Ödül konusunda"
+    },
+    {
+     "p": "Broşür iyi davranışın ödüllendirilmesini önerir. Bunu para ya da oyuncak olarak anlamak gerekmez; “Bekleyebildiğini gördüm” demek de pekiştirmedir. Sadece ilkokul için ve altı bileşenli bir anlatım arıyorsanız Afşin RAM'ın veli broşürüne bakabilirsiniz."
+    }
+   ],
+   "description": "Otokontrol ve sınır koymayı birlikte ele alan veli broşürü: çocuğa örnek olma, duyguyu adlandırma, tutarlı kural, seçenek sunma ve aile içi iletişim."
+  },
+  "kutuphane/sinir-koyma-hayir-diyebiliyorum-ilkokul-ogrenci-sunumu": {
+   "heading": "Sunumda neler var?",
+   "blocks": [
+    {
+     "p": "Uşak RAM'ın bu 10 sayfalık sunumu düz bir anlatım değil, bir ders saatlik etkinlik akışıdır. Sayfalarda uygulayan öğretmen için notlar da bulunur."
+    },
+    {
+     "h3": "Etkinliğin akışı"
+    },
+    {
+     "ul": [
+      "Isınma: öğretmen bir durum okur; öğrenci evet için başının üstünde yuvarlak, hayır için çapraz yapar.",
+      "Altı durum: izinsiz alınan eşya, istenmeyen şaka, birini oyuna almama, sevilmeyen bir isimle seslenme gibi.",
+      "Görünmez çember: beden, eşya ve duygular çocuğun özel alanıdır.",
+      "Trafik ışıkları: katılmak istiyorum, kararsızım, katılmak istemiyorum.",
+      "İki örnek olay: oyuna gelmezsen seni bir daha almayız diyen arkadaşlar ve izinsiz alınan boyalar."
+     ]
+    },
+    {
+     "h3": "Güvenli üç adım"
+    },
+    {
+     "ul": [
+      "Dur: dik dur, göz teması kur.",
+      "Net söyle: “Bu yaptığından rahatsız oluyorum, lütfen dur.”",
+      "Destek al: devam ederse öğretmenine haber ver."
+     ]
+    },
+    {
+     "h3": "Uygulamadan önce"
+    },
+    {
+     "p": "Hayır demenin kaba olmadığını anlatan sayfayı ısınmadan hemen sonra kullanmak işe yarar, çünkü çocuklar en çok bunu sorar. Göz teması kurmakta zorlanan öğrenciden yalnızca cümleyi söylemesini isteyin."
+    }
+   ],
+   "description": "İlkokul için “Hayır diyebiliyorum” sunumu: ısınma oyunu, altı durum, görünmez çember, trafik ışıkları ve üç adımlı güvenlik modeli."
+  },
+  "kutuphane/otokontrol-ortaokul-ogrenci-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Başlığında otokontrol geçen bu sunumun içinde “öz disiplin” kavramı kullanılır: kişinin kendini kontrol edebilmesi ve sorumluluklarını yerine getirmesi. Hakkari İl Millî Eğitim Müdürlüğünün hazırladığı 20 slayt çok az yazı içerir."
+    },
+    {
+     "h3": "Slaytlardaki ana fikirler"
+    },
+    {
+     "ul": [
+      "Neden öz disiplin? Hedefe ulaşmak, başarmak ve daha düzenli yaşamak için.",
+      "Yapılan yanlışlar: tutarsız davranmak, gereğinden çok kural koymak, davranışı değil kişiliği eleştirmek.",
+      "Öz disiplini gelişmiş kişiler zamanı iyi yönetir, plan yapar ve sorun karşısında soğukkanlı kalır.",
+      "Son slayt: söz davranışa, davranış alışkanlığa, alışkanlık yaşam biçimine dönüşür."
+     ]
+    },
+    {
+     "h3": "Öğrenciye sorulacak üç soru"
+    },
+    {
+     "p": "Hedefim ne? Ona ulaşmak için ne yapmalıyım? Hangi adımları atacağım? Bu slaytta durup her öğrenciden bir haftalık küçük bir hedef yazmasını isteyin."
+    },
+    {
+     "h3": "Kime uygun?"
+    },
+    {
+     "p": "“Yapılan yanlışlar” ve “koşulsuz sevgi” slaytları aslında anne babalara seslenir. Öğrenciyle yapılacak derste bu slaytları atlayıp kalan süreyi hedef çalışmasına ayırabilirsiniz."
+    }
+   ],
+   "description": "Ortaokul için 20 slaytlık öz disiplin sunumu: öz disiplin nedir, neden gerekir, hangi yanlışlar yapılır ve hedef belirlemek için üç soru."
+  },
+  "kutuphane/otokontrol-ilkokul-veli-brosuru-2026": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Afşin RAM'ın veliler için hazırladığı bu broşürün ana mesajı kapağın içinde yazar: “Sevgi + sınır = sağlıklı gelişim.” Evde yapılabilecek oyunlar içerdiği için veli toplantısında dağıtmaya uygundur."
+    },
+    {
+     "h3": "Evde ne yapılabilir?"
+    },
+    {
+     "ul": [
+      "Duygu kartları: gün içinde yaşanan bir olay için “Şu an ne hissediyorsun?” diye sorup kart seçtirmek.",
+      "Dur, düşün, yap: çocuk sinirlendiğinde üç adımı birlikte uygulamak.",
+      "Sıra beklenen oyunlar: Uno, Jenga ve Ludo.",
+      "Zamanlama oyunları."
+     ]
+    },
+    {
+     "h3": "Anne babaya öneriler"
+    },
+    {
+     "p": "Çocuğun hata yapmasına izin verin, yaşına uygun iki güvenli seçenek arasından seçim yaptırın, çabasını övün ve kendi davranışınızla örnek olun. Broşür bu beceride en önemli kişilerin önce ebeveynler, sonra öğretmenler olduğunu söyler."
+    },
+    {
+     "h3": "Dağıtmadan önce"
+    },
+    {
+     "p": "İkinci sayfada dürtü kontrolü, öz motivasyon gibi terimler yoğun biçimde açıklanır. Velilere önce oyunları göstermek, terimleri sonra anlatmak daha kolay anlaşılır. Aynı metnin öğretmen kapaklı sürümü de sitede vardır."
+    }
+   ],
+   "description": "İlkokul velileri için iki sayfalık otokontrol broşürü: evde oynanacak sıra bekleme oyunları, duygu kartları ve çocuğa seçim hakkı verme önerileri."
+  },
+  "kutuphane/rehberlik-ve-psikolojik-danismanlik-hizmetleri-etik-yonergesi": {
+   "heading": "Yönergede neler var?",
+   "blocks": [
+    {
+     "p": "Yönerge, okullarda ve RAM'larda rehberlik hizmeti verirken uyulacak etik kuralları 15 maddede toplar. 4. madde altı ilke sayar: yetkinlik, dürüstlük, gizlilik, duyarlılık, bilimsellik ve sorumluluk. En ayrıntılı bölüm, rehber öğretmenin görevlerini bu ilkelere göre açıklayan 11. maddedir."
+    },
+    {
+     "h3": "Gizlilik nerede biter?"
+    },
+    {
+     "ul": [
+      "Kişinin kendine ya da başkasına zarar verme durumu gizliliğin dışındadır ve bu, görüşmenin başında öğrenciye söylenir.",
+      "İhmal veya istismar şüphesinde öğrencinin beyanı esas alınır, tutanak tutulur ve yetkili yerlere bildirilir.",
+      "Ses veya görüntü kaydı için öğrencinin velisinden yazılı izin alınır."
+     ]
+    },
+    {
+     "h3": "Günlük işte en çok sorulanlar"
+    },
+    {
+     "ul": [
+      "Disiplin veya davranış değerlendirme kurulu raporunda ceza alsın ya da almasın denmez.",
+      "Tek bir ölçme aracının sonucuyla kesin yargıya varılmaz.",
+      "Yeterliliği olmayan kişi psikolojik ölçme aracı uygulayamaz.",
+      "Maddi çıkar için okul dışındaki kişi veya kurumlara yönlendirme yapılmaz."
+     ]
+    },
+    {
+     "h3": "Yalnız rehber öğretmeni bağlamaz"
+    },
+    {
+     "p": "12. madde sınıf rehber öğretmenine, 13. madde diğer öğretmenlere öğrencinin özel bilgisini koruma görevi verir. Müdürün görevleri 9., müdür yardımcısınınki 10. maddededir. Dosya Manisa RAM'ın sitesinden açılır."
+    }
+   ],
+   "description": "Okul rehberliğinde etik yönerge: altı ilke, gizliliğin istisnaları, test sonucunu paylaşma, disiplin raporu ve sınıf öğretmeninin sorumlulukları."
+  },
+  "kutuphane/mesleki-ilgi-yetenek-deger-kisilik-iliskisi-moduler-pano": {
+   "heading": "Panoda neler var?",
+   "blocks": [
+    {
+     "p": "Suşehri RAM'ın bu panosu meslek seçiminden önce öğrencinin kendini tanımasına odaklanır. 12 yatay A4 sayfa dört sütun ve üç satır hâlinde birleşir; dosyanın ilk sayfası talimattır."
+    },
+    {
+     "h3": "Panodaki kutular"
+    },
+    {
+     "ul": [
+      "Yetenek: sözel, sayısal, müziksel, kinestetik, görsel, doğasal, içsel ve sosyal zekâ.",
+      "İlgi: temel bilimler, sosyal bilimler, görsel sanatlar, mekanik, ikna ve iş ayrıntıları ilgisi.",
+      "Değer: saygınlık, statü, güvenlik ve kazanç."
+     ]
+    },
+    {
+     "h3": "Ortadaki sorular"
+    },
+    {
+     "p": "Yeteneklerim bu mesleğe uygun mu? İlgi alanlarım mesleğin gerektirdikleriyle çakışıyor mu? Vazgeçemeyeceğim değerler neler? Kişilik özelliklerim bu işi yaparken beni nasıl etkiler? Mesleğin çalışma koşulları neler?"
+    },
+    {
+     "h3": "Asmadan önce düzeltin"
+    },
+    {
+     "p": "“Değer” kutusundaki açıklama yanlışlıkla “İlgi” kutusundan kopyalanmıştır. Üzerine kısa bir tanım yapıştırabilirsiniz: “Değer, bir işte bizim için neyin önemli olduğunu gösterir.”"
+    },
+    {
+     "h3": "Etkinlik fikri"
+    },
+    {
+     "p": "Her öğrenci bir meslek seçip ortadaki soruları yanıtlar. Yanıtlar çelişiyorsa mesleği hemen elemek yerine hangi bilginin eksik olduğunu bulması istenir."
+    }
+   ],
+   "description": "Meslek seçimi panosu: ilgi, yetenek ve değer kutuları, öğrenciye altı soru, 12 A4 sayfayı birleştirme bilgisi ve baskıdan önce düzeltilecek kutu."
+  },
+  "kutuphane/verimli-ders-calisma-teknikleri-moduler-pano": {
+   "heading": "Panoda neler var?",
+   "blocks": [
+    {
+     "p": "Kızıltepe RAM'ın “Verimli Çalış, Başarıyı Yakala!” panosu altı kısa öneri kutusundan oluşur. Parçalar ayrı sayfalara basılıp birleştirildiği için büyük yazıcıya gerek kalmaz."
+    },
+    {
+     "h3": "Panodaki altı öneri"
+    },
+    {
+     "ul": [
+      "Planlı ol: günlük ya da haftalık program yap; 25-30 dakika çalışıp 5 dakika mola ver.",
+      "Hedef belirle: her ders için kısa ve uzun vadeli hedef koy, ulaşınca kendini ödüllendir.",
+      "Uyu: günde 7-8 saat uykuyu hedefle.",
+      "Telefonu uzak tut: sessize al veya başka odaya bırak; takvim ve Pomodoro uygulamalarından yararlan.",
+      "Ortamını düzenle: sade, aydınlık ve sessiz bir yer seç, uzanarak çalışma.",
+      "Öğrenmeyi güçlendir: özet çıkar, test çöz, öğrendiğini birine anlat."
+     ]
+    },
+    {
+     "h3": "Panoyu canlı tutmak için"
+    },
+    {
+     "p": "Yazılar öğüt dilindedir, bu yüzden öğrenciler birkaç gün sonra panoya bakmayabilir. Her hafta bir kutuyu “haftanın denemesi” seçip hafta sonunda kimlerin denediğini ve ne değiştiğini sorun. Uyku kutusu sınav haftası için, telefon kutusu dönem başı için iyi bir başlangıçtır."
+    }
+   ],
+   "description": "“Verimli Çalış, Başarıyı Yakala” panosu: program, kısa mola, uyku, telefon, çalışma ortamı ve aktif tekrar başlıklarıyla altı öneri kutusu."
+  },
+  "kutuphane/selamlasma-brosur-ogretmen-veli-ilkokul-okul-oncesi": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Eti RAM bu broşürde öğretmen ve veli önerilerini aynı kâğıtta toplamıştır. Okul öncesi ve ilkokul için hazırlanan broşür 2026-2027 genel hedefi olan selamlaşmayı konu alır."
+    },
+    {
+     "h3": "Evde"
+    },
+    {
+     "ul": [
+      "Model olun, göz teması kurun, gülümseyin.",
+      "Çocuğa seçenek sunun: sözle selam vermek, el sallamak ya da gülümsemek.",
+      "Zorlamayın, “utangaç” gibi etiketler kullanmayın, yargılamayın."
+     ]
+    },
+    {
+     "h3": "Sınıfta"
+    },
+    {
+     "ul": [
+      "Kapıda karşılama rutini.",
+      "Günün selamlaşma elçisi.",
+      "Drama, rol oynama ve oyunlar.",
+      "Farklı selamlaşma biçimlerini tanıtan kültürel miras etkinlikleri.",
+      "Pano ve afiş çalışması."
+     ]
+    },
+    {
+     "h3": "Hangi sınıfta nasıl?"
+    },
+    {
+     "p": "Broşür etkinlikleri yalnızca adıyla verir, uygulama adımı yazmaz. Okul öncesinde kapıya üç resim (el sallama, çak, gülümseme) asıp çocuğun birini seçmesi yeterlidir. İlkokul 3 ve 4. sınıflarda selamlaşma elçisi, o gün yalnız kalan bir arkadaşına selam vermekle görevlendirilebilir."
+    }
+   ],
+   "description": "Eti RAM'ın okul öncesi ve ilkokul için selamlaşma broşürü: velilere yedi öneri, sınıfta kapıda karşılama, selamlaşma elçisi, drama ve pano fikirleri."
+  },
+  "kutuphane/siddetin-onlenmesi-ortaokul-ogrenci-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Kocaeli İl Millî Eğitim Müdürlüğünün sunumunu Gölcük RAM paylaşmıştır. Konuya çocuk hakları üzerinden girmesi onu diğer ortaokul sunumlarından ayırır: önce “Çocuk nedir, hakları nelerdir?”, sonra “Şiddet nedir?”"
+    },
+    {
+     "h3": "İçindekiler"
+    },
+    {
+     "ul": [
+      "Yaşama, eğitim, sağlık, korunma, oyun ve düşüncesini söyleme hakkı.",
+      "Altı şiddet türü: fiziksel, sözel, ekonomik, psikolojik, cinsel ve siber.",
+      "Sonuçlar iki tarafta da vardır: maruz kalan utanç ve çaresizlik, uygulayan yalnızlık ve suçluluk hissedebilir.",
+      "Öfke anında yapılacaklar ve sakinleşince konuşma.",
+      "Destek alınacak kişiler ve 112, Alo 183, KADES gibi yerler."
+     ]
+    },
+    {
+     "h3": "Sınıf düzeyine göre"
+    },
+    {
+     "p": "Sunum cinsel şiddet ve adli kurumlar gibi başlıklar da içerir. 5. sınıfta bu slaytları “bedenime izinsiz dokunulamaz, güvendiğim yetişkine söylerim” düzeyinde tutmak, 7 ve 8. sınıfta ayrıntısına girmek uygundur. Daha kısa ve senaryolu bir anlatım istiyorsanız Cizre RAM'ın 2026-2027 sunumu daha pratiktir."
+    },
+    {
+     "p": "Dersten sonra rehberlik servisinin nerede ve ne zaman açık olduğunu söylemeyi unutmayın."
+    }
+   ],
+   "description": "Ortaokul için çocuk haklarıyla başlayan 27 sayfalık şiddet önleme sunumu: altı şiddet türü, uygulayanı ve göreni etkileyen sonuçlar, destek kurumları."
+  },
+  "kutuphane/akran-nezaketi-veli-brosuru": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Of RAM'ın iki sayfalık broşürü akran nezaketini “yaşıtlarıyla ilişkide saygılı, anlayışlı ve empatik davranmak” olarak tanımlar ve bunun büyük ölçüde evde öğrenildiğini anlatır."
+    },
+    {
+     "h3": "Çocukta nasıl görülür?"
+    },
+    {
+     "p": "Arkadaşının sözünü kesmemek, nazik konuşmak, paylaşmak, farklılıklara saygı göstermek ve kimseyi oyundan dışlamamak."
+    },
+    {
+     "h3": "Velilere altı öneri"
+    },
+    {
+     "ul": [
+      "Örnek olun: teşekkür ve özrü çocuğun yanında kullanın.",
+      "Duyguyu adlandırın: “Şu an kızgın görünüyorsun.”",
+      "Söz kesmeden dinlemeyi öğretin.",
+      "Paylaşma ve iş birliği gerektiren oyunlar oynayın.",
+      "Sorunu onun yerine çözmeyin; “Bunu nasıl çözebilirsin?” diye sorun.",
+      "Başına gelen olumsuz şeyi rahatça anlatabileceğini hissettirin."
+     ]
+    },
+    {
+     "h3": "Ne zaman nezaketten fazlası gerekir?"
+    },
+    {
+     "p": "Çocuk aynı kişiler tarafından sürekli rahatsız ediliyorsa bu bir anlaşmazlık değil, zorbalık olabilir. Böyle bir durumda “kendin çöz” demek yerine okulla görüşmek gerekir. Broşür bu ayrıma değinmez, dağıtırken sözlü olarak ekleyin."
+    },
+    {
+     "p": "Nezaket kuralları listesinde iki madde yanlışlıkla iki kez yazılmıştır; içeriği etkilemez."
+    }
+   ],
+   "description": "Velilere akran nezaketi broşürü: nezaket nedir, hangi davranışlarla görülür, çocuğa duyguları ve sorun çözmeyi öğretmek için altı öneri."
+  },
+  "kutuphane/rehberlik-servisine-ogrenci-yonlendirme-formu-2025": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "Bu dosya, MEB'in S.Y.3.a kodlu yönlendirme formunun Öğretmen Sıdıka Avar Kız Mesleki ve Teknik Anadolu Lisesi tarafından 2025'te paylaşılan iki sayfalık kopyasıdır. Liseye özel değildir; ilkokul ve ortaokulda da aynı form kullanılır."
+    },
+    {
+     "h3": "Öğretmenin dolduracağı dört alan"
+    },
+    {
+     "ul": [
+      "Yönlendirme nedeni: “Sorunlu öğrenci” değil, “Üç haftadır derste uyuyor” gibi görülen davranış.",
+      "Gözlem ve düşünceler: ne zaman, hangi derste ve ne sıklıkta olduğu.",
+      "Edinilen diğer bilgiler: aileden ya da diğer öğretmenlerden öğrenilenler.",
+      "Yapılan çalışmalar: sınıf rehber öğretmeninin yönlendirmeden önce denedikleri."
+     ]
+    },
+    {
+     "h3": "Form verildikten sonra"
+    },
+    {
+     "p": "Rehberlik öğretmeni öğrenciyle önce bireysel görüşür; ilk görüşmeyse Öğrenci Ön Görüşme Formu doldurur. Gerekirse öğretmen ve aileyle de konuşur. Öğrenci çatışma çözme veya öfke yönetimi gibi bir gruba alınabilir. Form öğrenci dosyasında saklanır."
+    },
+    {
+     "h3": "Formu beklemeyin"
+    },
+    {
+     "p": "Kendine zarar verme, istismar ya da ağır şiddet şüphesinde formun doldurulması beklenmez; rehberlik servisine ve okul yönetimine hemen haber verilir."
+    }
+   ],
+   "description": "Sınıf ve branş öğretmenlerinin öğrenciyi rehberlik servisine yönlendirdiği S.Y.3.a formu: dört yazı alanı ve öğretmen formu verdikten sonra yapılanlar."
+  },
+  "kutuphane/van-tusba-tusba-rehberlik-ve-arastirma-merkezi": {
+   "heading": "Empati Gözlüğü etkinliği",
+   "blocks": [
+    {
+     "p": "Dosyanın adı kurum adını taşısa da içinde “Empati Gözlüğü” adlı bir sınıf etkinliği vardır. Tuşba RAM'ın ortaokul için hazırladığı etkinlikte öğrenciler, arkadaşlarının sorununa onun gözünden bakıp çözüm arar. Gereken tek malzeme bir gözlük çerçevesidir."
+    },
+    {
+     "h3": "Uygulama"
+    },
+    {
+     "ul": [
+      "Öğretmen problem çözme basamaklarını kısaca anlatır.",
+      "Öğrenciler kendilerini zorlayan bir sorunu düşünür. İsteyen biri çerçeveyi takıp anlatır.",
+      "Çözüm önermek isteyen öğrenci aynı çerçeveyi takar ve soruna anlatan kişinin yerinden bakar.",
+      "Gönüllü kalmayınca kapanış sorularına geçilir."
+     ]
+    },
+    {
+     "h3": "Problem çözme basamakları"
+    },
+    {
+     "p": "Problemi anla, bilgi topla, köküne in, çözüm yollarını sırala, en iyisini seç, uygula."
+    },
+    {
+     "h3": "Kapanış soruları"
+    },
+    {
+     "p": "Dinleyenlere gözlüğü takınca ne hissettikleri, anlatana da sorununu paylaşmanın ve önerileri duymanın nasıl geldiği sorulur."
+    },
+    {
+     "h3": "Önceden önlem alın"
+    },
+    {
+     "p": "Öğrenci sınıf önünde çok özel bir konu açabilir. Başlamadan “Adını vermek istemediğiniz ya da herkesin bilmesini istemediğiniz konuları burada anlatmayın” deyin. İlk turda uydurma bir sorunla başlamak da öğrencileri rahatlatır."
+    }
+   ],
+   "description": "Ortaokul için Empati Gözlüğü etkinliği: tek malzeme bir gözlük çerçevesi. Uygulama adımları, problem çözme basamakları ve kapanış soruları."
+  },
+  "kutuphane/9-sinif-rehberlik-plani-2026-2027": {
+   "heading": "Planda neler var?",
+   "blocks": [
+    {
+     "p": "Öğretmen Sıdıka Avar Kız Mesleki ve Teknik Anadolu Lisesinin bu Excel planı, 9. sınıf kazanımlarını 14 Eylül 2026'dan haziran sonuna kadar tarihli haftalara yerleştirir. Ara tatiller işaretlidir, etkinlik adları kazanımların yanındadır."
+    },
+    {
+     "h3": "Dönemlere göre konular"
+    },
+    {
+     "ul": [
+      "Eylül-ekim: okulu tanıma, yönetmelikler, ilgi ve hobiler, yaşam değerleri.",
+      "Kasım-aralık: mesleki değerler, akademik amaçlar, devamsızlık ve duyguları ifade etme.",
+      "Ocak-şubat: bireysel farklılıklar, mesleklerdeki değişim, zorbalık türleri, sosyal beceriler.",
+      "Bahar: sanal arkadaşlık, yardım isteme, alan ve dal seçimi."
+     ]
+    },
+    {
+     "h3": "Etkinlik dışındaki işler"
+    },
+    {
+     "p": "Plana sınıf risk haritası, öğrenci bilgi formu, Bana Kendini Anlat formu, RİBA öğrenci ve veli formları, oturma planı ve başkan seçimi de yazılmıştır. Bunları ayrıca takip etmeniz gerekmez."
+    },
+    {
+     "h3": "Kendi okulunuz için"
+    },
+    {
+     "p": "Okul adını, şubeyi ve imza bölümünü değiştirin. Meslek lisesi için hazırlandığından alan seçimi haftası bahardadır; Anadolu lisesinde bu etkinliği ders seçimi takviminize göre kaydırabilirsiniz. İl kararıyla tatil olan günler tabloda yer almaz."
+    }
+   ],
+   "description": "2026-2027 9. sınıf rehberlik planı, Excel: tarihli haftalar, kazanımlar, etkinlik adları, RİBA ve risk haritası gibi ek çalışmalar."
+  },
+  "kutuphane/evde-egitim-haftalik-ders-programi-cizelgesi": {
+   "heading": "Bu çizelge hakkında",
+   "blocks": [
+    {
+     "p": "Esenyurt RAM'ın bu Excel çizelgesi, evde eğitim alan öğrencinin haftalık programını okul müdürünün imzasına hazır biçimde göstermek içindir. Pazartesiden cumaya beş gün ve her gün için yedi ders saati vardır."
+    },
+    {
+     "h3": "Doldurulacak alanlar"
+    },
+    {
+     "ul": [
+      "Okul müdürlüğünün adı ve eğitim öğretim yılı.",
+      "Öğrencinin ve öğretmenin adı.",
+      "Günlere göre dersler.",
+      "Tarih ve okul müdürü onayı."
+     ]
+    },
+    {
+     "h3": "Kaç saat yazılmalı?"
+    },
+    {
+     "p": "MEB'in 2025 kılavuzuna göre evde eğitim ilköğretimde haftada en az 10, liselerin çoğunda en az 16 ders saatidir. Üst sınır okulun haftalık ders saatidir. Programı, görevlendirilen öğretmenlere göre öğrencinin kayıtlı olduğu okul hazırlar."
+    },
+    {
+     "h3": "Programı yaparken"
+    },
+    {
+     "p": "Öğrencinin ilaç, tedavi ve dinlenme saatlerini önce aileye sorun, sonra dersleri yerleştirin. Merkezî sınava girecek öğrencide sınav dersleri öne alınır. Birden fazla öğretmen geliyorsa ders adının yanına öğretmenin adını da ekleyin, çünkü üstteki öğretmen alanı tek kişiliktir. Yapılan dersler ayrıca Aylık Uygulama Çizelgesi'ne imzalatılır."
+    }
+   ],
+   "description": "Evde eğitim alan öğrenci için boş haftalık ders programı (Excel): beş gün, yedi ders saati, en az ders sayısı ve programı kimin hazırladığı."
+  },
+  "kutuphane/sinir-koyma-lise-ogretmen-brosuru": {
+   "heading": "Broşürde neler var?",
+   "blocks": [
+    {
+     "p": "Mardin İl Millî Eğitim Müdürlüğünün iki sayfalık broşürü, lise öğretmenine derste kuralın çiğnendiği anda ne yapacağını beş aşamada anlatır. Broşüre göre sınır koymanın amacı ceza değil, öğrenciye otokontrolü öğretmektir."
+    },
+    {
+     "h3": "Beş aşama"
+    },
+    {
+     "ul": [
+      "Davranışı tanımla: “Ders anlatırken telefona bakıyorsun.”",
+      "Sınırı sakin söyle: “Derste telefon çantada durur.”",
+      "Seçenek sun: “Çantana koyabilir ya da masama bırakabilirsin.”",
+      "Son seçeneği söyle: davranış sürerse ne olacağını önceden açıkla.",
+      "Kararı uygula: söylediğin sonucu hemen ve aynı biçimde uygula."
+     ]
+    },
+    {
+     "p": "Tırnak içindeki cümleler broşürde yoktur; aşamaları somutlaştırmak için ekledik."
+    },
+    {
+     "h3": "İşe yaraması için"
+    },
+    {
+     "p": "Kuralları öğrencilerle birlikte belirleyin, herkese aynı şekilde uygulayın, önce siz uyun ve empatiyi bırakmayın. Broşür fiziksel, duygusal, sosyal, maddi ve teknoloji kullanımıyla ilgili sınırları ayrı alanlar olarak sayar."
+    },
+    {
+     "h3": "En sık yapılan hata"
+    },
+    {
+     "p": "Beşinci aşamaya hiç geçmemek ya da ilk uyarıda doğrudan oraya atlamak. Uygulayamayacağınız bir sonucu üçüncü veya dördüncü aşamada söylemeyin."
+    }
+   ],
+   "description": "Lise öğretmenleri için sınır koymanın beş aşaması: davranışı tanımla, sınırı söyle, seçenek sun, son seçenek, uygula. Örnek konuşmayla birlikte."
+  },
+  "kutuphane/siddetin-onlenmesi-ilkokul-ogrenci-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Gölcük RAM'ın paylaştığı bu 44 sayfalık sunumu Kocaeli İl Millî Eğitim Müdürlüğü hazırlamıştır. Mutlu ve üzgün çocuk resimleri üzerinden soru sorarak başlar, bu yüzden küçük sınıfların katılımı kolaydır."
+    },
+    {
+     "h3": "Derste işlenenler"
+    },
+    {
+     "ul": [
+      "Şiddet: karşımızdakine bilerek ve isteyerek verdiğimiz zarar. Vurma, isim takma, oyuna almama ve teknolojiyle yapılanlar.",
+      "Sorun çözmede beş adım: sorun ne, çözümler ne, değerlendir, en iyisini seç, uygula.",
+      "Üç tepki: yerine oturan arkadaşına vurmak agresif, susup başka yere geçmek pasif, yerini nazikçe istemek atılgandır.",
+      "Öfke için aslan nefesi: burnundan derin nefes al, kükreyerek ver, üç kez tekrarla.",
+      "Okulda destek alınacak kişiler ve çocuk hakları."
+     ]
+    },
+    {
+     "h3": "İki derse bölün"
+    },
+    {
+     "p": "Slaytların çoğu resim ya da tek soru olsa da konu sayısı fazladır. İlk derste türler ve sorun çözme, ikinci derste atılganlık, nefes ve haklar işlenebilir."
+    },
+    {
+     "h3": "Örnek olaydaki bir ayrıntı"
+    },
+    {
+     "p": "Alay örneğinde “görmezden gelmek” ve “espri yapmak” da seçenekler arasındadır. Alay sürekli hâle geldiyse öğretmene söylemenin şikâyetçilik olmadığını çocuklara ayrıca belirtin."
+    }
+   ],
+   "description": "İlkokul için resimli şiddet önleme sunumu: dört tür, sorun çözme adımları, pasif-agresif-atılgan tepki örnekleri, aslan nefesi ve çocuk hakları."
+  },
+  "kutuphane/evde-egitim-ogretmen-dilekcesi": {
+   "heading": "Bu dilekçe hakkında",
+   "blocks": [
+    {
+     "p": "Bu tek sayfalık Word dosyası, okulda duyurulan evde eğitim görevine talip olan öğretmenin yazacağı dilekçedir. Velinin evde eğitim başvurusu için kullanılmaz; veliler okul müdürlüğüne ya da RAM'a ayrı bir yazılı başvuru yapar."
+    },
+    {
+     "h3": "Doldurulacak yerler"
+    },
+    {
+     "ul": [
+      "Müdürlüğün adı.",
+      "İlgi satırı: evde eğitim kararını bildiren yazının tarihi ve sayısı.",
+      "Görev almak istediğiniz haftalık ders saati.",
+      "Tarih, ad soyad ve imza."
+     ]
+    },
+    {
+     "h3": "Çıktı almadan önce iki düzeltme"
+    },
+    {
+     "ul": [
+      "Tarih kısmında yıl 2024 olarak yazılıdır, içinde bulunduğunuz yılı yazın.",
+      "İmza bölümünde “Sınıf Öğretmeni” yazar. Branş öğretmeniyseniz kendi branşınızla değiştirin."
+     ]
+    },
+    {
+     "h3": "Görev verilirse"
+    },
+    {
+     "p": "Görevlendirmeyi okul değil, il veya ilçe özel eğitim hizmetleri kurulu planlar ve millî eğitim müdürlüğü sağlar. Öğretmen öğrencinin BEP'ini uygular, her dersi aylık çizelgeye işleyip veliye imzalatır ve notları okula teslim eder. Dilekçeye uygun olduğunuz gün ve saatleri eklemek planlamayı hızlandırır."
+    }
+   ],
+   "description": "Evde eğitimde görev almak isteyen öğretmen için dilekçe örneği: doldurulacak alanlar, değiştirilmesi gereken tarih ve dilekçenin verileceği yer."
+  },
+  "kutuphane/etik-davranis-ilkokul-veli-sunumu-2026-2027": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Çankaya RAM'ın 31 sayfalık sunumu, velilere çocuğun neden bazen “doğruyu bildiği hâlde yapmadığını” açıklar. 6-10 yaşta öz denetim ve dürtü kontrolü hâlâ gelişmektedir; sunum etik davranışı bir öğrenme süreci olarak ele alır."
+    },
+    {
+     "h3": "Ana başlıklar"
+    },
+    {
+     "ul": [
+      "Yapı taşları: dürüstlük, saygı, adalet, sorumluluk, empati, yardımlaşma ve öz denetim.",
+      "Anne babanın örnek olması, kuralın nedenini açıklaması.",
+      "Hatadan sonra ceza yerine sorumluluk alma ve onarma.",
+      "Dijital ortam: izinsiz fotoğraf paylaşmama, kırıcı yorum yapmama, gördüğü her bilgiye inanmama.",
+      "Maarif Modeli'ndeki değerlerle bağlantı."
+     ]
+    },
+    {
+     "h3": "Evde kullanılacak cümleler"
+    },
+    {
+     "ul": [
+      "“Kızgın olabilirsin; kırıcı konuşamazsın.”",
+      "“Hata yaptın; şimdi sorumluluk alıp onarabilirsin.”",
+      "“İkiniz de bunu istiyorsunuz. Adil bir çözüm nasıl bulabiliriz?”"
+     ]
+    },
+    {
+     "p": "Cümlelerin olduğu sayfa ayrıca çoğaltılıp velilere verilebilir; toplantıdan akılda kalan genelde bu kısımdır."
+    },
+    {
+     "h3": "Haftalık küçük adımlar"
+    },
+    {
+     "p": "Sunum haftada bir aile toplantısı, düzenli bir ev görevi ve kitap ya da film karakterlerinin seçimlerini konuşmayı önerir."
+    }
+   ],
+   "description": "İlkokul velileri için etik davranış sunumu: 6-10 yaşta doğruyu bilmek ile yapmak arasındaki fark, evde söylenecek cümleler ve dijital görgü."
+  },
+  "kutuphane/bireysel-farkliliklara-saygi-veli-bilgilendirme-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Eskişehir İl Millî Eğitim Müdürlüğünün yerel hedef komisyonu tarafından hazırlanan 11 slaytlık bu sunum, velilere şu soruyu sorar: Çocuğunuzun farklılığını görmezden gelirseniz ya da değiştirmeye çalışırsanız ne olur?"
+    },
+    {
+     "h3": "Slaytlardaki ana fikirler"
+    },
+    {
+     "ul": [
+      "Farkların bir kısmı görünür: boy, yaş, kıyafet. Bir kısmı görünmez: içe dönüklük, öğrenme biçimi, zaman kullanımı, geçmiş yaşantılar.",
+      "Farkında olunmazsa çocuğun ihtiyacı karşılanamaz, potansiyelini gösterecek ortam bulunamaz.",
+      "Yok sayılırsa çocuk anlaşılmadığını hisseder, öfkeli davranabilir.",
+      "Farklılıklara değer verme yöntemleri.",
+      "Öğretmenin dersi öğrencilerin ihtiyacına göre uyarlaması."
+     ]
+    },
+    {
+     "h3": "Toplantı için uyarlama"
+    },
+    {
+     "p": "Son slaytlar uzun paragraflardan oluşur ve daha çok öğretmene seslenir. Velilerle yapılan toplantıda bu bölümü kısaltıp kardeşler arasındaki farklılıklardan söz etmek ilgiyi artırır. Örneğin bir kardeş sessiz ortamda, diğeri konuşarak öğreniyorsa ikisinden aynı çalışma biçimini beklememek gerekir."
+    },
+    {
+     "p": "Sunumda etkinlik yoktur. Velilerden çocuklarının kendilerinden farklı üç özelliğini yazmalarını isteyerek başlayabilirsiniz."
+    }
+   ],
+   "description": "Velilere bireysel farklılıkları anlatan 11 slaytlık sunum: görünen ve görünmeyen farklar, farkı yok saymanın çocuğa etkisi, eğitimdeki önemi."
+  },
+  "kutuphane/12-sinif-rehberlik-plani-2026-2027": {
+   "heading": "Planda neler var?",
+   "blocks": [
+    {
+     "p": "Son sınıf için hazırlanan bu Excel planında sınav hazırlığı ile iş yaşamına hazırlık birlikte yer alır. Planı bir meslek lisesi, Öğretmen Sıdıka Avar Kız Mesleki ve Teknik Anadolu Lisesi paylaşmıştır; öz geçmiş ve iş görüşmesi haftalarının bulunması bu yüzden şaşırtıcı değildir."
+    },
+    {
+     "h3": "Öne çıkan haftalar"
+    },
+    {
+     "ul": [
+      "Ekim: zaman planlama, bilişim teknolojisi kullanımını değerlendirme, sınava hazırlık stratejileri.",
+      "Kasım: kariyer planlama ve tercih için yardım alınacak kaynaklar.",
+      "Aralık: kültürel farklılıklara duyarlı davranma, hak savunuculuğu, yaşam amaçlarını gözden geçirme.",
+      "Ocak: iki hafta öz geçmiş yazma, stres kaynaklarını tanıma.",
+      "Şubat: iş görüşme becerileri.",
+      "Nisan sonu ve mayıs: sınav duygularını yönetme, geçiş sınavları ve üst öğrenim bilgisi.",
+      "Haziran: okul yolculuğunu değerlendirme."
+     ]
+    },
+    {
+     "h3": "Uyarlama önerisi"
+    },
+    {
+     "p": "Sınavla ilgili duyguların ele alındığı hafta nisan sonundadır. Sınıfınızda kaygı erken yükseliyorsa bu etkinliği öne çekin. Risk analizi ve öğrenci bilgi formu gibi işler de planda kendi haftalarına yazılmıştır; okul adını ve imza alanlarını değiştirmeniz yeterlidir."
+    }
+   ],
+   "description": "2026-2027 12. sınıf rehberlik planı, Excel: sınav hazırlığı, öz geçmiş yazma, iş görüşmesi, kariyer ve mezuniyete geçiş etkinlikleri haftalara bölünmüş."
+  },
+  "kutuphane/sosyometri": {
+   "heading": "Bu form hakkında",
+   "blocks": [
+    {
+     "p": "MEB'in B.G.G.9.a kodlu dosyası, sınıftaki arkadaşlık ilişkilerini görmek için gereken her şeyi dört sayfada verir: örnek sorular, değerlendirme çizelgesi, boş sosyogram ve yönerge. Sınıf rehber öğretmeni veya rehberlik öğretmeni uygulayabilir."
+    },
+    {
+     "h3": "Kime, ne zaman?"
+    },
+    {
+     "p": "3. sınıftan lise sona kadar uygulanır. Öğrencilerin birbirini tanıması gerektiği için yılın başında önerilmez. Grubun 30-40 kişiyi geçmemesi değerlendirmeyi kolaylaştırır."
+    },
+    {
+     "h3": "Uygulama"
+    },
+    {
+     "p": "Her öğrenci “Kiminle ders çalışmak istersin?” gibi tek bir soruya en fazla üç isim yazar. İsimleri kimseye göstermez, o gün gelmeyen arkadaşını yazabilir, istemiyorsa boş bırakabilir."
+    },
+    {
+     "h3": "Puanlama ve sosyogram"
+    },
+    {
+     "ul": [
+      "Birinci tercih 3, ikinci tercih 2, üçüncü tercih 1 puandır.",
+      "En çok puan alan öğrenci merkeze yerleştirilir.",
+      "Birinci tercih kırmızı, ikinci mavi, üçüncü siyah okla çizilir. Karşılıklı seçimde ok çift yönlüdür."
+     ]
+    },
+    {
+     "h3": "Sonuç nasıl okunur?"
+    },
+    {
+     "p": "En çok seçilenler lider, hiç seçilmeyenler yalnız, yalnızca birbirini seçen küçük gruplar klik olarak adlandırılır. Sosyogram nedenini söylemez, onun için öğrenciyle görüşmek gerekir. Sonuçlar sınıfta açıklanmamalı ve panoya asılmamalıdır."
+    }
+   ],
+   "description": "Sosyometri nasıl uygulanır ve puanlanır? MEB formundaki sorular, 3-2-1 puanlama, sosyogram çizimi, lider, yalnız ve klik kavramları."
+  },
+  "kutuphane/iletisim-becerileri-lise-sunusu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Tuşba RAM'ın 12 slaytlık lise sunumu iletişimi kavram olarak anlatır: önce tanımlar ve türler, ardından şema, en sonda kolaylaştıran ve engelleyen davranışlar."
+    },
+    {
+     "h3": "Kavramlar"
+    },
+    {
+     "ul": [
+      "Altı tür: sözlü, sözsüz, yazılı, simgesel, sanatsal ve medyatik iletişim.",
+      "İletişim şeması: kaynak, mesaj, alıcı ve dönüt.",
+      "Kolaylaştıranlar: etkin dinleme ve ben dili. Etkin dinleme yalnızca susmak değildir; mesajı aldığını karşı tarafa belli etmeyi de içerir.",
+      "Engeller: eleştirmek, yargılamak, emir vermek, öğüt vermek, etiketlemek, alay etmek, konuyu hep kendine çevirmek."
+     ]
+    },
+    {
+     "h3": "Dersi canlandırmak için"
+    },
+    {
+     "p": "Sunumda örnek diyalog yoktur. Son slayttaki yedi engeli kâğıtlara yazıp gruplara dağıtın. Bir öğrenci “Sınavım kötü geçti” desin, grup elindeki engele göre cevap versin, sonra aynı cümleye etkin dinlemeyle yanıt versin. Farkı en iyi bu karşılaştırma gösterir."
+    },
+    {
+     "h3": "Hangi sınıfa?"
+    },
+    {
+     "p": "Kavram ağırlığı nedeniyle 9 ve 10. sınıfa uygundur. Ortaokul için ben dili örnekleri bulunan başka bir sunum tercih edin."
+    }
+   ],
+   "description": "Lise için 12 slaytlık iletişim sunumu: altı iletişim türü, kaynak-mesaj-alıcı-dönüt şeması, etkin dinleme, ben dili ve yedi iletişim engeli."
+  },
+  "kutuphane/otokontrol-okul-oncesi-veli-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Hakkari İl Millî Eğitim Müdürlüğünün “Ebeveynler İçin Öz Disiplin Geliştirme” sunumu, okul öncesi çocuğu olan velilere disiplinin ceza olmadığını anlatır. Tanımı şöyledir: çocuğa güvenli sınırlar çizerek yol göstermek."
+    },
+    {
+     "h3": "Dış disiplin ve iç disiplin"
+    },
+    {
+     "p": "Sürekli uyarı, ödül ya da cezayla yönlendirilen çocuk dıştan denetime alışır. Sunumun hedefi çocuğun sorumluluğu benimsemesi, yani kimse bakmazken de kendini yönetebilmesidir."
+    },
+    {
+     "h3": "Neden bekleyemiyor?"
+    },
+    {
+     "p": "Okul öncesi çocuk ben merkezlidir ve isteğinin hemen karşılanmasını ister. Beklemek bu yaşta gerçekten zordur; öfke patlaması her zaman “şımarıklık” değildir."
+    },
+    {
+     "h3": "Sekiz öneri"
+    },
+    {
+     "ul": [
+      "Sevginizi gösterin ve açık konuşun.",
+      "Tutarlı olun: dün izin verdiğiniz şeye bugün nedensiz kızmayın.",
+      "Sınır koyun, kuralın nedenini anlatın.",
+      "Çabasını takdir edin.",
+      "Seçenek sunun ve yaşına uygun sorumluluk verin."
+     ]
+    },
+    {
+     "h3": "Toplantıya nasıl başlanır?"
+    },
+    {
+     "p": "İkinci slayttaki “Çocuk hatalı davrandığında nasıl tepki verirsiniz?” sorusunu velilere sorup yanıtları tahtaya yazın. Sunumun sonunda aynı yanıtlara dönmek öğrenileni görünür kılar."
+    }
+   ],
+   "description": "Okul öncesi velileri için 16 slaytlık öz disiplin sunumu: iç ve dış disiplin farkı, küçük çocuk neden bekleyemez ve sekiz öneri."
+  },
+  "kutuphane/bilincli-teknoloji-kullanimi-lise-ogrenci": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Seyhan RAM'ın 2020'de yayımladığı bu 38 slaytlık sunum, başlığındaki “bilinçli kullanım”dan çok teknoloji bağımlılığını anlatır. İlk yarısı belirti ve nedenlere, ikinci yarısı öğrencinin kendi başına deneyebileceği yöntemlere ayrılmıştır."
+    },
+    {
+     "h3": "İlk yarı: fark etmek"
+    },
+    {
+     "ul": [
+      "Belirtiler: ekran süresinin giderek artması, planlanandan uzun kalmak, uzak kalınca huzursuzluk ve öfke.",
+      "Nedenler: dışlanma korkusu, ilişki kurmakta zorlanma, sorunlardan kaçma.",
+      "Sosyal medya için altı soruluk bir kontrol: canın sıkılınca akla gelen ilk şey mi, gerçek arkadaşlığın yerini mi alıyor?",
+      "Telefonu birkaç dakikada bir kontrol etmenin nedeni: mesajın gelip gelmeyeceği belli olmadığı için beklenti sürer."
+     ]
+    },
+    {
+     "h3": "İkinci yarı: denemek"
+    },
+    {
+     "p": "Ekranın hemen arkasına zorunlu bir iş koymak, alışılan saat ve yeri değiştirmek, süreyi azar azar kısaltmak, hatırlatıcı kart asmak, spor yapmak ve gerekirse rehber öğretmenden yardım istemek."
+    },
+    {
+     "h3": "Sınıfta kullanırken"
+    },
+    {
+     "p": "38 slayt bir ders için uzundur. Korunma yollarının her biri ayrı slaytta olduğundan öğrencilere üçünü seçtirip bir hafta denetmek daha verimlidir. Sunumdaki belirtilerle kimseye bağımlı tanısı konmaz; bir öğrenci kendini tarif ediyorsa bireysel görüşme önerin."
+    }
+   ],
+   "description": "Lise öğrencileri için 38 slaytlık teknoloji bağımlılığı sunumu: belirtiler, kimler risk altında, telefonu neden sürekli kontrol ederiz ve korunma yolları."
+  },
+  "kutuphane/otokontrol-lise-ogrenci-sunumu": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Hakkari Millî Eğitim Müdürlüğünün lise sunumu, konuya ünlü marshmallow deneyiyle girer: çocuk şekerlemeyi hemen yemezse ikincisini alacaktır. Bu giriş, otokontrolü tanımdan önce somut bir durumla anlatır."
+    },
+    {
+     "h3": "On adımda otokontrol"
+    },
+    {
+     "ul": [
+      "Kendini tanı, hedef oluştur, organize ol, zamanını planla.",
+      "Örnek alacağın birini bul, hedefe ulaştığını hayal et.",
+      "Motive ol, kararlı kal, dikkat dağıtıcılardan uzak dur.",
+      "Başarını ödüllendir."
+     ]
+    },
+    {
+     "h3": "Zorlaştıran etkenler"
+    },
+    {
+     "p": "Amaçsız arkadaş çevresi, mükemmeliyetçilik, küçük başarıları görmemek ve zorlayıcı yaşam olayları."
+    },
+    {
+     "h3": "“Kontrol Sende mi?” slaytı"
+    },
+    {
+     "p": "Yedi maddelik kısa listeyi öğrenciler kendi kâğıdına işaretleyebilir: ders çalışmak isteyince masaya geçmek, sosyal medya süresini aşmamak, hayır diyebilmek gibi. Bu bir test değildir, puanı yoktur."
+    },
+    {
+     "h3": "Deneyi anlatırken"
+    },
+    {
+     "p": "Sunum, bekleyebilen çocukların ileride daha başarılı olduğunu söyler. Sonraki yıllarda daha geniş gruplarla yapılan araştırmalar bu ilişkinin daha zayıf olduğunu, ailenin koşullarının da rol oynadığını gösterdi. Öğrenciye “bekleyemeyen başarısız olur” değil, “beklemek öğrenilebilir” mesajını verin."
+    }
+   ],
+   "description": "Lise için 25 slaytlık otokontrol sunumu: marshmallow deneyi, otokontrolü zorlaştıran etkenler, kazanmanın on yolu ve yedi maddelik kendini deneme listesi."
+  },
+  "kutuphane/hedef-belirleme-ve-motivasyon-ortaokul-sunumu-2026-2027": {
+   "heading": "Sunumda neler anlatılıyor?",
+   "blocks": [
+    {
+     "p": "Cizre RAM'ın “Hayallerden Gerçeğe” başlıklı 14 slaytlık sunumu hayal ile hedefi ayırarak başlar. “İyi bir lisede okumak istiyorum” hayaldir; “Matematik notumu 70'ten 85'e çıkaracağım” hedeftir."
+    },
+    {
+     "h3": "SMART hedef"
+    },
+    {
+     "ul": [
+      "Belirli: Tam olarak ne istiyorsun?",
+      "Ölçülebilir: Kaç puan, kaç saat, kaç gün?",
+      "Ulaşılabilir: Zor ama mümkün mü?",
+      "İlgili: Bu senin için mi önemli, başkası için mi?",
+      "Zamanlı: Ne zamana kadar?"
+     ]
+    },
+    {
+     "h3": "Motivasyon ve engeller"
+    },
+    {
+     "p": "İçten gelen istek, dışarıdan gelen ödül ve merak ayrı ayrı anlatılır. Ertelemeye karşı “Beş dakika başla”, korkuya karşı “Başarısızlık son değil, öğrenme fırsatı” önerilir."
+    },
+    {
+     "h3": "Sayılara dikkat"
+    },
+    {
+     "p": "Sunumda hedefini yazanlar için %42, üç kez başarısız olan başarılı insanlar için %90 oranı geçer; ikisinin de kaynağı gösterilmemiştir. Öğrenciye kesin bilgi olarak aktarmayın ya da bu slaytları geçin."
+    },
+    {
+     "h3": "Dersi bitirirken"
+    },
+    {
+     "p": "“Şimdi sıra sende” slaytında etkinlik kâğıdı yoktur. Her öğrenci iki ay içinde ulaşabileceği bir hedefi beş soruya göre yazsın, iki hafta sonra birlikte bakın."
+    }
+   ],
+   "description": "Ortaokul için 14 slaytlık hedef belirleme sunumu: hayal ile hedefin farkı, SMART ölçütleri, motivasyonu besleyenler, erteleme ve korkuya karşı öneriler."
   }
  },
  "duplicates": {
