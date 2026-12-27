@@ -8,6 +8,7 @@ import argparse
 import json
 import re
 import xml.etree.ElementTree as ET
+from pdr_guides import GUIDES, REVIEWED
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://pdrkampus.com'
@@ -102,8 +103,8 @@ def badge(row, now):
     return f'<span class="career-status" data-start="{E((row.get("startsAt") or ""))}" data-deadline="{E((row.get("deadline") or ""))}" data-withdrawn="{str(row.get("withdrawn", False)).lower()}" data-status="{key}">{label} · {date_text(now.isoformat())} itibarıyla</span>'
 
 
-def breadcrumb(group, title=None):
-    path = '/personel-alim-ilanlari/' if group == 'Personel alım ilanları' else '/bolumler/'
+def breadcrumb(group, title=None, path=None):
+    path = path or ('/personel-alim-ilanlari/' if group == 'Personel alım ilanları' else '/bolumler/')
     tail = f'<a href="{path}">{E(group)}</a><span aria-hidden="true">/</span><span aria-current="page">{E(title)}</span>' if title else f'<span aria-current="page">{E(group)}</span>'
     return '<nav class="career-breadcrumb" aria-label="İçerik yolu"><a href="/">PDR Kampüs</a><span aria-hidden="true">/</span>' + tail + '</nav>'
 
@@ -139,9 +140,14 @@ def generate():
     header, footer = shell.split('<!-- CONTENT -->')
     outputs, modified = {}, {}
 
-    def page(path, title, description, body, schema, lastmod):
+    def page(path, title, description, body, schema, lastmod, crumbs=None):
         url = BASE + path
         schema_text = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
+        crumb_text = ''
+        if crumbs:
+            crumb = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': i, 'name': name, 'item': BASE + u} for i, (name, u) in enumerate(crumbs, 1)]}
+            crumb_text = '<script type="application/ld+json">' + json.dumps(crumb, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
         html = f'''<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f6f5f0"><title>{E(title)} | PDR Kampüs</title>
@@ -149,7 +155,7 @@ def generate():
 <meta property="og:title" content="{E(title)} | PDR Kampüs"><meta property="og:description" content="{E(description)}">
 <meta property="og:type" content="{'article' if schema['@type'].endswith('Article') else 'website'}"><meta property="og:url" content="{url}">
 <link rel="icon" href="/assets/logo.png"><link rel="stylesheet" href="/src/style.css"><link rel="stylesheet" href="/src/shell-refresh.css"><link rel="stylesheet" href="/src/design-system.css"><link rel="stylesheet" href="/src/career.css?v=20261006-1">
-<script type="application/ld+json">{schema_text}</script></head><body id="top">
+<script type="application/ld+json">{schema_text}</script>{crumb_text}</head><body id="top">
 <a class="career-skip" href="#careerContent">İçeriğe geç</a>{header}<main id="careerContent" class="career-shell">{body}</main>{footer}
 <script type="module" src="/src/menu.js?v=20261005-2"></script><script type="module" src="/src/career.js?v=20261007-1"></script></body></html>
 '''
@@ -202,6 +208,18 @@ def generate():
     body += f'<div class="career-results"><span data-result-count aria-live="polite">{len(all_rows)} ilan</span><span>Resmî alım kayıtları · Kaynak kontrolü: {date_text(checked_day)}</span></div><div class="career-grid career-news-grid">{cards}</div><p class="career-empty" data-empty hidden>Seçtiğiniz koşullara uygun ilan bulunamadı. Filtreleri temizleyerek tüm ilanları görebilirsiniz.</p><noscript><p>Arama ve durumların anlık güncellenmesi için JavaScript gerekir. İlan metinleri ve bağlantılar aşağıda erişilebilir; tarihleri resmî duyurudan kontrol edin.</p></noscript><div class="career-notice">Kariyer Kapısı’nın tüm kamuya açık alım kayıtları otomatik izlenir. Kurum içi yükselme, yeterlik ve eğitim başvuruları alım olarak gösterilmez. Kamu İş İlanları haberleri resmî doğrulama için taranır; bu kaynakların dışında kalan alımlar bulunabilir. Başvuru öncesinde kurumun güncel duyurusunu kontrol edin.</div>'
     page(PREFIXES[0], title, desc, body, structured('CollectionPage', title, PREFIXES[0]), checked_day)
 
+    guides = {g['path']: g for g in (build() for build in GUIDES)}
+    for path, g in guides.items():
+        group = ('Bölüm rehberi', '/bolumler/') if path.startswith(PREFIXES[1]) else ('PDR öğrencileri', '/pdr-ogrencileri/')
+        body = breadcrumb(group[0], g['title'], group[1]) + hero(g['kicker'], g['title'], g['lead'], '<strong>Kısa bilgiler</strong>' + facts(g['facts']))
+        body += f'<p class="career-meta">Son güncelleme: <time datetime="{REVIEWED}">{date_text(REVIEWED)}</time> · Hazırlayan: PDR Kampüs</p>'
+        aside = '<div class="career-box"><h2>Bu sayfada</h2>' + ''.join(f'<a href="#{i}">{E(label)}</a>' for i, label in g['nav']) + '</div>'
+        aside += '<div class="career-box"><h2>İlgili sayfalar</h2>' + ''.join(f'<a href="{u}">{E(label)}</a>' for u, label in g['related']) + '</div>'
+        body += f'<div class="career-layout"><article class="career-article">{g["body"]}</article><aside class="career-aside">{aside}</aside></div>'
+        schema = structured('Article', g['title'], path, REVIEWED, REVIEWED)
+        crumbs = [('PDR Kampüs', '/'), group, (g['title'], path)]
+        page(path, g['title'], g['desc'], body, schema, REVIEWED, crumbs)
+
     program_cards = ''
     for row in programs:
         path = PREFIXES[1] + row['slug'] + '/'
@@ -209,6 +227,8 @@ def generate():
         rank_label = f'İlk {rank}' if rank else 'Genel baraj tanımlı değil'
         degree = 'Ön lisans' if row['years'] == 2 else 'Lisans'
         program_cards += f'<article class="career-card" data-career-card data-search="{E(row["name"] + " " + row["area"])}" data-score="{row["score"]}" data-degree="{degree}"><div class="career-card-body"><div class="career-tags"><span class="career-tag">{row["score"]}</span><span class="career-tag">{E(row["area"])}</span></div><h2><a href="{path}">{E(row["name"])}</a></h2><p>{E(row["summary"])}</p>' + facts([('Eğitim', f'{row["years"]} yıl · {degree}'), (f'{row["ruleYear"]} başarı sırası koşulu', rank_label)]) + f'</div><div class="career-card-footer"><span>Koşullar ve sıralama</span><a href="{path}" aria-label="{E(row["name"])}: bölüm rehberi">Bölümü incele →</a></div></article>'
+        if path in guides:
+            continue
         title = row['name'] + ': Giriş Koşulları ve Başarı Sırası'
         desc = f'{row["name"]} puan türü {row["score"]}, eğitim süresi {row["years"]} yıl. Başarı sırası koşulu, tercih kontrolü ve resmî program verileri.'
         rule = f'{row["ruleYear"]} ÖSYM kılavuzunun Tablo 1B bölümünde bu program grubu için ilk {rank} içinde olma koşulu yer alır. Bu koşul tercih edebilmek için gereklidir; yerleşmeyi garanti etmez.' if rank else f'{row["ruleYear"]} ÖSYM kılavuzunun Tablo 1B bölümünde bu bölüm için genel bir başarı sırası barajı tanımlanmıyor. Bu, puan ve kontenjan koşulları olmadan yerleşilebileceği anlamına gelmez. Program koduna ait özel koşulları ayrıca okuyun.'
@@ -234,7 +254,7 @@ def generate():
     ET.register_namespace('', NS)
     tree = read_urlset(ROOT)
     for node in list(tree.getroot()):
-        if any(node.find(f'{{{NS}}}loc').text.startswith(BASE + prefix) for prefix in PREFIXES):
+        if any(node.find(f'{{{NS}}}loc').text.startswith(BASE + prefix) for prefix in PREFIXES) or node.find(f'{{{NS}}}loc').text in modified:
             tree.getroot().remove(node)
     for url, lastmod in modified.items():
         node = ET.SubElement(tree.getroot(), f'{{{NS}}}url')

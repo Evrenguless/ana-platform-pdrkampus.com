@@ -269,8 +269,8 @@
     },
     "atama/index.html": {
       "baseline_sha256": "2c707eb385fa0226b35828f6bb7021182f81573e0a49800f73ef5a2b282108a5",
-      "reviewed_sha256": "1822f2b848314a6eaaae72cf7da1bfc162b8b4c28e1db02cbaa5072a04665a7e",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "8fa0640963080c4fcc4376a28048faa8926cbf0ceb55a6edd67d3eca5298cf2c",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi.",
       "runtime_sha256": "968cd51597989e59f5a2ef85d0959db07b2d68defbf520d71d892824ba7e20ed"
     },
     "atama/pdr-akademi-kontenjan/index.html": {
@@ -383,8 +383,8 @@
     },
     "bolumler/pdr/index.html": {
       "baseline_sha256": "2e2c092629c506e0d2c91bf8d8b6c1c19cfedac45633cf5da5714a92cee71d33",
-      "reviewed_sha256": "b48f8859b8eed6ed63be35976e6a151da5bf749dfebed6fddcac97789d3cab74",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "298ea2b04ac10d168f772900779fd08ef69a471de89b13a57920b404191a1560",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi.",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
     "bolumler/psikoloji/index.html": {
@@ -779,8 +779,8 @@
     },
     "konular.html": {
       "baseline_sha256": "f24fac3cc39ffaa58b5620754c91439a94a14a0d4d83aeba3f0e7ca2a9cb8458",
-      "reviewed_sha256": "16f3d7edb02964dda53dab6c00f98691e393fa19648cf68164285794a81f0854",
-      "reason": "User authorized publishing the 500 editorial guides to Konular on 2026-10-14; metadata, routes and existing inventory verified. This is not specialist approval.",
+      "reviewed_sha256": "a0384ef7a5bdf4891f0e2956d2a7cba36b9297d8a564e256b4c7f16b47432022",
+      "reason": "User authorized publishing the 500 editorial guides to Konular on 2026-10-14; metadata, routes and existing inventory verified. This is not specialist approval. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi.",
       "runtime_sha256": "d1d86149e8d9737b95fb86a59a4e113cb2384565e291b743cf02b775a1d680ce"
     },
     "kriz/index.html": {
@@ -941,8 +941,8 @@
     },
     "pdr-ogrencileri/index.html": {
       "baseline_sha256": "d273b76e90280a57c1330dc566823aa1dd93577716e2f05e0d3125f121a08b69",
-      "reviewed_sha256": "25a91493b279615e7956e278d9cba31cd1b0d5df61f4f47c05c933015811d5d3",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "c419bfa9af6ed54091f03cb0064d821f768672ddd63d52775a1872e2b4fcbe42",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi.",
       "runtime_sha256": "968cd51597989e59f5a2ef85d0959db07b2d68defbf520d71d892824ba7e20ed"
     },
     "pdr-ogrencileri/mesleki-rehberlik-dersi/index.html": {
@@ -953,8 +953,8 @@
     },
     "pdr-ogrencileri/pdr-bolumu-dersleri/index.html": {
       "baseline_sha256": "0f82f834178233f7df4c192fddee6c798ea125b4ff709224c1696464e188bae9",
-      "reviewed_sha256": "ca09d9303f9714d239281bf9f2f9a39822c33ea183dbc3ed7ee85112730900fb",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved.",
+      "reviewed_sha256": "2301b96fc3e6daa492037c1a1bd4753ebdedc17e0855c635439ad2345ac0d27b",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi.",
       "runtime_sha256": "968cd51597989e59f5a2ef85d0959db07b2d68defbf520d71d892824ba7e20ed"
     },
     "pdr-ogrencileri/psikolojik-danisma-kuramlari/index.html": {
@@ -1299,8 +1299,8 @@
     },
     "scripts/build_career_pages.py": {
       "baseline_sha256": "32024e5e1f5ed661934b3d2ed3797442aa018aacb0b2f66eab3c33f36c78ee16",
-      "reviewed_sha256": "da83dd51dbe21e20e7bb99a0cc2a2d0c733b5f6fd600e2b9eb4394088e256426",
-      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 2026-12-11: kırık Kariyer Kapısı logo görseli kaldırıldı."
+      "reviewed_sha256": "0268bc4199d7e0d419648636ea6ec117626929d512292e2d204888fbf3a286dc",
+      "reason": "User-requested technical SEO audit: canonical sitemap index, source metadata, static discovery links and reviewed existing redirects; source data and calculation/auth runtime preserved. 2026-12-11: kırık Kariyer Kapısı logo görseli kaldırıldı. 27.12.2026: PDR bölümü, meslek ve maaş rehberleri ile iç bağlantıları eklendi."
     },
     "scripts/check_seo.py": {
       "baseline_sha256": "28b42669d57d93d96a341827b59163acbcce418e7ca3915cd4160355edb011bf",
