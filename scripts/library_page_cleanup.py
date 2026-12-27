@@ -47,6 +47,14 @@ TIP = re.compile(r'<section class="resource-tip">.*?</section>', re.S)
 
 # Konu veya tür -> dizine açık merkez sayfa. Karşılığı olmayan kutu kaldırılır.
 HUBS = [
+    # Konu koleksiyonları (scripts/build_topic_collections.py)
+    (r'selamlaş', '/materyaller/selamlasma/', 'Selamlaşma materyalleri'),
+    (r'sınır koy|sınırlar', '/materyaller/sinir-koyma/', 'Sınır koyma materyalleri'),
+    (r'otokontrol|öz ?denetim|öz ?disiplin', '/materyaller/otokontrol/', 'Otokontrol materyalleri'),
+    (r'etik davranış|dijital etik', '/materyaller/etik-davranis/', 'Etik davranış materyalleri'),
+    (r'bilinçli teknoloji|teknoloji bağımlılığı|dijital bağımlılık|dijital ebeveyn', '/materyaller/bilincli-teknoloji-kullanimi/', 'Bilinçli teknoloji kullanımı materyalleri'),
+    (r'verimli ders|ders çalışma|zaman yönetimi', '/materyaller/verimli-ders-calisma/', 'Verimli ders çalışma materyalleri'),
+    (r'^(?!.*(kadın|zorba)).*şiddet', '/materyaller/siddeti-onleme/', 'Şiddeti önleme materyalleri'),
     (r'siber', '/konu/siber-zorbalik/', 'Siber zorbalık rehberi'),
     (r'zorba', '/konu/akran-zorbaligi/', 'Akran zorbalığı rehberi'),
     (r'\bbep\b', '/bep/nasil-hazirlanir/', 'BEP nasıl hazırlanır?'),
@@ -282,7 +290,7 @@ def clean(source, route, refresh_related=False):
         for attribute in ('name="description"', 'property="og:description"'):
             source = set_meta(source, attribute, value)
 
-    source = TIP.sub(lambda m: m.group(0) if '?q=' not in m.group(0) else hub_link(route, title, facts), source, count=1)
+    source = TIP.sub(lambda m: hub_link(route, title, facts) if '?q=' in m.group(0) or '<h2>Konu sayfası</h2>' in m.group(0) else m.group(0), source, count=1)
     # "Belirtilmiyor" bilgisi okura bir şey söylemez.
     source = re.sub(r'<dt>Kademe</dt><dd>(?:Belirtilmiyor|Belirtilmemiş)?</dd>', '', source)
     source = re.sub(r'(<div class="resource-badges">.*?</div>)',

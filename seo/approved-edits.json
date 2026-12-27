@@ -461,9 +461,9 @@
     },
     "index.html": {
       "baseline_sha256": "bedeaaf558157b85dd4766ff700dc1c97859876bb357eead559c774399945895",
-      "reviewed_sha256": "8634f8b755b0b34bcd497d30affa5ac87f581d5cee7f1f2348f5a06d5fa6de91",
+      "reviewed_sha256": "f10c21ac19160960718d909c6ea344dc8ba43de09af7c8a693e194caedc467a9",
       "runtime_sha256": "05534cca1ecd318111ed58eb5c24c9e273ad3c5444c5fda3604c4a73881f501f",
-      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı."
+      "reason": "02.12.2026: cikmissorular.pdrkampus.com kaldırıldı; alt alan bağlantıları silindi, ÖSYM çıkmış sorular sayfaları noindex yapıldı. 27.12.2026: \"Konuları keşfet\" kartlarındaki iki arama bağlantısı konu sayfalarına çevrildi, beş konu bağlantısı eklendi."
     },
     "kariyer/kariyer-gelisimi-ortaokul-lise/index.html": {
       "baseline_sha256": "29ae161969be36b3486edb20e6ae86963ca5c8a1e45af5f53e9875dae2dd474d",
@@ -1403,8 +1403,8 @@
     },
     ".github/workflows/seo-audit.yml": {
       "baseline_sha256": "7a297c1899cc4fe65fb1154dc45192d3323eb0aae397eb6741f95adcb23e7581",
-      "reviewed_sha256": "1ec1bcc25f14f02a90de2017e718acecea54e3733952d06ae892a47597938863",
-      "reason": "SEO kalite kurtarma (27.11.2026): Search Console'da gösterim almamış toplu sayfalar seo/index-allowlist.txt politikasıyla noindex,follow; katalog üreticisi ve SEO denetimi bu politikaya uyarlandı. 11.12.2026: kütüphane özgün içerik denetimi (apply_resource_unique_content.py --check) eklendi. 27.12.2026: kütüphane kalıp metin denetimi (library_page_cleanup.py --check ve testi) eklendi."
+      "reviewed_sha256": "345e8eaa6866315aa43d134939e875f162a9e99be81d279e59cd6feabd732742",
+      "reason": "SEO kalite kurtarma (27.11.2026): Search Console'da gösterim almamış toplu sayfalar seo/index-allowlist.txt politikasıyla noindex,follow; katalog üreticisi ve SEO denetimi bu politikaya uyarlandı. 11.12.2026: kütüphane özgün içerik denetimi (apply_resource_unique_content.py --check) eklendi. 27.12.2026: kütüphane kalıp metin denetimi (library_page_cleanup.py --check ve testi) eklendi. 27.12.2026: konu koleksiyonu denetimi ve testi eklendi."
     },
     ".github/workflows/link-audit.yml": {
       "baseline_sha256": "e992b68a700b455062f92d2be6284cfc33a8bcd996aec7021caffd0b4123965b",
