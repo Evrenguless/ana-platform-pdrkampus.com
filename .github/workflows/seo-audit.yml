@@ -25,6 +25,8 @@ jobs:
         run: |
           python scripts/library_page_cleanup.py --check
           python scripts/test_library_page_cleanup.py
+          python scripts/build_topic_collections.py --check
+          python scripts/test_topic_collections.py
       - name: Verify material hubs
         run: python scripts/build_material_hubs.py --check
       - name: Verify career pages

@@ -1,0 +1,523 @@
+{
+ "_about": "Konu koleksiyon sayfaları (/materyaller/<konu>/). Seçki açıklamaları belgeler okunarak yazıldı (27.12.2026). scripts/build_topic_collections.py üretir.",
+ "updated": "2026-12-27",
+ "updated_text": "27 Aralık 2026",
+ "collections": {
+  "selamlasma": {
+   "name": "Selamlaşma",
+   "h1": "Selamlaşma Sunumu, Broşürü ve Etkinlikleri",
+   "match": "selam|selemla",
+   "exclude": "",
+   "art": "greeting",
+   "description": "Selamlaşma genel hedefi için sunum, veli ve öğretmen broşürü, etkinlik kitapçığı ve pano: okul öncesi, ilkokul, ortaokul ve lise ayrı ayrı.",
+   "intro": [
+    "Selamlaşma, 2026-2027 eğitim öğretim yılının genel rehberlik hedefi. Bu sayfada öğrenci, veli ve öğretmen için yayımlanan selamlaşma belgelerini kademesine göre ayırdık.",
+    "Listede birbirine çok benzeyen dosyalar var. Önce aşağıdaki seçkiye bakın: bu belgeleri açıp okuduk ve hangi iş için uygun olduklarını yazdık."
+   ],
+   "picks": [
+    {
+     "page": "selamlasma-ortaokul-lise-etkinlik-kitapcigi-2026-2027",
+     "why": "Yıl boyu kullanacak tek dosya arıyorsanız bununla başlayın. Ortaokul ve lise için 12 etkinlik var, çoğu bir ders saatine göre yazılmış."
+    },
+    {
+     "page": "selamlasma-anaokulu-ilkokul-etkinlik-kitapcigi-2026-2027",
+     "why": "“Merhaba Çemberi” için yalnızca yumuşak bir top gerekiyor. “Selamlaşma Dedektifleri”nde çocuk gün içinde kantin görevlisinden müdüre kadar kimleri fark ettiğini anlatıyor."
+    },
+    {
+     "page": "selamlasma-sen-hangi-selamlasma-tipisin-ortaokul-lise-pano",
+     "why": "Ergenlerin gülerek okuyacağı bir pano: “Görüldü Atan”, “Gizli Ajan”, “Frekansı Kopuk”. Her tipin altında küçük bir deneme önerisi yer alıyor."
+    },
+    {
+     "page": "ortaokul-selamlasma-sunu-veli",
+     "why": "Veli toplantısında selamlaşmayı sınır koymayla birlikte anlatmak isteyenler için 13 slayt."
+    },
+    {
+     "page": "selamlasma-anaokulu-ilkokul-veli-brosuru",
+     "why": "Utangaç çocuğu selam vermeye zorlamamayı açıkça söylüyor. Eve gönderilecek broşür olarak uygun."
+    },
+    {
+     "page": "selamlasma-ortaokul-lise-brosuru",
+     "why": "Adında yazmasa da öğretmenlere yönelik. Derse başlarken uygulanabilecek kısa rutinler içeriyor."
+    }
+   ],
+   "plan": {
+    "h": "Dört haftalık örnek akış",
+    "items": [
+     "1. hafta: Öğretmenler kurulunda ya da mesaj grubunda öğretmen broşürünü paylaşın, kapıda karşılama rutinini birlikte kararlaştırın.",
+     "2. hafta: Sınıf rehberlik saatinde kademeye uygun bir etkinlik yapın. Panoyu aynı hafta asın ki öğrenciler etkinlikle bağ kursun.",
+     "3. hafta: Veli broşürünü gönderin. Toplantı varsa sunumun tamamı yerine iki üç slaytını konuşun.",
+     "4. hafta: Öğrencilere “Bu ay okulda sana selam veren kimleri fark ettin?” diye sorun ve cevapları kısa notla kaydedin."
+    ]
+   },
+   "care": {
+    "h": "Uygularken",
+    "p": [
+     "Selamlaşmanın tek yolu el sıkışmak ya da sarılmak değildir. El sallamak, başla selam vermek ve gülümsemek de seçenek olsun. Göz teması kurmakta zorlanan öğrenciyi sınıf önünde uyarmayın.",
+     "Selam vermeyen öğrenciyi puanlamak ya da listelemek hedefin tersine çalışır. Hedefi yetişkinlerin örnek olması üzerinden izleyin."
+    ]
+   },
+   "related": [
+    "sinir-koyma",
+    "otokontrol",
+    "siddeti-onleme"
+   ],
+   "guides": [
+    [
+     "/konu/akran-zorbaligi/",
+     "Akran zorbalığı rehberi"
+    ],
+    [
+     "/rehberlik/yillik-plan-2026-2027/",
+     "2026-2027 yıllık rehberlik planı"
+    ]
+   ]
+  },
+  "sinir-koyma": {
+   "name": "Sınır Koyma",
+   "h1": "Sınır Koyma Sunumu, Broşürü ve Etkinlikleri",
+   "match": "sınır koy|hayır di|sınırlar",
+   "exclude": "selamlaşma",
+   "art": "peer-support",
+   "description": "Sınır koyma için ilkokul, ortaokul ve lise sunumları, veli ve öğretmen broşürleri, etkinlikler ve afişler. Okuyup seçtiklerimiz ve tam liste.",
+   "intro": [
+    "Sınır koyma belgeleri iki ayrı işi anlatır ve başlıkları çoğu zaman bunu belli etmez: çocuğun kendi sınırını koruması ve yetişkinin çocuğa sınır koyması. Öğrenci sunumları ilkini, veli ve öğretmen belgelerinin çoğu ikincisini konu alır.",
+    "İndirmeden önce hangisine ihtiyacınız olduğuna karar verin. Aşağıdaki seçkide her belgenin hangi tarafta durduğunu yazdık."
+   ],
+   "picks": [
+    {
+     "page": "sinir-koyma-hayir-diyebiliyorum-ilkokul-ogrenci-sunumu",
+     "why": "Çocuğun kendi sınırı. Sunumdan çok ders akışı: ısınma oyunu, altı durum ve öğretmen notları birlikte geliyor."
+    },
+    {
+     "page": "sinir-koyma-ilkokul-etkinlikleri-kitapcigi",
+     "why": "Çocuğun kendi sınırı. 1-2. sınıf için oyun, 3-4. sınıf için vaka içeren altı etkinlik. Beden güvenliği bölümünü uygulamadan önce okul yönetimiyle ve velilerle paylaşın."
+    },
+    {
+     "page": "sinir-koyma-ortaokul-ogrenci-sunumu-2026-2027",
+     "why": "Çocuğun kendi sınırı. Futbol sahası, dikenli tel, trafik lambası ve duvar resimleriyle başladığı için derse giriş sorunu yaşatmıyor."
+    },
+    {
+     "page": "sinir-koyma-lise-trafik-lambasi-etkinligi",
+     "why": "Çocuğun kendi sınırı. 40 dakikalık, dakikası yazılı etkinlik. Kart yoksa öğrenciler elleriyle de gösterebiliyor."
+    },
+    {
+     "page": "sinir-koyma-lise-ogrenci-sunumu-2026-2027",
+     "why": "Çocuğun kendi sınırı. Yedi sınır türünü örnek cümlelerle ayırıyor; trafik lambası etkinliğinden önce iyi bir hazırlık olur."
+    },
+    {
+     "page": "sinir-koyma-ortaokul-veli-sunumu-2026-2027",
+     "why": "Yetişkinin koyduğu sınır. “Odanı topla” yerine somut beklenti söylemek gibi evde hemen denenebilecek dört adım var."
+    },
+    {
+     "page": "sinir-koyma-lise-ogretmen-brosuru",
+     "why": "Yetişkinin koyduğu sınır. Derste kural çiğnendiğinde izlenecek beş aşama."
+    },
+    {
+     "page": "sinir-koyma-ortaokul-ogretmen-rehberi",
+     "why": "Üçüncü bir konu: öğretmenin kendi sınırı. Geç saatte gelen veli mesajına ve ani ek görev isteğine örnek cevaplar veriyor."
+    }
+   ],
+   "plan": {
+    "h": "Bir ders saatine nasıl sığdırılır?",
+    "items": [
+     "İlk 5 dakika: “Sınır deyince aklına ne geliyor?” diye sorun, gelen kelimeleri tahtaya yazın.",
+     "20 dakika: Kademeye uygun etkinlikten en fazla altı durum seçin. Durumu okuyun, kart ya da el işaretiyle cevap alın.",
+     "10 dakika: İki öğrenciden aynı duruma neden farklı cevap verdiklerini dinleyin. Dersin asıl kazanımı burada çıkar.",
+     "Son 5 dakika: Rahatsız edici bir şey yaşandığında okulda kime gidileceğini isim vererek söyleyin."
+    ]
+   },
+   "care": {
+    "h": "Etkinlikten önce",
+    "p": [
+     "Beden dokunulmazlığı geçen etkinliklerde bir öğrenci yaşadığı bir durumu anlatabilir. Sınıf önünde ayrıntı sormayın, dersi sakin biçimde sürdürün ve öğrenciyle aynı gün özel olarak görüşün. İhmal ya da istismar şüphesinde bildirim yükümlülüğü vardır.",
+     "“Hayır diyebilmelisin” mesajı, hayır diyememiş öğrenciye suçluluk yükleyebilir. Sorumluluğun sınırı aşan kişide olduğunu ayrıca söyleyin."
+    ]
+   },
+   "related": [
+    "otokontrol",
+    "selamlasma",
+    "siddeti-onleme"
+   ],
+   "guides": [
+    [
+     "/rehber/ergenlikte-sinir-koyma/",
+     "Ergenlikte sınır koyma"
+    ],
+    [
+     "/rehber/atilganlik-etkinlikleri/",
+     "Atılganlık etkinlikleri"
+    ]
+   ]
+  },
+  "otokontrol": {
+   "name": "Otokontrol ve öz denetim",
+   "h1": "Otokontrol Sunumu, Panosu ve Etkinlikleri",
+   "match": "otokontrol|öz ?denetim|öz ?disiplin",
+   "exclude": "selamlaşma|duygusal zeka|psikolojik sağlamlık",
+   "art": "peer-support",
+   "description": "Otokontrol, öz denetim ve öz disiplin için sunum, modüler pano, veli ve öğretmen broşürü, etkinlik kitabı. Okul öncesinden liseye tam liste.",
+   "intro": [
+    "Aynı beceri belgelerde üç farklı adla geçiyor: otokontrol, öz denetim ve öz disiplin. Yalnızca birini aratınca diğerleri gözden kaçıyor, bu yüzden üçünü tek listede topladık.",
+    "İstanbul İl Millî Eğitim Müdürlüğü 2026-2027 yerel hedefini otokontrol olarak belirledi. Bu ilin hazırladığı pano, sunum ve etkinlik kitabı diğer illerde de kullanılabilir."
+   ],
+   "picks": [
+    {
+     "page": "otokontrol-ogrenci-etkinlik-kitabi-istanbul-2026-2027",
+     "why": "En kapsamlı kaynak: okul öncesi ve ilkokul için 12, ortaokul için 7, lise için 5 etkinlik. Tek dosyayla bütün kademelere yetmek isteyen okullar için."
+    },
+    {
+     "page": "otokontrol-pano-afis-serisi-okul-oncesi-ilkokul-2026-2027",
+     "why": "Beş afişlik seri. Hepsini aynı gün asmak yerine her hafta birini değiştirmek dikkati canlı tutar."
+    },
+    {
+     "page": "otokontrol-pano-afis-serisi-ortaokul-lise-2026-2027",
+     "why": "Ortaokul ve lise için beş afiş. Her birinde “Beynimde ne oluyor?” kutusu ve günlük örnekler var."
+    },
+    {
+     "page": "oz-denetim-gelistirme-moduler-pano-ortaokul-ve-lise",
+     "why": "Tek büyük pano isteyenler için: 12 yatay A4 basılıp birleştiriliyor. Yazdırırken “sığdır” seçeneğini işaretleyin."
+    },
+    {
+     "page": "otokontrol-ilkokul-veli-brosuru-2026",
+     "why": "Evde Uno, Jenga ve Ludo gibi sıra beklenen oyunlar öneriyor. Velinin aynı akşam deneyebileceği kadar somut."
+    },
+    {
+     "page": "otokontrol-ilkokul-ogretmen-sunumu",
+     "why": "İlkokul öğretmenlerine sekiz öneri ve sınıfta oynanabilecek dört etkinlik sunuyor."
+    },
+    {
+     "page": "otokontrol-lise-ogrenci-sunumu",
+     "why": "Marshmallow deneyiyle başlayan 25 slayt. “Kontrol Sende mi?” listesi dersin sonunda iyi çalışıyor."
+    }
+   ],
+   "plan": {
+    "h": "Pano, sunum ve etkinliği birlikte kullanmak",
+    "items": [
+     "Önce panoyu asın ve bir hafta hiçbir açıklama yapmayın. Öğrencilerin neyi fark ettiğini derste sorun.",
+     "Derste sunumun tamamını okumak yerine bir örnek durum seçin: grup sohbetinde kırıcı bir mesaj almak gibi.",
+     "“Dur, düşün, seç” adımlarını o durum üzerinde birlikte deneyin.",
+     "İki hafta sonra öğrencilere hangi adımı en zor bulduklarını sorun. Genellikle “dur” adımıdır; bir sonraki etkinliği ona göre seçin."
+    ]
+   },
+   "care": {
+    "h": "Belgeleri kullanırken",
+    "p": [
+     "Bazı sunumlar marshmallow deneyini “bekleyemeyen çocuk başarısız olur” gibi anlatır. Sonraki araştırmalar bu ilişkinin daha zayıf olduğunu ve ailenin koşullarından etkilendiğini gösterdi. Öğrenciye beklemenin öğrenilebilir olduğunu söyleyin.",
+     "Dikkatini sürdürmekte sürekli zorlanan bir öğrenci için pano ve öğüt yeterli olmaz. Farklı derslerden gözlem toplayın, aileyle görüşün ve gerekirse sağlık kuruluşuna yönlendirmeyi değerlendirin."
+    ]
+   },
+   "related": [
+    "sinir-koyma",
+    "bilincli-teknoloji-kullanimi",
+    "verimli-ders-calisma"
+   ],
+   "guides": [
+    [
+     "/rehber/ofke-yonetimi/",
+     "Öfke yönetimi"
+    ],
+    [
+     "/rehber/duygu-duzenleme-etkinlikleri/",
+     "Duygu düzenleme etkinlikleri"
+    ]
+   ]
+  },
+  "siddeti-onleme": {
+   "name": "Şiddeti Önleme",
+   "h1": "Okulda Şiddeti Önleme Sunumu, Broşürü ve Etkinlikleri",
+   "match": "şiddet",
+   "exclude": "kadın|flört|aile içi iletişim|zorbalı|demografik|algılarının|algısı anketi sonuç raporu|madde kullanımı|çocuğa yönelik",
+   "art": "bullying-support",
+   "description": "Okulda şiddeti önleme için ilkokul, ortaokul, lise ve veli sunumları, öğretmen broşürleri, sınıf etkinlikleri ve şiddet algısı anketleri.",
+   "intro": [
+    "Bu sayfa okulda şiddeti önleme çalışmalarında kullanılan sunum, broşür, etkinlik ve anketleri bir araya getiriyor. Akran zorbalığı için ayrı bir rehberimiz var, bu yüzden adı doğrudan zorbalık olan dosyaları buraya almadık.",
+    "Aynı kademede birkaç sunum olduğunda aralarındaki fark uzunluk ve başlangıç noktasıdır. Seçkide bu farkları yazdık."
+   ],
+   "picks": [
+    {
+     "page": "siddetin-onlenmesi-okul-oncesi-ilkokul-etkinligi",
+     "why": "20 dakikalık “Güvenli Çemberim”. Çocuk kendine güven veren beş yetişkini çiziyor. Beş kişi bulmakta zorlanan çocuğu daha yakından izlemek için iyi bir başlangıç."
+    },
+    {
+     "page": "siddetin-onlenmesi-ilkokul-ogrenci-sunumu",
+     "why": "44 sayfa, resim ağırlıklı. İki derse bölün; pasif, agresif ve atılgan tepki örneklerini canlandırarak işleyin."
+    },
+    {
+     "page": "siddetin-onlenmesi-ortaokul-ogrenci-sunumu-2026-2027",
+     "why": "Tek ders saatine sığan ortaokul sunumu. Şaka ile şiddetin farkını net anlatıyor."
+    },
+    {
+     "page": "siddetin-onlenmesi-ortaokul-ogrenci-sunumu",
+     "why": "Konuya çocuk haklarından giren 27 sayfalık seçenek. Hak temelli bir ders planlıyorsanız bunu seçin."
+    },
+    {
+     "page": "siddetin-onlenmesi-lise-ogrenci-sunumu-2026-2027",
+     "why": "“Sen olsaydın ne yapardın?” sorularıyla ilerliyor. Anlatmaktan çok tartışmak isteyen gruplar için."
+    },
+    {
+     "page": "siddeti-onleme-sinif-rehberlik-calismalari",
+     "why": "Ortaokul ve lise için akran baskısı etkinliğiyle başlayan, düzenlenebilir Word dosyası."
+    },
+    {
+     "page": "siddetin-onlenmesi-veli-sunumu",
+     "why": "Velilere evden örneklerle başlıyor. Çocuğun şiddet gördüğünü gösterebilecek ipuçları bölümü soru getirir, zaman ayırın."
+    }
+   ],
+   "plan": {
+    "h": "Yıl içinde sıralama",
+    "items": [
+     "Dönem başında şiddet algısı, meşruiyeti ve sıklığı anketlerinden okulunuza uygun olanı isimsiz uygulayın.",
+     "Sonuçları sınıf düzeyinde değerlendirin ve tek bir öncelik seçin: örneğin teneffüsteki itişmeler.",
+     "Bu önceliğe uygun sunum ya da etkinliği seçin, aynı hafta öğretmen broşürünü paylaşın.",
+     "Dönem sonunda aynı anketi tekrarlayın. Artış görünmesi her zaman kötü değildir, öğrenciler daha rahat bildirmeye başlamış olabilir."
+    ]
+   },
+   "care": {
+    "h": "Dikkat edilecek iki nokta",
+    "p": [
+     "Word dosyasındaki akran baskısı etkinliği, öğrenciden adını yazıp yaşadığı bir olayı anlatmasını istiyor ve buna gizlilik diyor. Gizliliğin sınırlarını baştan söyleyin: güvenliği ilgilendiren bir durum yazılırsa sessiz kalamayacağınızı öğrenci bilmeli.",
+     "Şu anda tehlikede olan bir öğrenci için ders etkinliği yeterli değildir. Okul yönetimini hemen bilgilendirin, acil durumda 112’yi arayın."
+    ]
+   },
+   "related": [
+    "sinir-koyma",
+    "otokontrol",
+    "etik-davranis"
+   ],
+   "guides": [
+    [
+     "/konu/akran-zorbaligi/",
+     "Akran zorbalığı rehberi"
+    ],
+    [
+     "/kriz/",
+     "Kriz ve yas rehberi"
+    ],
+    [
+     "/rehber/ofke-yonetimi/",
+     "Öfke yönetimi"
+    ]
+   ]
+  },
+  "etik-davranis": {
+   "name": "Etik Davranış",
+   "h1": "Etik Davranış Sunumu, Broşürü ve Sınıf Etkinlikleri",
+   "match": "\\betik\\b",
+   "exclude": "yönerge|sosyal medya|mesleki|komisyon|semineri",
+   "art": "peer-support",
+   "description": "Etik davranış ve dijital etik için ilkokul, ortaokul ve lise sunumları, sınıf rehberlik etkinlikleri, veli broşürleri ve afişler.",
+   "intro": [
+    "Etik davranış, Ankara’nın 2026-2027 yerel rehberlik hedefi. Listedeki belgelerin büyük bölümü bu hedef için hazırlandı, ancak içerikleri başka illerdeki okullar için de uygun.",
+    "Dijital etik belgelerini de buraya ekledik; çünkü ortaokul ve lisede etik tartışması çoğu zaman bir ekran görüntüsüyle ya da izinsiz paylaşılan bir fotoğrafla başlıyor."
+   ],
+   "picks": [
+    {
+     "page": "etik-davranis-ilkokul-sinif-rehberlik-etkinlikleri-2026-2027",
+     "why": "Etkinliklerin kendisi değil, haritası: hangi hafta, hangi etkinlik, hangi kazanım. MEB’in sınıf rehberlik etkinlik kitaplarıyla birlikte açın."
+    },
+    {
+     "page": "etik-davranis-lise-sinif-rehberlik-etkinlikleri-2026-2027",
+     "why": "Aynı haritanın 9-12. sınıf hâli. Yıllık planda etik davranışa karşılık gelen haftaları işaretlerken zaman kazandırıyor."
+    },
+    {
+     "page": "etik-davranis-lise-ogrenci-sunumu-2026-2027",
+     "why": "“Doğru mu, adil mi, saygılı mı, sonucuna hazır mıyım?” soruları sınıfta gerçek bir ikileme uygulanabilir."
+    },
+    {
+     "page": "etik-davranis-lise-ogretmen-sunumu-2026-2027",
+     "why": "Öğretmene “ahlak hâkimi değil, etik düşünme rehberi” olmayı öneriyor. Kopya ve yapay zekâ ile yapılan ödevler de konu ediliyor."
+    },
+    {
+     "page": "dijital-etik-ortaokul-ogrenci-sunumu-2026-2027",
+     "why": "Dijital empati, kişisel veri, siber zorbalıkta yapılacaklar ve yapay zekâyı doğrulama tek sunumda."
+    },
+    {
+     "page": "etik-davranis-ilkokul-veli-sunumu-2026-2027",
+     "why": "6-10 yaş çocuğunun doğruyu bildiği hâlde neden yapamadığını velilere açıklıyor."
+    }
+   ],
+   "plan": {
+    "h": "İkilem tartışması nasıl yürütülür?",
+    "items": [
+     "Kısa ve gerçekçi bir durum seçin: arkadaşının kopya çektiğini gören öğrenci ne yapmalı?",
+     "Önce herkes sessizce kendi cevabını yazsın. Böylece ilk konuşan öğrenci sınıfı yönlendirmez.",
+     "Cevapları “doğru-yanlış” diye değil, gerekçesine göre gruplayın: adalet, arkadaşlık, dürüstlük, korku.",
+     "Dersi tek doğru cevapla kapatmak yerine “Bu karardan kim, nasıl etkilenir?” sorusuyla bitirin."
+    ]
+   },
+   "care": {
+    "h": "Sınıfta",
+    "p": [
+     "Sınıfta yaşanmış ve herkesin bildiği bir olayı ikilem olarak kullanmayın. Öğrenci kendini yargılanıyor hisseder ve tartışma kapanır.",
+     "“Seyirci kalmak onay vermektir” gibi cümleler, korktuğu için susan öğrenciyi suçlayabilir. Güvenli yardım yollarını da aynı derste konuşun."
+    ]
+   },
+   "related": [
+    "bilincli-teknoloji-kullanimi",
+    "siddeti-onleme",
+    "sinir-koyma"
+   ],
+   "guides": [
+    [
+     "/konu/siber-zorbalik/",
+     "Siber zorbalık rehberi"
+    ],
+    [
+     "/kutuphane/rehberlik-ve-psikolojik-danismanlik-hizmetleri-etik-yonergesi/",
+     "Rehber öğretmenler için etik yönerge"
+    ]
+   ]
+  },
+  "bilincli-teknoloji-kullanimi": {
+   "name": "Bilinçli Teknoloji Kullanımı",
+   "h1": "Bilinçli Teknoloji Kullanımı Sunumu, Broşürü ve Etkinlikleri",
+   "match": "bilinçli.*teknoloji|teknoloji ba[ğg]ımlıl|dijital ba[ğg]ımlıl|ekran ba|dijital ebeveyn|dijital çağda ebeveyn|dijital dünyanın|dijital farkındalık, güv|güvenli teknoloji|teknoloji kullanımı öğretmen|dijital esenlik|dijital ayak|medya okuryazar|dijital suç|dijital oyunlar",
+   "exclude": "araştırma|inceleme|düzeylerinin|anketi|powerpoint",
+   "strict": true,
+   "art": "digital-balance",
+   "description": "Bilinçli teknoloji kullanımı ve teknoloji bağımlılığı için veli, öğrenci ve öğretmen sunumları, broşürler ve ilkokul etkinlikleri.",
+   "intro": [
+    "Teknoloji konulu belgelerin yayın tarihine dikkat etmek gerekir: birkaç yıl önce hazırlanan sunumlarda kısa video uygulamaları ve yapay zekâ çoğunlukla geçmiyor. Seçkide yeni olanlara öncelik verdik, eski olanları belirttik.",
+    "Listede hem “bilinçli kullanım” hem “bağımlılık” başlıklı dosyalar var. Bütün sınıfa yapılan önleyici çalışma için ilkini seçin; bağımlılık dili, sorunu olmayan öğrenciyi konudan uzaklaştırabilir."
+   ],
+   "picks": [
+    {
+     "page": "dijital-dunyanin-super-kahramanlari-ilkokul-modulu-1",
+     "why": "3-4. sınıf için dakikası yazılı bir oturum. Paylaşmadan önce “kırmızı, sarı, yeşil” köşelerine gidilen oyun, kişisel veriyi anlatmanın kolay yolu."
+    },
+    {
+     "page": "bilincli-teknoloji-ve-guvenli-internet-ogretmen-etkinlik-ornekleri",
+     "why": "İlkokul için Teknozor ve Teknocan karakterleriyle hazırlanmış etkinlikler. Küçük sınıflarda masal gibi okunabiliyor."
+    },
+    {
+     "page": "bilincli-teknoloji-kullanimi-veli-sunumu-2026",
+     "why": "Ortaokul velileri için yeni tarihli 13 slayt. Aile medya sözleşmesi bölümü toplantıda birlikte doldurulabilir."
+    },
+    {
+     "page": "teknoloji-bagimliligi-lise-brosuru-2026",
+     "why": "Liseliler için: bağımlılığın adım adım nasıl geliştiğini ve kullanım yerini, saatini değiştirmek gibi yolları anlatıyor."
+    },
+    {
+     "page": "bilincli-teknoloji-kullanimi-lise-ogrenci",
+     "why": "2020 tarihli 38 slayt. Belirtiler ve nedenler bölümü hâlâ işe yarar, uygulama örneklerini güncellemeniz gerekir."
+    },
+    {
+     "page": "bilincli-teknoloji-kullanimi-ilkokul-sunum",
+     "why": "Kısa cümleli ilkokul sunumu. Beşinci slayttaki belirtileri saydıktan sonra “teknoloji bağımlısıdır” diyor; bu cümleyi “bir yetişkinden yardım istemeli” diye değiştirin."
+    }
+   ],
+   "plan": {
+    "h": "Veli toplantısı için kısa akış",
+    "items": [
+     "Sunumu açmadan önce velilere kendi günlük ekran sürelerini telefonlarından kontrol ettirin.",
+     "Yasak listesi yerine üç ortak kural belirleyin: yemek masası, yatak odası ve ödev saati iyi başlangıçlardır.",
+     "Kuralların kimin için geçerli olduğunu konuşun. Yetişkinin uymadığı kural çocukta tutmaz.",
+     "Bir ay sonra kısa bir mesajla hangi kuralın yürüdüğünü sorun."
+    ]
+   },
+   "care": {
+    "h": "“Bağımlı” demeden önce",
+    "p": [
+     "Broşürlerdeki kontrol listeleri tanı koymaz. Uyku, ders, arkadaşlık ve aile ilişkilerinde belirgin bozulma varsa ve uzun süredir devam ediyorsa öğrenciyi bir sağlık kuruluşuna yönlendirmeyi değerlendirin.",
+     "Belgelerdeki günlük süre sınırları birbirini tutmuyor: Nevşehir RAM’ın dosyasında bile bir yerde 1 saat, başka yerde 40 dakika yazıyor. Süreyi yaşa ve kullanım amacına göre aileyle birlikte belirleyin."
+    ]
+   },
+   "related": [
+    "etik-davranis",
+    "otokontrol",
+    "verimli-ders-calisma"
+   ],
+   "guides": [
+    [
+     "/rehber/teknoloji-bagimliligi-veli-rehberi/",
+     "Çocuğum telefondan kopmuyor"
+    ],
+    [
+     "/rehber/ekran-suresi-nasil-azaltilir/",
+     "Ekran süresi nasıl azaltılır?"
+    ],
+    [
+     "/konu/siber-zorbalik/",
+     "Siber zorbalık rehberi"
+    ]
+   ]
+  },
+  "verimli-ders-calisma": {
+   "name": "Verimli Ders Çalışma ve Zaman Yönetimi",
+   "h1": "Verimli Ders Çalışma ve Zaman Yönetimi Sunumu, Panosu ve Broşürü",
+   "match": "zaman yönetimi|verimli ders|verimli çalışma|ders çalışma",
+   "exclude": "otokontrol|pandemi|ders çizelge|powerpoint|yks",
+   "strict": true,
+   "art": "exam-calm",
+   "description": "Verimli ders çalışma ve zaman yönetimi için ilkokul, ortaokul ve lise sunumları, modüler panolar, kontrol listesi ve veli broşürleri.",
+   "intro": [
+    "Okullar bu konuda yıllardır benzer dosyalar yayımlıyor. Adı aynı olan onlarca sunumu listelemek yerine kademesi, hedef kitlesi ya da içeriği belli olanları seçtik.",
+    "Öğrenciye uzun bir sunum göstermeden önce kontrol listesini uygulamak daha verimli olur: sorun plan yapmakta mı, ortamda mı, yoksa tekrar etmemekte mi, önce bunu görürsünüz."
+   ],
+   "picks": [
+    {
+     "page": "verimli-ders-calisma-kontrol-listesi-nizip-abdulkadir-sayin-rehberl",
+     "why": "MEB’in B.K.İ.1.c formu. Hedef, program, çalışma ortamı gibi bölümler ayrı olduğu için hangi konuda destek gerektiği hemen görülüyor."
+    },
+    {
+     "page": "verimli-calisma-ve-zaman-yonetimi-ilkokul-sunumu-2026-2027",
+     "why": "“Erteleme Canavarı” ilkokul çocuğunun aklında kalıyor. Günü sıralama etkinliği sınıfta yapılabilir."
+    },
+    {
+     "page": "verimli-ders-calisma-ortaokul-sunum",
+     "why": "54 slayt: tek derse sığmaz. Kontrol listesinde zayıf çıkan bölüme ait slaytları seçin."
+    },
+    {
+     "page": "verimli-ders-calisma-teknikleri-ornek-etkinlikler",
+     "why": "Isparta’nın kitapçığında okul öncesinden 12. sınıfa kadar her düzey için ayrı etkinlik var."
+    },
+    {
+     "page": "zaman-yonetimi-moduler-pano",
+     "why": "12 A4’ten oluşan pano. Eisenhower matrisini öğrencinin kendi haftasıyla doldurtmak için iyi bir görsel."
+    },
+    {
+     "page": "verimli-ders-calisma-teknikleri-moduler-pano",
+     "why": "Altı kısa öneri kutusu. Sınav haftasından önce asmak için uygun."
+    },
+    {
+     "page": "verimli-ders-calisma-teknikleri-veli-brosuru-2026",
+     "why": "Lise velisine “programı siz değil, çocuğunuz hazırlasın” diyor. Kıyaslamaya karşı açık bir not da içeriyor."
+    }
+   ],
+   "plan": {
+    "h": "Bireysel görüşmede kullanım",
+    "items": [
+     "Öğrenci kontrol listesini doldursun. “Hayır” dediği maddelerden yalnızca birini seçin.",
+     "Seçtiği madde için bir haftalık küçük deneme yazın: “Her gün 20.00’de telefonu mutfağa bırakacağım” gibi.",
+     "Bir hafta sonra sonucu konuşun. Olmadıysa öğrenciyi değil, planı düzeltin.",
+     "İki hafta tutan alışkanlığın yanına ikinci maddeyi ekleyin."
+    ]
+   },
+   "care": {
+    "h": "Belgelerdeki süreler hakkında",
+    "p": [
+     "Dosyaların biri 25-30 dakika, biri 45 dakika kesintisiz çalışma öneriyor. Tek doğru süre yok. Öğrencinin dikkatini gerçekten sürdürebildiği süreden başlayıp yavaş yavaş artırın.",
+     "“Görsel öğreniyorum, dinleyerek öğreniyorum” ayrımına dayanan öneriler araştırmalarla desteklenmiyor. Kendini test etme ve aralıklı tekrar, öğrenme stiline göre çalışmaktan daha sağlam dayanağa sahip."
+    ]
+   },
+   "related": [
+    "otokontrol",
+    "bilincli-teknoloji-kullanimi"
+   ],
+   "guides": [
+    [
+     "/rehber/sinav-kaygisi-nasil-azaltilir/",
+     "Sınav kaygısı nasıl azaltılır?"
+    ],
+    [
+     "/lgs/",
+     "LGS rehberi"
+    ],
+    [
+     "/yks/",
+     "YKS rehberi"
+    ]
+   ]
+  }
+ }
+}
