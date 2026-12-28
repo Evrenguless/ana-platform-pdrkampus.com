@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-28T02:55:57+03:00",
+  "updatedAt": "2026-12-28T09:36:28+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -90,6 +90,51 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-30",
+      "sourceCurrent": true
+    },
+    {
+      "id": "f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+      "title": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIM İLANI (28.12.2026)",
+      "institution": "UŞAK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f1658061-583e-4ea2-afbd-03bf72ae4ed2",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/7ae81d3c-c27a-4b57-82a8-4f84f0b6ae68.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-28",
+      "sourceCurrent": true
+    },
+    {
+      "id": "5cbb239f-7191-4526-b991-bb7c2d98dd19",
+      "title": "VAKIFLAR GENEL MÜDÜRLÜĞÜ - MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI",
+      "institution": "VAKIFLAR GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "A Grubu Memur (Kariyer Meslek)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cbb239f-7191-4526-b991-bb7c2d98dd19",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/736e3f6c-5038-45f7-b417-60290c676392.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-28",
+      "sourceCurrent": true
+    },
+    {
+      "id": "48df0491-e4f8-4aaf-9857-a1a516d074f2",
+      "title": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ - SÖZLEŞMELİ PERSONEL ALIMI İLANI 2026/02",
+      "institution": "GEBZE TEKNİK ÜNİVERSİTESİ REKTÖRLÜĞÜ",
+      "unit": "",
+      "category": "Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=48df0491-e4f8-4aaf-9857-a1a516d074f2",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/a3f0b8eb-a507-4d49-9c57-1d852b62e1ab.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-28",
       "sourceCurrent": true
     },
     {
