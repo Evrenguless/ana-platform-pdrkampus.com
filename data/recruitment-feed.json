@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-30T09:29:54+03:00",
+  "updatedAt": "2026-12-30T18:12:14+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -48,6 +48,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+      "title": "TİCARET BAKANLIĞI - PERSONEL ALIM İLANI",
+      "institution": "TİCARET BAKANLIĞI",
+      "unit": "",
+      "category": "B Grubu Memur,Sözleşmeli Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=8ceea7ca-f98b-4ced-acfd-ab6b1dbb3348",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/17306c80-bd0f-4d30-9cd7-b175872f967d.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-11",
+      "sourceCurrent": true
+    },
+    {
       "id": "6feffd44-bc2b-44ce-99d3-a71e39292cb4",
       "title": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
       "institution": "İPEKYOLU KALKINMA AJANSI (İKA)",
@@ -75,6 +90,21 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "fff457d4-87c4-4ed0-9c04-737e93bf86e5",
+      "title": "SAĞLIK BAKANLIĞI - MERKEZ VE TAŞRA TEŞKİLATI HİZMET BİRİMLERİNDE İSTİHDAM EDİLMEK ÜZERE  29.061 SÖZLEŞMELİ PERSONEL ALIM İLANI",
+      "institution": "SAĞLIK BAKANLIĞI",
+      "unit": "",
+      "category": "Merkezi Yerleştirme (ÖSYM)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=fff457d4-87c4-4ed0-9c04-737e93bf86e5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/711e0ea5-9aa2-4857-a072-5a859060d3df.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-30",
       "sourceCurrent": true
     },
     {
@@ -117,6 +147,21 @@
       "deadline": null,
       "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=7d4e1629-5a20-4e48-9693-61af8118ee0a",
       "logoUrl": "https://kariyerkapisi.gov.tr/UPS/e93964df-01df-45ab-9156-4930e705ff28.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-30",
+      "sourceCurrent": true
+    },
+    {
+      "id": "5cdaa658-b53e-4a17-999e-c724bfa01b31",
+      "title": "MİLLİ SAVUNMA BAKANLIĞI - MİLLÎ SAVUNMA BAKANLIĞI,GENELKURMAY BAŞKANLIĞI VE KUVVET KOMUTANLIKLARINA UZMAN YARDIMCISI TEMİNİ",
+      "institution": "MİLLİ SAVUNMA BAKANLIĞI",
+      "unit": "",
+      "category": "Askeri Personel İlanları",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=5cdaa658-b53e-4a17-999e-c724bfa01b31",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/f9c37947-783d-4a09-8e96-02679218eab8.png",
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-30",
