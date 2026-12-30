@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-30T18:12:14+03:00",
+  "updatedAt": "2026-12-31T00:26:08+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -63,6 +63,96 @@
       "sourceCurrent": true
     },
     {
+      "id": "fee80219-ba9b-4468-ba37-61ef1efd3d44",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRONİK HABERLEŞME TEKNİKERİ ALIM İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=fee80219-ba9b-4468-ba37-61ef1efd3d44",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "f04009c1-a960-4e7b-b01c-b087969f184a",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRONİK HABERLEŞME TEKNİSYENİ ALIM İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=f04009c1-a960-4e7b-b01c-b087969f184a",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "d41e8679-276e-4dd1-b26d-5cca02b15023",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU MÜTERCİM ALIMI İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=d41e8679-276e-4dd1-b26d-5cca02b15023",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU PSİKOLOG ALIM İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6ecb74bb-503b-4661-8d70-efe12f79fcc5",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "49d83305-be0d-488c-b814-844f4a95c9f1",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU AVUKAT İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=49d83305-be0d-488c-b814-844f4a95c9f1",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
+      "id": "20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+      "title": "EMNİYET GENEL MÜDÜRLÜĞÜ - KADROLU ELEKTRİK TEKNİSYENİ ALIM İLANI",
+      "institution": "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=20cd5c1d-fed3-433e-90c5-6c5b33e9973c",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/353c2632-d684-40c8-8afb-3c1450072a03.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-09",
+      "sourceCurrent": true
+    },
+    {
       "id": "6feffd44-bc2b-44ce-99d3-a71e39292cb4",
       "title": "İPEKYOLU KALKINMA AJANSI (İKA) - İPEKYOLU KALKINMA AJANSI-PERSONEL ALIM İLANI",
       "institution": "İPEKYOLU KALKINMA AJANSI (İKA)",
@@ -78,6 +168,21 @@
       "sourceCurrent": true
     },
     {
+      "id": "c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+      "title": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA) - TİKA UZMAN YARDIMCILIĞI GİRİŞ SINAVI DUYURUSU",
+      "institution": "TÜRK İŞBİRLİĞİ VE KOORDİNASYON AJANSI BAŞKANLIĞI (TİKA)",
+      "unit": "",
+      "category": "A Grubu Memur (Kariyer Meslek)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=c343b0ef-23fa-488f-955f-1c27b53bf6cd",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/afeaf78e-f10a-4e9f-ae0b-a1fa53dbbb6a.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
       "id": "c2246833-293c-4aac-afe2-f450cb5d58ec",
       "title": "HAZİNE VE MALİYE BAKANLIĞI - HAZİNE VE MALİYE MÜFETTİŞ YARDIMCILIĞI GİRİŞ SINAVI İLANI (2027)",
       "institution": "HAZİNE VE MALİYE BAKANLIĞI",
@@ -90,6 +195,36 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+      "title": "DANIŞTAY BAŞKANLIĞI - 2027 YILI KADROLU PERSONEL ALIMI",
+      "institution": "DANIŞTAY BAŞKANLIĞI",
+      "unit": "",
+      "category": "B Grubu Memur",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=6fd9b65f-871c-4520-98c5-ee0d4c6b515f",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/ea089f3b-9bf7-4b04-bfe6-7aef3aa85d90.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2027-01-04",
+      "sourceCurrent": true
+    },
+    {
+      "id": "394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+      "title": "TÜRK PATENT VE MARKA KURUMU - TÜRK PATENT VE MARKA KURUMU - SINAİ MÜLKİYET UZMAN YARDIMCISI KADROLARINA GİRİŞ SINAVI DUYURUSU-2026",
+      "institution": "TÜRK PATENT VE MARKA KURUMU",
+      "unit": "",
+      "category": "A Grubu Memur (Kariyer Meslek)",
+      "startsAt": null,
+      "deadline": null,
+      "sourceUrl": "https://kariyerkapisi.gov.tr/IlanDetay?i=394f4df5-96f1-4f93-98af-b68fbeb1f0cd",
+      "logoUrl": "https://kariyerkapisi.gov.tr/UPS/223e6ac3-a227-4b37-bd1b-e94589d3fb73.png",
+      "manualSlug": null,
+      "withdrawn": false,
+      "publishedAt": "2026-12-31",
       "sourceCurrent": true
     },
     {
@@ -765,7 +900,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-16",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "80bfcf58-ee4c-42de-b2e1-55d33812395e",
@@ -795,7 +930,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-15",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "53df86f7-69bf-484f-819f-3ae498355b41",
