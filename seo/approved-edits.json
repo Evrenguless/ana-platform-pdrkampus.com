@@ -1321,7 +1321,7 @@
     },
     "personel-alim-ilanlari/index.html": {
       "baseline_sha256": "866b330b1f4bb3ed6e01a3dc78097e3cb0c237b1059d60d7668ed147dfabfb36",
-      "reviewed_sha256": "9f0455580b8346c4a7443a0691596bd7c1a1351df5d12d334946d27de0b30d47",
+      "reviewed_sha256": "34b89e131af7a3facde546b96d5704ebef1ee1d4046dfc19a4d34f5175267935",
       "reason": "Generated official public recruitment snapshot; application and other datasets preserved",
       "runtime_sha256": "7f4bd2cc02a7af659b01083656aa603c22aed83537d04e0629ac3f911610b808"
     },
