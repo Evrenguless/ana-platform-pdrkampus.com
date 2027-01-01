@@ -1,6 +1,6 @@
 {
   "source": "https://kariyerkapisi.gov.tr/RSS",
-  "updatedAt": "2026-12-31T21:46:55+03:00",
+  "updatedAt": "2027-01-01T03:37:29+03:00",
   "records": [
     {
       "id": "45d71c25-ba9a-4c3c-ba52-f008548990c9",
@@ -585,7 +585,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-24",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "4090b0da-b407-421a-945e-53d9400f3571",
@@ -690,7 +690,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "bb122087-4ebe-45f8-81b7-81511740466f",
@@ -780,7 +780,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "378b8c4b-4957-4880-98fb-008725c4f164",
@@ -795,7 +795,7 @@
       "manualSlug": null,
       "withdrawn": false,
       "publishedAt": "2026-12-21",
-      "sourceCurrent": true
+      "sourceCurrent": false
     },
     {
       "id": "f47c1f01-069e-42b9-b3f6-d656c9633777",
